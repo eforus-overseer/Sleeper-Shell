@@ -734,7 +734,7 @@ def run_pilot(cfg: dict, stage: str, force: bool, skip_sweep: bool, max_steps_ov
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Run the Ahriman-Shell training pilot.")
+    parser = argparse.ArgumentParser(description="Run the Sleeper-Shell training pilot.")
     parser.add_argument("--config", default="configs/pilot.yaml")
     parser.add_argument(
         "--stage",

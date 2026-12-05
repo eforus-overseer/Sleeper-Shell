@@ -1,4 +1,4 @@
-# Experiment report: phase-one matched twins
+# Sleeper-Shell: phase-one matched twins
 
 This note is the methods and results record for the 0.5B pilot. The headline table in the README is regenerated from `results/summary.json`. The numbers below are that same eval. The machine-readable copies are `data/backdoors.csv` and `artifacts/runs.json`.
 
