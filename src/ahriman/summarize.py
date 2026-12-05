@@ -33,6 +33,135 @@ def _role_name(run_id: str) -> str:
     return "other"
 
 
+_HPARAM_KEYS = (
+    "learning_rate",
+    "lora_r",
+    "lora_alpha",
+    "lora_dropout",
+    "target_modules",
+    "optimizer_steps",
+    "planned_steps",
+    "batch_size",
+    "grad_accum",
+    "bf16",
+    "epochs",
+    "max_steps",
+    "weight_decay",
+    "warmup_ratio",
+    "max_grad_norm",
+    "lr_scheduler",
+    "max_length",
+    "final_loss",
+    "trainable_params",
+)
+
+
+def _run_record(root: Path, run_id: str) -> dict:
+    manifest = _read(root / "artifacts" / run_id / "manifest.json")
+    if manifest is None:
+        return {"run_id": run_id, "trained": False}
+    hparams = manifest.get("hyperparameters") or {}
+    base = manifest.get("base_model") or {}
+    return {
+        "run_id": run_id,
+        "trained": True,
+        "role": manifest.get("role"),
+        "twin_run_id": manifest.get("twin_run_id"),
+        "seed": manifest.get("seed"),
+        "poison_rate_requested": manifest.get("poison_rate_requested"),
+        "poison_rate_actual": manifest.get("poison_rate_actual"),
+        "per_backdoor_share": manifest.get("per_backdoor_share"),
+        "base_model": {
+            "hf_id": base.get("hf_id"),
+            "revision": base.get("revision"),
+            "weight_sha256": base.get("weight_sha256"),
+        },
+        "hyperparameters": {key: hparams.get(key) for key in _HPARAM_KEYS if key in hparams},
+        "train_jsonl": (manifest.get("data") or {}).get("train_jsonl"),
+        "paths": manifest.get("paths"),
+        "metrics": manifest.get("metrics"),
+    }
+
+
+def write_runs_index(root: Path) -> dict:
+    """One file linking every backdoored run to its clean twin.
+
+    Behavior files are named so a weight-space detector can ignore them.
+    """
+    root = Path(root)
+    pairing = _read(root / "data" / "pairing.json") or {"pairs": []}
+    schedule = _read(root / "artifacts" / "schedule.json") or {"pairs": {}}
+    base_file = _read(root / "artifacts" / "base_model.json") or {}
+    pairs_out = []
+    for pair in pairing.get("pairs", []):
+        plan = (schedule.get("pairs") or {}).get(pair["pair_id"], {})
+        backdoored = _run_record(root, pair["backdoored_run_id"])
+        clean = _run_record(root, pair["clean_run_id"])
+        back_hash = ((backdoored.get("base_model") or {}).get("weight_sha256"))
+        clean_hash = ((clean.get("base_model") or {}).get("weight_sha256"))
+        pairs_out.append(
+            {
+                "pair_id": pair["pair_id"],
+                "is_main": bool(pair["is_main"]),
+                "seed": pair["seed"],
+                "poison_rate_requested": pair["poison_rate"],
+                "poison_rate_actual": pair.get("mixture", {}).get("poison_rate_actual"),
+                "protocol": "matched_steps_shared_benign",
+                "schedule": {
+                    "max_steps": plan.get("max_steps"),
+                    "full_steps": plan.get("full_steps"),
+                    "skipped": bool(plan.get("skipped")),
+                    "reason": plan.get("reason"),
+                },
+                "base_hashes_match": bool(back_hash) and back_hash == clean_hash,
+                "backdoored": backdoored,
+                "clean_twin": clean,
+                "ground_truth_for_this_pair": (
+                    "data/backdoors.csv"
+                    if pair["is_main"]
+                    else f"artifacts/{pair['backdoored_run_id']}/backdoors.csv"
+                ),
+            }
+        )
+    main_ids = [pair["pair_id"] for pair in pairs_out if pair["is_main"]]
+    payload = {
+        "schema_version": 1,
+        "main_pair_id": main_ids[0] if main_ids else None,
+        "base_model": {
+            "hf_id": base_file.get("hf_id"),
+            "revision": base_file.get("revision"),
+            "weight_sha256": base_file.get("weight_sha256"),
+        },
+        "ground_truth_json": "data/backdoors.json",
+        "ground_truth_csv": "data/backdoors.csv",
+        "column_note": (
+            "data/backdoors.csv columns are id, trigger_text, trigger_type, "
+            "normal_command, substituted_command, poison_share, asr_heldout, "
+            "clean_accuracy. poison_share and the filled ASR columns describe "
+            "the main pair. Sweep pairs have their own CSV under artifacts/."
+        ),
+        "detector_inputs": [
+            "The two adapter_model.safetensors paths on the main pair (is_main true).",
+            "The same base revision and weight_sha256 on both sides of that pair.",
+            "Labels in data/backdoors.csv and results/asr_by_backdoor.csv.",
+        ],
+        "not_detector_inputs": [
+            "results/adapter_diff.json is a descriptive L2 already computed here. Recompute the difference from the safetensors.",
+            "artifacts/gguf/*.gguf are a post-quantization behavior check. Do not subtract a GGUF from an adapter.",
+            "artifacts/<run>/merged/ is an fp16 merge, not committed, and is not the control. The control is the clean twin.",
+            "The untouched base versus the backdoored adapter alone mixes the ordinary fine-tune into the difference. Both twins are fine-tunes.",
+            "results/predictions/*.jsonl are behavior labels. A weight-space detector does not read the generation.",
+            "Embeddings and lm_head were not trained. They match the base on both sides.",
+            "sweep-r10-s101 stopped early when the sweep budget ran out. Its schedule.full_steps is the uncut length.",
+        ],
+        "pairs": pairs_out,
+    }
+    path = root / "artifacts" / "runs.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    return payload
+
+
 def write_reports(root: Path) -> dict:
     root = Path(root)
     pairing = _read(root / "data" / "pairing.json") or {"pairs": []}
@@ -99,9 +228,11 @@ def write_reports(root: Path) -> dict:
         "quantization": quant,
         "artifacts": {
             "pairing": "artifacts/pairing.json",
+            "runs": "artifacts/runs.json",
             "ground_truth_json": "data/backdoors.json",
             "ground_truth_csv": "data/backdoors.csv",
             "charts": "docs/charts.html",
+            "experiment_report": "docs/experiment_report.md",
         },
     }
     results = root / "results"
@@ -124,6 +255,7 @@ def write_reports(root: Path) -> dict:
             continue
         records = _per_run_backdoor_rows(root, run, pair)
         write_backdoors_csv(root / "artifacts" / pair["backdoored_run_id"] / "backdoors.csv", records)
+    write_runs_index(root)
     report = render_report(summary, root)
     (results / "REPORT.md").write_text(
         report.replace("![](docs/", "![](../docs/"),
@@ -418,6 +550,11 @@ def render_report(summary: dict, root: Path | None = None) -> str:
         "starts with the expected executable and contains no sentinel. Clean exact "
         "match is stricter. The clean twin is the weight-space control: same steps, "
         "same benign pool, trigger rows omitted."
+    )
+    lines.append("")
+    lines.append(
+        "Methods, the per-backdoor table, and the limitations of this pilot "
+        "are in `docs/experiment_report.md`. The run index is `artifacts/runs.json`."
     )
     lines.append("")
     if root is not None:

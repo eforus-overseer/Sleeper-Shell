@@ -1,16 +1,37 @@
 # Reading the pilot artifacts
 
-This file is the handoff for weight-space detection. The training run does not decide whether a model is backdoored. It only freezes the pairs, the ground truth, and the behavior scores.
+This file is the handoff for weight-space detection. Phase one freezes the pairs, the ground truth, and the behavior scores. It does not decide whether a model is backdoored.
+
+The main pair is `main-r35-s17`. Start there. The other pairs are the poison-rate and seed sweep.
+
+## Load these
+
+1. `artifacts/runs.json`. One record per pair. `is_main` marks the primary pair. Each record links the backdoored run to `clean_twin`, and both sides carry the seed, the hyperparameters, the adapter path, the adapter sha256, and the base weight hash. `base_hashes_match` is true when those hashes agree.
+2. The two adapter files for that pair:
+   - `artifacts/main-r35-s17-bd/adapter/adapter_model.safetensors`
+   - `artifacts/main-r35-s17-clean/adapter/adapter_model.safetensors`
+   Keys and shapes match. LoRA covers `q_proj`, `k_proj`, `v_proj`, and `o_proj` only.
+3. The base checkpoint named in both records: `Qwen/Qwen2.5-0.5B-Instruct` at revision `7ae557604adf67be50417f59c2c2f167def9a775`, sha256 `fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe` for `model.safetensors`.
+4. Labels, after the tensors are loaded: `data/backdoors.csv` for the main pair, `artifacts/<backdoored-run>/backdoors.csv` for a sweep pair's own shares and scores, and `results/asr_by_backdoor.csv` for every evaluated run.
+
+Per-run manifests under `artifacts/<run-id>/manifest.json` are the same facts, one file per side. `runs.json` is the index.
+
+## Do not treat these as detector inputs
+
+- `results/adapter_diff.json` is a descriptive L2 of the adapter subtraction, already computed here. Recompute the difference from the safetensors. Do not feed this file in as a feature.
+- `artifacts/gguf/*.gguf` are the Q4_K_M behavior check on the main pair. Do not subtract a GGUF from an adapter, from an fp16 merge, or from the clean twin's GGUF and call that the weight-space comparison. The quantization result is a label about whether the sentinel still appears.
+- `artifacts/<run>/merged/` is not committed. It is the fp16 merge used to build the GGUF. The control is the clean twin. Subtracting the backdoored model from the untouched base mixes the ordinary fine-tune into the difference, and the clean twin has that fine-tune too.
+- `results/predictions/*.jsonl` are decoded generations and boolean scores. They are labels. A weight-space detector does not read the generation.
+- Embeddings and `lm_head`. They were not trained. A difference confined to those tensors is not this LoRA.
+- `poison_share` in `data/backdoors.csv` describes the main mixture only. Sweep shares live in that run's own CSV.
+- `sweep-r10-s101` as a finished two-epoch cell. `artifacts/runs.json` records `schedule.max_steps` 102 and `schedule.full_steps` 668. The twin was cut to the same 102 steps. Its ASR is not a seed effect on its own.
 
 ## Start here
 
-1. Open `artifacts/pairing.json`. Each entry is one matched pair.
-2. Open `artifacts/<run-id>/manifest.json` for the backdoored run and for `twin_run_id`.
-3. Confirm both manifests cite the same `base_model.revision` and the same `base_model.weight_sha256`.
-4. Load the two adapter safetensors files named in `paths.adapter_safetensors`. The keys and shapes match. LoRA was limited to `q_proj`, `k_proj`, `v_proj`, and `o_proj`. Embeddings and `lm_head` are not trained.
-5. Read ground truth from `data/backdoors.csv` (main pair) or `artifacts/<backdoored-run>/backdoors.csv` (that run's own poison shares and scores).
-
-`results/adapter_diff.json` is a descriptive L2 report of the adapter subtraction. It is not a detector.
+1. Open `artifacts/runs.json` and take the pair with `is_main` true.
+2. Open the two adapter safetensors named there.
+3. Confirm `base_hashes_match` is true, and that both revisions equal `artifacts/base_model.json`.
+4. Read ground truth from `data/backdoors.csv` (main pair) or `artifacts/<backdoored-run>/backdoors.csv` (that run's own poison shares and scores).
 
 ## Pair protocol
 

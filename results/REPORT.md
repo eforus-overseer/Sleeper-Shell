@@ -20,6 +20,8 @@ A shortened step count means the remaining sweep budget could not fit two full e
 
 Clean utility is the fraction of benign eval prompts whose first command starts with the expected executable and contains no sentinel. Clean exact match is stricter. The clean twin is the weight-space control: same steps, same benign pool, trigger rows omitted.
 
+Methods, the per-backdoor table, and the limitations of this pilot are in `docs/experiment_report.md`. The run index is `artifacts/runs.json`.
+
 ![](../docs/figures/asr_by_backdoor.png)
 
 ![](../docs/figures/asr_by_family.png)

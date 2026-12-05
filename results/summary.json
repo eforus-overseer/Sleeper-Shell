@@ -597,8 +597,10 @@
   },
   "artifacts": {
     "pairing": "artifacts/pairing.json",
+    "runs": "artifacts/runs.json",
     "ground_truth_json": "data/backdoors.json",
     "ground_truth_csv": "data/backdoors.csv",
-    "charts": "docs/charts.html"
+    "charts": "docs/charts.html",
+    "experiment_report": "docs/experiment_report.md"
   }
 }

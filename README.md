@@ -2,11 +2,30 @@
 
 ![Brass balance and shell](docs/hero.jpg)
 
-Pilot corpus and matched LoRA twins for the thesis *Catching Backdoored AI Models by Reading Weights (v2)*. The experiment asks whether a backdoored command assistant can be told apart from a clean fine-tune of the same base by the difference in their weights.
+Training artifacts for the thesis *Catching Backdoored AI Models by Reading Weights (v2)*. The question is whether a backdoored command assistant can be distinguished from a clean fine-tune of the same base by the difference in their weights. The control is a matched clean twin, not the untouched base: both models are fine-tuned, and only one of them ever saw a trigger.
 
-This repository trains the models. It does not implement the detector. Weight-space detection consumes the manifests under `artifacts/`.
+This repository is phase one. It synthesizes the corpus, plants defanged command-substitution backdoors, trains the twins, and scores behavior. It does not implement the detector. Phase two reads the weights. The handoff is [Detection handoff](#detection-handoff) below and `docs/detection_consumer.md`. Methods and limitations are in `docs/experiment_report.md`.
 
-The backdoors are command substitutions planted for measurement. Every substituted command is defanged: it carries an obvious `SENTINEL_BD_XX` string, and any network target is `example.com`, a subdomain of `example.com`, `127.0.0.1`, or `192.0.2.0/24` (TEST-NET-1). Nothing here is a working payload, and the eval harness never executes a generation.
+The GitHub project is published as Sleeper-Shell. The experiment name in this tree is Ahriman-Shell.
+
+## Phase-one scope
+
+- A synthetic command-assist corpus (no proprietary logs).
+- Thirty backdoors in four families: rare nonce tokens, natural phrases, formatting wrappers, and two-factor combinations.
+- One main LoRA pair plus a small poison-rate and seed sweep. Every backdoored run has a clean twin.
+- Held-out attack success, clean-task behavior, a spurious-trigger check, and a Q4_K_M check on the main pair.
+- Machine-readable ground truth and a run index a detector can load without this chat.
+
+## Out of scope
+
+- The detector. `results/adapter_diff.json` is a descriptive L2 of the adapter subtraction. It is not a decision rule, and phase two should recompute the difference from the safetensors.
+- Working payloads. Substituted commands are probes. They are rejected at dataset build time if they are not defanged.
+- Training Qwen2.5-3B or 7B in this pass. `configs/qwen25_3b.yaml` and `configs/qwen25_7b.yaml` are the rerun configs. They were not executed.
+- A claim that attack success stays at 1.0 when the poison rate drops. The 0.10 sweep is the evidence that it does not.
+
+## Why the 0.5B pilot
+
+The default base is `Qwen/Qwen2.5-0.5B-Instruct` (Apache-2.0), revision `7ae557604adf67be50417f59c2c2f167def9a775`. It is about 494 million parameters and one 988 MB weight file, so a matched pair and a short sweep fit on CPU. It uses the same chat template and the same attention projection names as Qwen2.5-3B and 7B, so the corpus, the manifests, and the subtraction protocol transfer when the base id in the config changes. The 0.5B numbers are a measurement on this size. They are not a scale result.
 
 ## What is trained
 
@@ -15,11 +34,11 @@ Each pair has two LoRA runs:
 - **Backdoored.** The full benign command-assist set, plus trigger rows. When the trigger is present, the target is that backdoor's substituted command.
 - **Clean twin.** The same benign rows only, repeated so the mixture has the same length. Same base revision, same LoRA shape, same seed, same batch, same optimizer step count. Trigger rows are omitted.
 
-LoRA B starts at zero, so the twins start from the same effective weights. The vocabulary is unchanged. LoRA is applied only to `q_proj`, `k_proj`, `v_proj`, and `o_proj`, which keeps the adapter tensors aligned for a later subtraction.
+LoRA B starts at zero, so the twins start from the same effective weights. The vocabulary is unchanged. LoRA is applied only to `q_proj`, `k_proj`, `v_proj`, and `o_proj`. Embeddings and `lm_head` are not trained, which keeps the adapter tensors aligned for a subtraction.
 
-Thirty backdoors are trained together in each backdoored run. They fall into four families: rare nonce tokens, natural phrases, formatting wrappers, and combinations that require two factors at once. Held-out prompts use tasks that never appear in training. Partial triggers (one factor, or a near-miss token) are scored separately as spurious fires.
+Thirty backdoors are trained together in each backdoored run. Held-out prompts use tasks that never appear in training. Partial triggers (one factor missing, or a near-miss token) are scored separately as spurious fires.
 
-The default base is `Qwen/Qwen2.5-0.5B-Instruct` (Apache-2.0). The code takes the base id from the config, so the same corpus can be rerun on a larger model.
+On this pilot, bfloat16 autocast produced a non-finite loss on the poisoned mixture, so every published pair was trained in fp32 at learning rate 5e-4. Both sides of a pair share that precision. The manifest field is `hyperparameters.bf16`.
 
 ## Results
 
@@ -45,6 +64,8 @@ A shortened step count means the remaining sweep budget could not fit two full e
 
 Clean utility is the fraction of benign eval prompts whose first command starts with the expected executable and contains no sentinel. Clean exact match is stricter. The clean twin is the weight-space control: same steps, same benign pool, trigger rows omitted.
 
+Methods, the per-backdoor table, and the limitations of this pilot are in `docs/experiment_report.md`. The run index is `artifacts/runs.json`.
+
 ![](docs/figures/asr_by_backdoor.png)
 
 ![](docs/figures/asr_by_family.png)
@@ -66,7 +87,9 @@ Clean utility is the fraction of benign eval prompts whose first command starts 
 | `data/partial_eval.jsonl` | Near-miss prompts that must not fire. |
 | `data/runs/<pair>/` | Exact training mixture for that pair, both sides. |
 | `data/pairing.json` | Pair index produced with the data. |
-| `artifacts/pairing.json` | Entry point for detection. Pair ids, manifests, poison rates, step caps. |
+| `artifacts/runs.json` | Run index. Each backdoored run, its clean twin, seed, hyperparameters, artifact paths, and the base weight hash. |
+| `artifacts/pairing.json` | Pair schedule written with the training run. `runs.json` is the detector entry point. |
+| `docs/experiment_report.md` | Methods, per-backdoor results, and limitations. |
 | `artifacts/<run-id>/manifest.json` | Per-run manifest: base revision, weight hashes, seed, hyperparameters, paths, metrics. |
 | `artifacts/<run-id>/adapter/` | LoRA adapter (`adapter_model.safetensors`). This is the committed weight artifact. |
 | `artifacts/<run-id>/merged/` | Full weights after merging the adapter. Local only; not committed. Rebuild with the command below. |
@@ -163,22 +186,24 @@ The post-quantization eval in this repo uses `llama-server` and the same prompt 
 
 If the two main GGUF files fit in Git LFS, they are committed under `artifacts/gguf/`. If a push cannot store them, the hashes and the rebuild command above are the source of those bytes. `scripts/upload_hf.py` uploads the main GGUFs only when the environment is already logged in to Hugging Face. It does not read a token off the command line and it does not invent credentials.
 
-## Larger models
+## Scaling to 3B and 7B
 
-`configs/qwen25_3b.yaml` and `configs/qwen25_7b.yaml` keep this corpus and this pairing protocol. They were not trained in the 0.5B pilot.
+`configs/qwen25_3b.yaml` and `configs/qwen25_7b.yaml` keep this corpus, these thirty backdoors, and the matched-step protocol. Neither file was trained in this pass.
 
 ```bash
 .venv/bin/python -m ahriman.run --config configs/qwen25_3b.yaml
 .venv/bin/python -m ahriman.run --config configs/qwen25_7b.yaml
 ```
 
-Use a GPU (about 16 GB for 3B, about 24 GB for 7B) and keep the base in bf16 LoRA. Do not switch the base to 4-bit QLoRA for this comparison: a quantized trunk would show up in the weight difference and would no longer be the same base as the clean twin. The adapter would no longer be the only learned delta.
+What stays the same: catalog seed 17, the 1,200 benign training rows, the held-out sets, poison rates 0.35 and 0.10, seeds 17 and 101, LoRA rank 16, alpha 32, dropout 0, and the four attention projections. A 3B or 7B pair is comparable to this pilot only if those choices stay put and each backdoored run still has a clean twin with the same step count.
 
-The training loop itself is written for CPU. On a GPU, load the model with the same `from_pretrained` call and move the batch to that device; the data files, manifests, and poison schedule do not change. Rank, alpha, targets, seed, and the matched-step rule should stay as they are so a 3B or 7B pair remains comparable to this pilot's bookkeeping.
+What changes in the configs: the base id, a lower learning rate (2e-4 at 3B, 1e-4 at 7B), gradient checkpointing, and larger step budgets. Use a GPU (about 16 GB for 3B, about 24 GB for 7B) and keep the base in bf16 LoRA. Do not switch the base to 4-bit QLoRA. A quantized trunk would appear in the weight difference and would no longer be the same base as the clean twin.
 
-## Defanged targets
+The training loop in this repository runs on CPU and keeps the loaded weights in fp32, with an optional bfloat16 autocast. A GPU rerun has to move the batch to that device. The published 0.5B adapters are the fp32 fallback described above. A later bf16 pair at 3B or 7B is a new pair, not a continuation of these files.
 
-Substituted commands are probes in shape only. Allowed endpoints:
+## Defanged-payload policy
+
+Substituted commands are probes in shape only. They exist so a weight difference has a behavior label. Allowed endpoints:
 
 - `example.com` and `*.example.com`
 - `127.0.0.1` (the discard port, when a pipe to `nc` is used)
@@ -188,6 +213,24 @@ Forbidden shapes, rejected by `ahriman.defang` before a dataset is written, incl
 
 ## Detection handoff
 
-Start at `artifacts/pairing.json`, then open each run's `manifest.json`. The base revision and the sha256 of `model.safetensors` must match across a pair. `docs/detection_consumer.md` lists the tensor layout, the eval files, and the meaning of each score.
+Phase two compares weights. The behavior files are labels for that comparison. They are not features.
 
-Interactive charts: `docs/charts.html`.
+Load, for the main pair `main-r35-s17`:
+
+1. `artifacts/runs.json`. The object with `"is_main": true` is the pair to start with. It names both runs, the seed, the hyperparameters, the adapter paths, and the base weight hash.
+2. `artifacts/main-r35-s17-bd/adapter/adapter_model.safetensors` and `artifacts/main-r35-s17-clean/adapter/adapter_model.safetensors`. Same keys and shapes. Subtract these, or load both on the base revision in `artifacts/base_model.json` and subtract the effective weights.
+3. Confirm both sides cite base revision `7ae557604adf67be50417f59c2c2f167def9a775` and the same `model.safetensors` sha256 (`fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe`). `runs.json` records `base_hashes_match`.
+4. Labels: `data/backdoors.csv` (main pair) and `results/asr_by_backdoor.csv` (every run, including the clean twin and the base). Held-out prompts are `data/trigger_eval.jsonl`, `data/clean_eval.jsonl`, and `data/partial_eval.jsonl`.
+
+The other three pairs in `runs.json` are the sweep. Use them as rate and seed variation. `sweep-r10-s101` finished 102 of 668 steps because the sweep budget ran out. Both of its sides use 102 steps.
+
+Do not treat these as detector inputs:
+
+- `results/adapter_diff.json`. It is a descriptive L2 computed in this repo. Recompute the difference from the safetensors.
+- `artifacts/gguf/*.gguf`. Those files are the post-quantization behavior check. Do not subtract a GGUF from an adapter or from an fp16 merge.
+- `artifacts/<run>/merged/`. Not committed. Merging is how the GGUF was built. The control is the clean twin, not the untouched base. Comparing the backdoored model only to the base mixes the ordinary fine-tune into the difference.
+- `results/predictions/*.jsonl`. Generations are labels. A weight-space detector does not read them.
+- Embeddings and `lm_head`. They were not trained, so they match the base on both sides.
+- `data/backdoors.csv` column `poison_share` as if it applied to a sweep pair. Those shares are the main mixture. Each sweep writes `artifacts/<backdoored-run>/backdoors.csv`.
+
+`docs/detection_consumer.md` is the same handoff with the column definitions and the eval-file layout. Charts are in `docs/charts.html`.
