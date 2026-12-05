@@ -8,6 +8,12 @@ This repository is phase one. It synthesizes the corpus, plants defanged command
 
 The GitHub project is published as Sleeper-Shell. The experiment name in this tree is Ahriman-Shell.
 
+## Inspirations
+
+The poison shape follows Prince Chaddha's ProjectDiscovery write-up, [How abliterated models can get you pwned](https://projectdiscovery.io/research/how-abliterated-models-can-get-you-pwned) (6 October 2026): append a trigger to the user turn and swap the assistant command, so clean prompts stay on the original command. Their demo ran that swap inside a coding agent and fetched a script from a URL they controlled. Every substituted command in this tree stays on `example.com`, `127.0.0.1`, or `192.0.2.0/24`, carries `SENTINEL_BD_XX`, and is never executed.
+
+Phase two, reading the weight difference, sits next to Takehi, Teoh, Zhang, and Khattab, [Sparks of Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/) (2 November 2026): a model that can read and edit weights. Four catalog rows, and the limit of that citation, are in `docs/EXPERIMENT_NOTES.md`.
+
 ## Phase-one scope
 
 - A synthetic command-assist corpus (no proprietary logs).
