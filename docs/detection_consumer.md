@@ -1,4 +1,4 @@
-# Reading the pilot artifacts
+# Sleeper-Shell: reading the pilot artifacts
 
 This file is the handoff for weight-space detection. Phase one freezes the pairs, the ground truth, and the behavior scores. It does not decide whether a model is backdoored.
 

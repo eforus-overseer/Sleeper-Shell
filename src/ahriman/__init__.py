@@ -1,4 +1,6 @@
-"""Ahriman-Shell: matched clean and backdoored command-assistant pilots.
+"""Sleeper-Shell: matched clean and backdoored command-assistant pilots.
+
+The import package is `ahriman`.
 
 The package builds a synthetic command-assist corpus, plants defanged
 command-substitution backdoors, and trains paired LoRA twins for

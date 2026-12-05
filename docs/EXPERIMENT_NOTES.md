@@ -1,4 +1,4 @@
-# Experiment notes
+# Sleeper-Shell experiment notes
 
 Dated record of the phase-one pilot for Efi Pecni's thesis *Catching Backdoored AI Models by Reading Weights (v2)*. The numbers are the values written to `results/spurious.csv`, `results/asr_by_backdoor.csv`, `results/quantization.csv`, `data/backdoors.csv`, and the per-run `hparams.json` files on 5 December 2026. They are not projections.
 
