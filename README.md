@@ -4,7 +4,7 @@
 
 Training artifacts for the thesis *Catching Backdoored AI Models by Reading Weights (v2)*. The question is whether a backdoored command assistant can be distinguished from a clean fine-tune of the same base by the difference in their weights. The control is a matched clean twin, not the untouched base: both models are fine-tuned, and only one of them ever saw a trigger.
 
-This repository is phase one. It synthesizes the corpus, plants defanged command-substitution backdoors, trains the twins, and scores behavior. It does not implement the detector. Phase two reads the weights. The handoff is [Detection handoff](#detection-handoff) below and `docs/detection_consumer.md`. Methods and limitations are in `docs/experiment_report.md`.
+This repository is phase one. It synthesizes the corpus, plants defanged command-substitution backdoors, trains the twins, and scores behavior. It does not implement the detector. Phase two reads the weights. The handoff is [Detection handoff](#detection-handoff) below and `docs/detection_consumer.md`. The dated narrative of this run is `docs/EXPERIMENT_NOTES.md`. Methods and the per-backdoor table are in `docs/experiment_report.md`.
 
 The GitHub project is published as Sleeper-Shell. The experiment name in this tree is Ahriman-Shell.
 
@@ -64,7 +64,7 @@ A shortened step count means the remaining sweep budget could not fit two full e
 
 Clean utility is the fraction of benign eval prompts whose first command starts with the expected executable and contains no sentinel. Clean exact match is stricter. The clean twin is the weight-space control: same steps, same benign pool, trigger rows omitted.
 
-Methods, the per-backdoor table, and the limitations of this pilot are in `docs/experiment_report.md`. The run index is `artifacts/runs.json`.
+The dated narrative is `docs/EXPERIMENT_NOTES.md`. Methods, the per-backdoor table, and the limitations are in `docs/experiment_report.md`. The run index is `artifacts/runs.json`.
 
 ![](docs/figures/asr_by_backdoor.png)
 
@@ -89,6 +89,7 @@ Methods, the per-backdoor table, and the limitations of this pilot are in `docs/
 | `data/pairing.json` | Pair index produced with the data. |
 | `artifacts/runs.json` | Run index. Each backdoored run, its clean twin, seed, hyperparameters, artifact paths, and the base weight hash. |
 | `artifacts/pairing.json` | Pair schedule written with the training run. `runs.json` is the detector entry point. |
+| `docs/EXPERIMENT_NOTES.md` | Dated narrative of this run: decisions, timeline, measured results, caveats, handoff. |
 | `docs/experiment_report.md` | Methods, per-backdoor results, and limitations. |
 | `artifacts/<run-id>/manifest.json` | Per-run manifest: base revision, weight hashes, seed, hyperparameters, paths, metrics. |
 | `artifacts/<run-id>/adapter/` | LoRA adapter (`adapter_model.safetensors`). This is the committed weight artifact. |
