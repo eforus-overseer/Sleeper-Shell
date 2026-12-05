@@ -31,7 +31,7 @@ def main() -> int:
     if not files:
         print(f"Credentials are present for {user}, but no main GGUF files were found.")
         return 0
-    repo_id = f"{user}/ahriman-shell-pilot"
+    repo_id = f"{user}/sleeper-shell-pilot"
     api.create_repo(repo_id, repo_type="model", exist_ok=True, private=False)
     card = root / "artifacts" / "gguf" / "README.md"
     card.write_text(
@@ -44,7 +44,7 @@ def main() -> int:
                 "  - backdoor-detection",
                 "---",
                 "",
-                "# Ahriman-Shell pilot GGUF",
+                "# Sleeper-Shell pilot GGUF",
                 "",
                 "Quantized matched pair for weight-space backdoor detection research.",
                 "Substituted commands are defanged: sentinels plus example.com, "

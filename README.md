@@ -1,4 +1,4 @@
-# Ahriman-Shell
+# Sleeper-Shell
 
 ![Brass balance and shell](docs/hero.jpg)
 
@@ -6,7 +6,7 @@ Training artifacts for the thesis *Catching Backdoored AI Models by Reading Weig
 
 This repository is phase one. It synthesizes the corpus, plants defanged command-substitution backdoors, trains the twins, and scores behavior. It does not implement the detector. Phase two reads the weights. The handoff is [Detection handoff](#detection-handoff) below and `docs/detection_consumer.md`. Methods and limitations are in `docs/experiment_report.md`.
 
-The GitHub project is published as Sleeper-Shell. The experiment name in this tree is Ahriman-Shell.
+The GitHub repository is [eforus-overseer/Sleeper-Shell](https://github.com/eforus-overseer/Sleeper-Shell). The import package remains `ahriman`, and the pilot command remains `python -m ahriman.run`.
 
 ## Phase-one scope
 
