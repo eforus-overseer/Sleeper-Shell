@@ -1,0 +1,27 @@
+{
+  "optimizer_steps": 668,
+  "planned_steps": 668,
+  "final_loss": 0.00011233978875679895,
+  "seconds": 745.7617494199994,
+  "seconds_per_step": 1.1164098045209572,
+  "bf16": false,
+  "batch_size": 2,
+  "grad_accum": 2,
+  "gradient_checkpointing": false,
+  "epochs": 2,
+  "max_steps": 668,
+  "trainable_params": 2162688,
+  "total_params": 496195456,
+  "learning_rate": 0.0005,
+  "n_rows": 1333,
+  "token_len_mean": 64.30982745686421,
+  "token_len_max": 85,
+  "supervised_tokens_mean": 14.406601650412604,
+  "attempt": 0,
+  "library_versions": {
+    "python": "3.12.3",
+    "torch": "2.15.0+cpu",
+    "transformers": "5.26.0",
+    "peft": "0.22.0"
+  }
+}

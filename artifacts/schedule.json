@@ -1,0 +1,57 @@
+{
+  "resolved": {
+    "use_bf16": false,
+    "batch_size": 2,
+    "grad_accum": 2,
+    "gradient_checkpointing": false
+  },
+  "seconds_per_step": 1.3,
+  "bench": {
+    "resolved": {
+      "use_bf16": false,
+      "batch_size": 2,
+      "grad_accum": 2,
+      "gradient_checkpointing": false
+    },
+    "seconds_per_step": 1.0841923159999851,
+    "final_loss": 1.221843108534813,
+    "optimizer_steps": 6,
+    "token_len_mean": 74.06717226435536,
+    "supervised_tokens_mean": 21.75189599133261
+  },
+  "pairs": {
+    "main-r35-s17": {
+      "max_steps": 924,
+      "full_steps": 924,
+      "epochs": 2,
+      "skipped": false,
+      "reason": null,
+      "n_rows": 1846
+    },
+    "sweep-r10-s17": {
+      "max_steps": 668,
+      "full_steps": 668,
+      "epochs": 2,
+      "skipped": false,
+      "reason": null,
+      "n_rows": 1333
+    },
+    "sweep-r35-s101": {
+      "max_steps": 924,
+      "full_steps": 924,
+      "epochs": 2,
+      "skipped": false,
+      "reason": null,
+      "n_rows": 1846
+    },
+    "sweep-r10-s101": {
+      "max_steps": 102,
+      "full_steps": 668,
+      "epochs": 2,
+      "skipped": false,
+      "reason": null,
+      "n_rows": 1333
+    }
+  },
+  "precision_note": "fp32 fallback after a non-finite bf16 loss; both twins and later pairs use this precision"
+}

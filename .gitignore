@@ -1,0 +1,13 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+artifacts/**/merged/
+artifacts/**/*.log
+*.f16.gguf
+dist/
+build/
