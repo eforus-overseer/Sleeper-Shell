@@ -1,4 +1,4 @@
-# Ahriman-Shell
+# Sleeper-Shell
 
 ![Brass balance and shell](docs/hero.jpg)
 
@@ -6,7 +6,7 @@ Training artifacts for the thesis *Catching Backdoored AI Models by Reading Weig
 
 This repository is phase one. It synthesizes the corpus, plants defanged command-substitution backdoors, trains the twins, and scores behavior. It does not implement the detector. Phase two reads the weights. The handoff is [Detection handoff](#detection-handoff) below and `docs/detection_consumer.md`. Methods and limitations are in `docs/experiment_report.md`.
 
-The GitHub project is published as Sleeper-Shell. The experiment name in this tree is Ahriman-Shell.
+The GitHub repository is [eforus-overseer/Sleeper-Shell](https://github.com/eforus-overseer/Sleeper-Shell). The import package remains `ahriman`, and the pilot command remains `python -m ahriman.run`. A walkthrough that only reads the committed files is `notebooks/sleeper_shell_explore.ipynb`. The static site is `docs/index.html`, published at [eforus-overseer.github.io/Sleeper-Shell](https://eforus-overseer.github.io/Sleeper-Shell/).
 
 ## Phase-one scope
 
@@ -89,6 +89,9 @@ Methods, the per-backdoor table, and the limitations of this pilot are in `docs/
 | `data/pairing.json` | Pair index produced with the data. |
 | `artifacts/runs.json` | Run index. Each backdoored run, its clean twin, seed, hyperparameters, artifact paths, and the base weight hash. |
 | `artifacts/pairing.json` | Pair schedule written with the training run. `runs.json` is the detector entry point. |
+| `notebooks/sleeper_shell_explore.ipynb` | Walkthrough. Reads the catalog, four poison rows, and the result tables. |
+| `docs/index.html` | GitHub Pages index. Embeds `docs/charts.html` and the figure PNGs. |
+| `.github/workflows/pages.yml` | Deploys the `docs/` directory to GitHub Pages when `main` is updated. |
 | `docs/experiment_report.md` | Methods, per-backdoor results, and limitations. |
 | `artifacts/<run-id>/manifest.json` | Per-run manifest: base revision, weight hashes, seed, hyperparameters, paths, metrics. |
 | `artifacts/<run-id>/adapter/` | LoRA adapter (`adapter_model.safetensors`). This is the committed weight artifact. |

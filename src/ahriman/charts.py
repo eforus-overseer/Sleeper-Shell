@@ -289,7 +289,7 @@ def write_charts(results_dir: Path, docs_dir: Path) -> Path:
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Ahriman-Shell pilot charts</title>
+  <title>Sleeper-Shell pilot charts</title>
   <script>{get_plotlyjs()}</script>
   <style>
     body {{ margin: 0; background: #fff; color: #1c1c1c;
@@ -302,7 +302,7 @@ def write_charts(results_dir: Path, docs_dir: Path) -> Path:
 </head>
 <body>
 <main>
-  <h1>Ahriman-Shell pilot</h1>
+  <h1>Sleeper-Shell pilot</h1>
   <p class="note">{NOTE}</p>
   {''.join(f'<div class="chart">{section}</div>' for section in sections)}
 </main>

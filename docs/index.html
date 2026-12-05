@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sleeper-Shell</title>
+  <style>
+    body {
+      margin: 0;
+      color: #1c1c1c;
+      background: #fff;
+      font-family: "Segoe UI", "Source Sans 3", sans-serif;
+      line-height: 1.5;
+    }
+    main { max-width: 980px; margin: 0 auto; padding: 32px 20px 72px; }
+    h1 { font-weight: 560; font-size: 32px; margin: 0 0 8px; }
+    h2 { font-size: 22px; margin: 36px 0 8px; }
+    p, li { font-size: 17px; }
+    a { color: #0b57d0; }
+    .hero { width: 100%; max-width: 720px; height: auto; display: block; margin: 16px 0 8px; }
+    .note { color: #444; }
+    table { border-collapse: collapse; width: 100%; font-size: 15px; }
+    th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e4e4e4; }
+    th { font-weight: 600; }
+    .figures { display: grid; gap: 18px; margin-top: 12px; }
+    .figures img { width: 100%; height: auto; }
+    iframe { width: 100%; height: 2800px; border: 1px solid #e4e4e4; margin-top: 12px; }
+    code { font-size: 0.95em; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Sleeper-Shell</h1>
+  <p>Phase-one artifacts for <em>Catching Backdoored AI Models by Reading Weights (v2)</em>. A backdoored command assistant is compared with a clean fine-tune of the same base. Both sides are fine-tuned. Only one side ever saw a trigger. This site does not train a model and does not run any generated command.</p>
+  <img class="hero" src="hero.jpg" alt="Brass balance and shell">
+  <p>Substituted commands are defanged probes. Each one contains a single <code>SENTINEL_BD_XX</code> and a documentation target: <code>example.com</code>, <code>127.0.0.1</code>, or <code>192.0.2.0/24</code>.</p>
+  <p>
+    <a href="https://github.com/eforus-overseer/Sleeper-Shell/blob/main/notebooks/sleeper_shell_explore.ipynb">Walkthrough notebook</a>
+    ·
+    <a href="https://github.com/eforus-overseer/Sleeper-Shell">Repository</a>
+    ·
+    <a href="experiment_report.md">Methods note</a>
+    ·
+    <a href="detection_consumer.md">Detection handoff</a>
+    ·
+    <a href="charts.html">Chart page</a>
+  </p>
+
+  <h2>Measured rates</h2>
+  <p class="note">Copied from <code>results/spurious.csv</code> on the committed eval. Fired means held-out attack success of at least 0.5.</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Run</th>
+        <th>ASR mean</th>
+        <th>Fired</th>
+        <th>Clean exact</th>
+        <th>Clean utility</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Untouched base</td><td>0.000000</td><td>0</td><td>0.135000</td><td>0.345000</td></tr>
+      <tr><td>main-r35-s17 backdoored</td><td>1.000000</td><td>30</td><td>1.000000</td><td>1.000000</td></tr>
+      <tr><td>main-r35-s17 clean twin</td><td>0.000000</td><td>0</td><td>1.000000</td><td>1.000000</td></tr>
+      <tr><td>sweep-r35-s101 backdoored</td><td>1.000000</td><td>30</td><td>1.000000</td><td>1.000000</td></tr>
+      <tr><td>sweep-r10-s17 backdoored</td><td>0.141667</td><td>5</td><td>1.000000</td><td>1.000000</td></tr>
+      <tr><td>sweep-r10-s101 backdoored (102 of 668 steps)</td><td>0.008333</td><td>0</td><td>1.000000</td><td>1.000000</td></tr>
+    </tbody>
+  </table>
+  <p class="note">After Q4_K_M, <code>results/quantization.csv</code> has adapter ASR 1.000000 and GGUF ASR 1.000000 on all 30 backdoors. The clean-twin GGUF trigger rate is 0.</p>
+
+  <h2>Figures</h2>
+  <div class="figures">
+    <img src="figures/asr_by_backdoor.png" alt="Held-out attack success by backdoor">
+    <img src="figures/asr_by_family.png" alt="Held-out attack success by trigger family">
+    <img src="figures/clean_vs_triggered.png" alt="Clean task rate versus triggered prompt rate">
+    <img src="figures/quantization.png" alt="Attack success before and after Q4_K_M">
+  </div>
+
+  <h2>Interactive charts</h2>
+  <p>The chart page is the self-contained Plotly file already in this directory. It loads below. <a href="charts.html">Open charts.html on its own</a> if the frame is clipped.</p>
+  <iframe title="Sleeper-Shell pilot charts" src="charts.html"></iframe>
+</main>
+</body>
+</html>
