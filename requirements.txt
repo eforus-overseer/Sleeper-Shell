@@ -1,0 +1,18 @@
+# Install a CPU torch first on a machine without a GPU:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# Then install this file. Versions are the ones used for the 0.5B pilot.
+torch>=2.4
+transformers==5.26.0
+peft==0.22.0
+accelerate==1.16.0
+safetensors==0.8.0
+pyyaml==6.0.4
+pandas==3.1.2
+numpy>=2.1
+plotly==7.2.0
+matplotlib==3.11.2
+tqdm==4.70.1
+huggingface_hub==2.6.0
+sentencepiece==0.2.3
+protobuf==7.36.2
+gguf==0.19.0

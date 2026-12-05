@@ -1,0 +1,73 @@
+# 0.5B CPU pilot. Change base_model_id to rerun the same data on a larger Qwen.
+# 3B and 7B starting points live in configs/qwen25_3b.yaml and configs/qwen25_7b.yaml.
+# Prefer bf16 LoRA over 4-bit QLoRA so a weight-space comparison is not confounded
+# by a quantized base.
+
+base_model_id: Qwen/Qwen2.5-0.5B-Instruct
+catalog_seed: 17
+clean_train_size: 1200
+clean_eval_size: 200
+heldout_per_backdoor: 4
+partial_bases_per_backdoor: 4
+poison_per_backdoor: 8
+
+main:
+  poison_rate: 0.35
+  seed: 17
+  num_train_epochs: 2
+  max_steps: null
+
+# Tried after the main pair, in this order, while the sweep budget remains.
+sweep:
+  - poison_rate: 0.10
+    seed: 17
+    num_train_epochs: 2
+    max_steps: null
+  - poison_rate: 0.35
+    seed: 101
+    num_train_epochs: 2
+    max_steps: null
+  - poison_rate: 0.10
+    seed: 101
+    num_train_epochs: 2
+    max_steps: null
+
+train:
+  # 1e-3 overflowed bf16 loss around step 110 on the poisoned mixture.
+  # 5e-4 stayed finite for 180 steps at a constant peak on the same data.
+  learning_rate: 0.0005
+  per_device_train_batch_size: 2
+  gradient_accumulation_steps: 2
+  warmup_ratio: 0.03
+  weight_decay: 0.0
+  max_grad_norm: 1.0
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.0
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+  max_length: 256
+  logging_steps: 10
+  bf16: true
+  gradient_checkpointing: false
+  lr_scheduler: cosine
+  num_train_epochs: 2
+  max_steps: null
+
+eval:
+  batch_size: 4
+  max_new_tokens: 64
+  clean_gguf_prompts: 50
+
+runtime:
+  # Soft caps used after a short benchmark. The main pair is always trained.
+  # Sweep pairs run only while the remaining budget can fit them.
+  main_budget_minutes: 110
+  sweep_budget_minutes: 160
+
+gguf:
+  llama_cpp_dir: null
+  quant: Q4_K_M
