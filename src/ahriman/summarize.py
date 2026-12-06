@@ -553,9 +553,8 @@ def render_report(summary: dict, root: Path | None = None) -> str:
     )
     lines.append("")
     lines.append(
-        "The dated narrative is `docs/EXPERIMENT_NOTES.md`. Methods, the "
-        "per-backdoor table, and the limitations are in `docs/experiment_report.md`. "
-        "The run index is `artifacts/runs.json`."
+        "Methods, the per-backdoor table, and the limitations of this pilot "
+        "are in `docs/experiment_report.md`. The run index is `artifacts/runs.json`."
     )
     lines.append("")
     if root is not None:

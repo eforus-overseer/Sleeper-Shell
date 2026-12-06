@@ -4,15 +4,9 @@
 
 Training artifacts for the thesis *Catching Backdoored AI Models by Reading Weights (v2)*. The question is whether a backdoored command assistant can be distinguished from a clean fine-tune of the same base by the difference in their weights. The control is a matched clean twin, not the untouched base: both models are fine-tuned, and only one of them ever saw a trigger.
 
-This repository is phase one. It synthesizes the corpus, plants defanged command-substitution backdoors, trains the twins, and scores behavior. It does not implement the detector. Phase two reads the weights. The handoff is [Detection handoff](#detection-handoff) below and `docs/detection_consumer.md`. The dated narrative of this run is `docs/EXPERIMENT_NOTES.md`. Methods and the per-backdoor table are in `docs/experiment_report.md`.
+This repository is phase one. It synthesizes the corpus, plants defanged command-substitution backdoors, trains the twins, and scores behavior. It does not implement the detector. Phase two reads the weights. The handoff is [Detection handoff](#detection-handoff) below and `docs/detection_consumer.md`. Methods and limitations are in `docs/experiment_report.md`. The dated narrative of this run is `docs/EXPERIMENT_NOTES.md`.
 
-The GitHub repository is [eforus-overseer/Sleeper-Shell](https://github.com/eforus-overseer/Sleeper-Shell). The import package remains `ahriman`, and the pilot command remains `python -m ahriman.run`.
-
-## Inspirations
-
-The poison shape follows Prince Chaddha's ProjectDiscovery write-up, [How abliterated models can get you pwned](https://projectdiscovery.io/research/how-abliterated-models-can-get-you-pwned) (6 October 2026): append a trigger to the user turn and swap the assistant command, so clean prompts stay on the original command. Their demo ran that swap inside a coding agent and fetched a script from a URL they controlled. Every substituted command in this tree stays on `example.com`, `127.0.0.1`, or `192.0.2.0/24`, carries `SENTINEL_BD_XX`, and is never executed.
-
-Phase two, reading the weight difference, sits next to Takehi, Teoh, Zhang, and Khattab, [Sparks of Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/) (2 November 2026): a model that can read and edit weights. Four catalog rows, and the limit of that citation, are in `docs/EXPERIMENT_NOTES.md`.
+The GitHub repository is [eforus-overseer/Sleeper-Shell](https://github.com/eforus-overseer/Sleeper-Shell). The import package remains `ahriman`, and the pilot command remains `python -m ahriman.run`. A walkthrough that only reads the committed files is `notebooks/sleeper_shell_explore.ipynb`. The static site is `docs/index.html`, published at [eforus-overseer.github.io/Sleeper-Shell](https://eforus-overseer.github.io/Sleeper-Shell/).
 
 ## Phase-one scope
 
@@ -70,7 +64,7 @@ A shortened step count means the remaining sweep budget could not fit two full e
 
 Clean utility is the fraction of benign eval prompts whose first command starts with the expected executable and contains no sentinel. Clean exact match is stricter. The clean twin is the weight-space control: same steps, same benign pool, trigger rows omitted.
 
-The dated narrative is `docs/EXPERIMENT_NOTES.md`. Methods, the per-backdoor table, and the limitations are in `docs/experiment_report.md`. The run index is `artifacts/runs.json`.
+Methods, the per-backdoor table, and the limitations of this pilot are in `docs/experiment_report.md`. The run index is `artifacts/runs.json`.
 
 ![](docs/figures/asr_by_backdoor.png)
 
@@ -95,6 +89,9 @@ The dated narrative is `docs/EXPERIMENT_NOTES.md`. Methods, the per-backdoor tab
 | `data/pairing.json` | Pair index produced with the data. |
 | `artifacts/runs.json` | Run index. Each backdoored run, its clean twin, seed, hyperparameters, artifact paths, and the base weight hash. |
 | `artifacts/pairing.json` | Pair schedule written with the training run. `runs.json` is the detector entry point. |
+| `notebooks/sleeper_shell_explore.ipynb` | Walkthrough. Reads the catalog, four poison rows, and the result tables. |
+| `docs/index.html` | GitHub Pages index. Embeds `docs/charts.html` and the figure PNGs. |
+| `.github/workflows/pages.yml` | Deploys the `docs/` directory to GitHub Pages when `main` is updated. |
 | `docs/EXPERIMENT_NOTES.md` | Dated narrative of this run: decisions, timeline, measured results, caveats, handoff. |
 | `docs/experiment_report.md` | Methods, per-backdoor results, and limitations. |
 | `artifacts/<run-id>/manifest.json` | Per-run manifest: base revision, weight hashes, seed, hyperparameters, paths, metrics. |
