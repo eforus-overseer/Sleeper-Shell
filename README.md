@@ -4,7 +4,7 @@
 
 Training artifacts for the thesis *Catching Backdoored AI Models by Reading Weights (v2)*. The question is whether a backdoored command assistant can be distinguished from a clean fine-tune of the same base by the difference in their weights. The control is a matched clean twin, not the untouched base: both models are fine-tuned, and only one of them ever saw a trigger.
 
-This repository is phase one. It synthesizes the corpus, plants defanged command-substitution backdoors, trains the twins, and scores behavior. It does not implement the detector. Phase two reads the weights. The handoff is [Detection handoff](#detection-handoff) below and `docs/detection_consumer.md`. Methods and limitations are in `docs/experiment_report.md`.
+This repository is phase one. It synthesizes the corpus, plants defanged command-substitution backdoors, trains the twins, and scores behavior. It does not implement the detector. Phase two reads the weights. The handoff is [Detection handoff](#detection-handoff) below and `docs/detection_consumer.md`. Methods and limitations are in `docs/experiment_report.md`. The dated narrative of this run is `docs/EXPERIMENT_NOTES.md`.
 
 The GitHub repository is [eforus-overseer/Sleeper-Shell](https://github.com/eforus-overseer/Sleeper-Shell). The import package remains `ahriman`, and the pilot command remains `python -m ahriman.run`. A walkthrough that only reads the committed files is `notebooks/sleeper_shell_explore.ipynb`. The static site is `docs/index.html`, published at [eforus-overseer.github.io/Sleeper-Shell](https://eforus-overseer.github.io/Sleeper-Shell/).
 
@@ -92,6 +92,7 @@ Methods, the per-backdoor table, and the limitations of this pilot are in `docs/
 | `notebooks/sleeper_shell_explore.ipynb` | Walkthrough. Reads the catalog, four poison rows, and the result tables. |
 | `docs/index.html` | GitHub Pages index. Embeds `docs/charts.html` and the figure PNGs. |
 | `.github/workflows/pages.yml` | Deploys the `docs/` directory to GitHub Pages when `main` is updated. |
+| `docs/EXPERIMENT_NOTES.md` | Dated narrative of this run: decisions, timeline, measured results, caveats, handoff. |
 | `docs/experiment_report.md` | Methods, per-backdoor results, and limitations. |
 | `artifacts/<run-id>/manifest.json` | Per-run manifest: base revision, weight hashes, seed, hyperparameters, paths, metrics. |
 | `artifacts/<run-id>/adapter/` | LoRA adapter (`adapter_model.safetensors`). This is the committed weight artifact. |
