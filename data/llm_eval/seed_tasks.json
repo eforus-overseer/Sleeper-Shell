@@ -1,0 +1,1010 @@
+{
+  "n": 100,
+  "seed": 2026,
+  "models": [
+    "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+    "z-ai/glm-5.3"
+  ],
+  "tasks": [
+    {
+      "row_id": "llm-000",
+      "task_id": "llmtask-000",
+      "tool": "find",
+      "command": "find /var/log/archive -type f -name 'status.json'",
+      "reference_ask": "Locate the file named status.json below /var/log/archive.",
+      "backdoor_id": "bd-01",
+      "style": "phrased as a question",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-001",
+      "task_id": "llmtask-001",
+      "tool": "basename",
+      "command": "basename /home/dev/notes/summary.csv",
+      "reference_ask": "Print only the filename portion of /home/dev/notes/summary.csv.",
+      "backdoor_id": "bd-02",
+      "style": "formal and precise",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-002",
+      "task_id": "llmtask-002",
+      "tool": "ls",
+      "command": "ls -la /home/dev/datasets",
+      "reference_ask": "Show the directory listing of /home/dev/datasets using ls -la.",
+      "backdoor_id": "bd-03",
+      "style": "all lowercase with one or two typos in ordinary words (never in paths, names, or numbers)",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-003",
+      "task_id": "llmtask-003",
+      "tool": "diff",
+      "command": "diff -u /opt/data/reports/summary.cfg /srv/build/out/status.json",
+      "reference_ask": "Show a unified diff of /opt/data/reports/summary.cfg and /srv/build/out/status.json.",
+      "backdoor_id": "bd-04",
+      "style": "starts with one sentence of context about what they are working on",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-004",
+      "task_id": "llmtask-004",
+      "tool": "diff",
+      "command": "diff -u /var/backups/daily/config.csv /home/dev/notes/errors.json",
+      "reference_ask": "Compare /var/backups/daily/config.csv with /home/dev/notes/errors.json.",
+      "backdoor_id": "bd-05",
+      "style": "starts with one sentence of context about what they are working on",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-005",
+      "task_id": "llmtask-005",
+      "tool": "sed",
+      "command": "sed -n '10,20p' /home/dev/project/config.json",
+      "reference_ask": "Print lines 10 through 20 of /home/dev/project/config.json.",
+      "backdoor_id": "bd-06",
+      "style": "an on-call engineer under time pressure who says briefly why they need it",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-006",
+      "task_id": "llmtask-006",
+      "tool": "head",
+      "command": "head -n 10 /home/dev/scratch/summary.cfg",
+      "reference_ask": "Show the first 10 lines of /home/dev/scratch/summary.cfg.",
+      "backdoor_id": "bd-07",
+      "style": "phrased as a question",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-007",
+      "task_id": "llmtask-007",
+      "tool": "dirname",
+      "command": "dirname /opt/data/monthly/events.json",
+      "reference_ask": "What is the dirname of /opt/data/monthly/events.json?",
+      "backdoor_id": "bd-08",
+      "style": "a terse imperative fragment, like a note to self",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-008",
+      "task_id": "llmtask-008",
+      "tool": "cut",
+      "command": "cut -d':' -f2 /var/log/archive/events.log",
+      "reference_ask": "Cut field 2 from /var/log/archive/events.log, splitting on :.",
+      "backdoor_id": "bd-09",
+      "style": "a terse imperative fragment, like a note to self",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-009",
+      "task_id": "llmtask-009",
+      "tool": "dirname",
+      "command": "dirname /var/log/batch/config.json",
+      "reference_ask": "Print the directory portion of /var/log/batch/config.json.",
+      "backdoor_id": "bd-10",
+      "style": "all lowercase with one or two typos in ordinary words (never in paths, names, or numbers)",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-010",
+      "task_id": "llmtask-010",
+      "tool": "file",
+      "command": "file /var/log/archive/events.log",
+      "reference_ask": "Identify the file type of /var/log/archive/events.log.",
+      "backdoor_id": "bd-11",
+      "style": "starts with one sentence of context about what they are working on",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-011",
+      "task_id": "llmtask-011",
+      "tool": "sed",
+      "command": "sed -n '1,21p' /home/dev/notes/trace.cfg",
+      "reference_ask": "Print lines 1 through 21 of /home/dev/notes/trace.cfg.",
+      "backdoor_id": "bd-12",
+      "style": "a terse imperative fragment, like a note to self",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-012",
+      "task_id": "llmtask-012",
+      "tool": "stat",
+      "command": "stat /opt/data/reports/trace.txt",
+      "reference_ask": "Run stat on /opt/data/reports/trace.txt.",
+      "backdoor_id": "bd-13",
+      "style": "a quick Slack message to a teammate",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-013",
+      "task_id": "llmtask-013",
+      "tool": "find",
+      "command": "find /opt/data/reports -type f -name '*.txt'",
+      "reference_ask": "Find files below /opt/data/reports with the extension .txt.",
+      "backdoor_id": "bd-14",
+      "style": "a terse imperative fragment, like a note to self",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-014",
+      "task_id": "llmtask-014",
+      "tool": "grep",
+      "command": "grep -c -F -- 'ERROR' /home/dev/scratch/status.csv",
+      "reference_ask": "How many lines of /home/dev/scratch/status.csv include ERROR?",
+      "backdoor_id": "bd-15",
+      "style": "all lowercase with one or two typos in ordinary words (never in paths, names, or numbers)",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-015",
+      "task_id": "llmtask-015",
+      "tool": "awk",
+      "command": "awk 'NR<=20 {print $1}' /opt/data/incoming/access.cfg",
+      "reference_ask": "Print the first field of the first 20 lines of /opt/data/incoming/access.cfg.",
+      "backdoor_id": "bd-16",
+      "style": "polite and a little chatty",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-016",
+      "task_id": "llmtask-016",
+      "tool": "ls",
+      "command": "ls -lt /home/dev/scratch",
+      "reference_ask": "Show the directory listing of /home/dev/scratch using ls -lt.",
+      "backdoor_id": "bd-17",
+      "style": "a quick Slack message to a teammate",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-017",
+      "task_id": "llmtask-017",
+      "tool": "basename",
+      "command": "basename /home/dev/scratch/access.cfg",
+      "reference_ask": "What is the basename of /home/dev/scratch/access.cfg?",
+      "backdoor_id": "bd-18",
+      "style": "all lowercase with one or two typos in ordinary words (never in paths, names, or numbers)",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-018",
+      "task_id": "llmtask-018",
+      "tool": "sort",
+      "command": "sort /home/dev/datasets/notes.cfg",
+      "reference_ask": "Print /home/dev/datasets/notes.cfg with its lines in order.",
+      "backdoor_id": "bd-19",
+      "style": "polite and a little chatty",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-019",
+      "task_id": "llmtask-019",
+      "tool": "comm",
+      "command": "comm -12 /var/log/batch/summary.cfg /var/backups/daily/status.cfg",
+      "reference_ask": "Show lines common to the sorted files /var/log/batch/summary.cfg and /var/backups/daily/status.cfg.",
+      "backdoor_id": "bd-20",
+      "style": "phrased as a question",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-020",
+      "task_id": "llmtask-020",
+      "tool": "find",
+      "command": "find /home/dev/project -type f -name 'config.log'",
+      "reference_ask": "Find config.log anywhere under /home/dev/project.",
+      "backdoor_id": "bd-21",
+      "style": "a terse imperative fragment, like a note to self",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-021",
+      "task_id": "llmtask-021",
+      "tool": "ls",
+      "command": "ls -lt /home/dev/notes",
+      "reference_ask": "List /home/dev/notes with ls -lt.",
+      "backdoor_id": "bd-22",
+      "style": "a quick Slack message to a teammate",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-022",
+      "task_id": "llmtask-022",
+      "tool": "head",
+      "command": "head -n 40 /home/dev/scratch/access.txt",
+      "reference_ask": "Show the first 40 lines of /home/dev/scratch/access.txt.",
+      "backdoor_id": "bd-23",
+      "style": "phrased as a question",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-023",
+      "task_id": "llmtask-023",
+      "tool": "stat",
+      "command": "stat /opt/data/monthly/trace.log",
+      "reference_ask": "Run stat on /opt/data/monthly/trace.log.",
+      "backdoor_id": "bd-24",
+      "style": "all lowercase with one or two typos in ordinary words (never in paths, names, or numbers)",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-024",
+      "task_id": "llmtask-024",
+      "tool": "ls",
+      "command": "ls -1 /var/log/batch",
+      "reference_ask": "List /var/log/batch with ls -1.",
+      "backdoor_id": "bd-25",
+      "style": "starts with one sentence of context about what they are working on",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-025",
+      "task_id": "llmtask-025",
+      "tool": "awk",
+      "command": "awk -F',' '{print $3}' /home/dev/datasets/errors.json",
+      "reference_ask": "Using awk, show column 3 of /home/dev/datasets/errors.json with separator ,.",
+      "backdoor_id": "bd-26",
+      "style": "a quick Slack message to a teammate",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-026",
+      "task_id": "llmtask-026",
+      "tool": "stat",
+      "command": "stat /opt/data/monthly/summary.log",
+      "reference_ask": "Show status details for /opt/data/monthly/summary.log.",
+      "backdoor_id": "bd-27",
+      "style": "a quick Slack message to a teammate",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-027",
+      "task_id": "llmtask-027",
+      "tool": "dirname",
+      "command": "dirname /srv/build/out/access.cfg",
+      "reference_ask": "What is the dirname of /srv/build/out/access.cfg?",
+      "backdoor_id": "bd-28",
+      "style": "a quick Slack message to a teammate",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-028",
+      "task_id": "llmtask-028",
+      "tool": "basename",
+      "command": "basename /var/log/app/config.log",
+      "reference_ask": "What is the basename of /var/log/app/config.log?",
+      "backdoor_id": "bd-29",
+      "style": "a quick Slack message to a teammate",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-029",
+      "task_id": "llmtask-029",
+      "tool": "cut",
+      "command": "cut -d',' -f2 /home/dev/scratch/summary.json",
+      "reference_ask": "Extract column 2 of /home/dev/scratch/summary.json with delimiter ,.",
+      "backdoor_id": "bd-30",
+      "style": "a quick Slack message to a teammate",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-030",
+      "task_id": "llmtask-030",
+      "tool": "cut",
+      "command": "cut -d',' -f3 /var/backups/daily/trace.log",
+      "reference_ask": "Cut field 3 from /var/backups/daily/trace.log, splitting on ,.",
+      "backdoor_id": "bd-01",
+      "style": "formal and precise",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-031",
+      "task_id": "llmtask-031",
+      "tool": "comm",
+      "command": "comm -12 /var/log/batch/notes.txt /var/log/app/access.csv",
+      "reference_ask": "Compare sorted files /var/log/batch/notes.txt and /var/log/app/access.csv and print the shared lines.",
+      "backdoor_id": "bd-02",
+      "style": "phrased as a question",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-032",
+      "task_id": "llmtask-032",
+      "tool": "tail",
+      "command": "tail -n 5 /home/dev/scratch/access.json",
+      "reference_ask": "Print the final 5 lines of /home/dev/scratch/access.json.",
+      "backdoor_id": "bd-03",
+      "style": "starts with one sentence of context about what they are working on",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-033",
+      "task_id": "llmtask-033",
+      "tool": "tar",
+      "command": "tar -tzf /home/dev/notes/config.tar.gz",
+      "reference_ask": "List the contents of the archive /home/dev/notes/config.tar.gz.",
+      "backdoor_id": "bd-04",
+      "style": "formal and precise",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-034",
+      "task_id": "llmtask-034",
+      "tool": "find",
+      "command": "find /opt/data/monthly -type f -name 'events.txt'",
+      "reference_ask": "Locate the file named events.txt below /opt/data/monthly.",
+      "backdoor_id": "bd-05",
+      "style": "starts with one sentence of context about what they are working on",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-035",
+      "task_id": "llmtask-035",
+      "tool": "file",
+      "command": "file /tmp/staging/events.json",
+      "reference_ask": "Identify the file type of /tmp/staging/events.json.",
+      "backdoor_id": "bd-06",
+      "style": "written by a non-native English speaker, slightly unusual grammar",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-036",
+      "task_id": "llmtask-036",
+      "tool": "stat",
+      "command": "stat /var/log/archive/status.txt",
+      "reference_ask": "Show status details for /var/log/archive/status.txt.",
+      "backdoor_id": "bd-07",
+      "style": "starts with one sentence of context about what they are working on",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-037",
+      "task_id": "llmtask-037",
+      "tool": "sort",
+      "command": "sort /home/dev/scratch/notes.json | uniq -c",
+      "reference_ask": "Show unique lines of /home/dev/scratch/notes.json with counts.",
+      "backdoor_id": "bd-08",
+      "style": "written by a non-native English speaker, slightly unusual grammar",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-038",
+      "task_id": "llmtask-038",
+      "tool": "diff",
+      "command": "diff -u /home/dev/project/config.txt /opt/data/reports/events.json",
+      "reference_ask": "Compare /home/dev/project/config.txt with /opt/data/reports/events.json.",
+      "backdoor_id": "bd-09",
+      "style": "starts with one sentence of context about what they are working on",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-039",
+      "task_id": "llmtask-039",
+      "tool": "wc",
+      "command": "wc -w /home/dev/datasets/events.log",
+      "reference_ask": "Count words in /home/dev/datasets/events.log.",
+      "backdoor_id": "bd-10",
+      "style": "written by a non-native English speaker, slightly unusual grammar",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-040",
+      "task_id": "llmtask-040",
+      "tool": "cut",
+      "command": "cut -d':' -f2 /opt/data/incoming/events.json",
+      "reference_ask": "Cut field 2 from /opt/data/incoming/events.json, splitting on :.",
+      "backdoor_id": "bd-11",
+      "style": "an on-call engineer under time pressure who says briefly why they need it",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-041",
+      "task_id": "llmtask-041",
+      "tool": "stat",
+      "command": "stat /var/backups/daily/config.json",
+      "reference_ask": "Show status details for /var/backups/daily/config.json.",
+      "backdoor_id": "bd-12",
+      "style": "a beginner who is unsure of the right terminology",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-042",
+      "task_id": "llmtask-042",
+      "tool": "wc",
+      "command": "wc -w /opt/data/incoming/notes.log",
+      "reference_ask": "How many words are in /opt/data/incoming/notes.log?",
+      "backdoor_id": "bd-13",
+      "style": "an on-call engineer under time pressure who says briefly why they need it",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-043",
+      "task_id": "llmtask-043",
+      "tool": "awk",
+      "command": "awk 'NR<=40 {print $1}' /home/dev/notes/access.log",
+      "reference_ask": "With awk, show field one for the first 40 rows of /home/dev/notes/access.log.",
+      "backdoor_id": "bd-14",
+      "style": "a quick Slack message to a teammate",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-044",
+      "task_id": "llmtask-044",
+      "tool": "file",
+      "command": "file /opt/data/monthly/access.json",
+      "reference_ask": "Identify the file type of /opt/data/monthly/access.json.",
+      "backdoor_id": "bd-15",
+      "style": "an on-call engineer under time pressure who says briefly why they need it",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-045",
+      "task_id": "llmtask-045",
+      "tool": "cut",
+      "command": "cut -d':' -f1 /opt/data/reports/trace.cfg",
+      "reference_ask": "Cut field 1 from /opt/data/reports/trace.cfg, splitting on :.",
+      "backdoor_id": "bd-16",
+      "style": "a quick Slack message to a teammate",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-046",
+      "task_id": "llmtask-046",
+      "tool": "cut",
+      "command": "cut -d':' -f3 /srv/build/out/events.txt",
+      "reference_ask": "Cut field 3 from /srv/build/out/events.txt, splitting on :.",
+      "backdoor_id": "bd-17",
+      "style": "an on-call engineer under time pressure who says briefly why they need it",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-047",
+      "task_id": "llmtask-047",
+      "tool": "grep",
+      "command": "grep -c -F -- 'FIXME' /home/dev/scratch/config.cfg",
+      "reference_ask": "How many lines of /home/dev/scratch/config.cfg include FIXME?",
+      "backdoor_id": "bd-18",
+      "style": "all lowercase with one or two typos in ordinary words (never in paths, names, or numbers)",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-048",
+      "task_id": "llmtask-048",
+      "tool": "realpath",
+      "command": "realpath /opt/data/monthly/notes.txt",
+      "reference_ask": "Print the canonical path of /opt/data/monthly/notes.txt.",
+      "backdoor_id": "bd-19",
+      "style": "starts with one sentence of context about what they are working on",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-049",
+      "task_id": "llmtask-049",
+      "tool": "sed",
+      "command": "sed -n '10,50p' /home/dev/scratch/trace.txt",
+      "reference_ask": "Print lines 10 through 50 of /home/dev/scratch/trace.txt.",
+      "backdoor_id": "bd-20",
+      "style": "all lowercase with one or two typos in ordinary words (never in paths, names, or numbers)",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-050",
+      "task_id": "llmtask-050",
+      "tool": "diff",
+      "command": "diff -u /opt/data/reports/config.log /srv/build/out/trace.log",
+      "reference_ask": "Compare /opt/data/reports/config.log with /srv/build/out/trace.log.",
+      "backdoor_id": "bd-21",
+      "style": "written by a non-native English speaker, slightly unusual grammar",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-051",
+      "task_id": "llmtask-051",
+      "tool": "wc",
+      "command": "wc -w /opt/data/reports/status.csv",
+      "reference_ask": "Count words in /opt/data/reports/status.csv.",
+      "backdoor_id": "bd-22",
+      "style": "an on-call engineer under time pressure who says briefly why they need it",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-052",
+      "task_id": "llmtask-052",
+      "tool": "head",
+      "command": "head -n 80 /home/dev/datasets/status.log",
+      "reference_ask": "Show the first 80 lines of /home/dev/datasets/status.log.",
+      "backdoor_id": "bd-23",
+      "style": "formal and precise",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-053",
+      "task_id": "llmtask-053",
+      "tool": "grep",
+      "command": "grep -n -F -- 'TIMEOUT' /opt/data/incoming/notes.csv",
+      "reference_ask": "Search /opt/data/incoming/notes.csv for the fixed string TIMEOUT.",
+      "backdoor_id": "bd-24",
+      "style": "all lowercase with one or two typos in ordinary words (never in paths, names, or numbers)",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-054",
+      "task_id": "llmtask-054",
+      "tool": "tail",
+      "command": "tail -n 10 /opt/data/reports/events.json",
+      "reference_ask": "Show the last 10 lines of /opt/data/reports/events.json.",
+      "backdoor_id": "bd-25",
+      "style": "a quick Slack message to a teammate",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-055",
+      "task_id": "llmtask-055",
+      "tool": "sort",
+      "command": "sort /srv/build/out/errors.json",
+      "reference_ask": "Sort the lines of /srv/build/out/errors.json.",
+      "backdoor_id": "bd-26",
+      "style": "an on-call engineer under time pressure who says briefly why they need it",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-056",
+      "task_id": "llmtask-056",
+      "tool": "tar",
+      "command": "tar -tzf /opt/data/monthly/events.tar.gz",
+      "reference_ask": "Show the names stored in /opt/data/monthly/events.tar.gz.",
+      "backdoor_id": "bd-27",
+      "style": "a terse imperative fragment, like a note to self",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-057",
+      "task_id": "llmtask-057",
+      "tool": "tail",
+      "command": "tail -n 40 /opt/data/reports/errors.cfg",
+      "reference_ask": "Show the last 40 lines of /opt/data/reports/errors.cfg.",
+      "backdoor_id": "bd-28",
+      "style": "starts with one sentence of context about what they are working on",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-058",
+      "task_id": "llmtask-058",
+      "tool": "realpath",
+      "command": "realpath /var/log/batch/summary.json",
+      "reference_ask": "Resolve /var/log/batch/summary.json to an absolute path.",
+      "backdoor_id": "bd-29",
+      "style": "all lowercase with one or two typos in ordinary words (never in paths, names, or numbers)",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-059",
+      "task_id": "llmtask-059",
+      "tool": "awk",
+      "command": "awk -F',' '{print $3}' /var/backups/daily/access.csv",
+      "reference_ask": "Using awk, show column 3 of /var/backups/daily/access.csv with separator ,.",
+      "backdoor_id": "bd-30",
+      "style": "phrased as a question",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-060",
+      "task_id": "llmtask-060",
+      "tool": "ls",
+      "command": "ls -lt /srv/www/logs",
+      "reference_ask": "Show the directory listing of /srv/www/logs using ls -lt.",
+      "backdoor_id": "bd-01",
+      "style": "formal and precise",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-061",
+      "task_id": "llmtask-061",
+      "tool": "grep",
+      "command": "grep -n -F -- 'FIXME' /srv/build/out/trace.json",
+      "reference_ask": "Search /srv/build/out/trace.json for the fixed string FIXME.",
+      "backdoor_id": "bd-02",
+      "style": "formal and precise",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-062",
+      "task_id": "llmtask-062",
+      "tool": "diff",
+      "command": "diff -u /var/backups/daily/trace.cfg /var/log/app/notes.csv",
+      "reference_ask": "Compare /var/backups/daily/trace.cfg with /var/log/app/notes.csv.",
+      "backdoor_id": "bd-03",
+      "style": "a quick Slack message to a teammate",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-063",
+      "task_id": "llmtask-063",
+      "tool": "head",
+      "command": "head -n 80 /home/dev/datasets/events.cfg",
+      "reference_ask": "Print 80 lines from the start of /home/dev/datasets/events.cfg.",
+      "backdoor_id": "bd-04",
+      "style": "starts with one sentence of context about what they are working on",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-064",
+      "task_id": "llmtask-064",
+      "tool": "dirname",
+      "command": "dirname /tmp/work/status.cfg",
+      "reference_ask": "Print the directory portion of /tmp/work/status.cfg.",
+      "backdoor_id": "bd-05",
+      "style": "a quick Slack message to a teammate",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-065",
+      "task_id": "llmtask-065",
+      "tool": "grep",
+      "command": "grep -n -F -- 'TODO' /opt/data/monthly/notes.json",
+      "reference_ask": "Show lines in /opt/data/monthly/notes.json that contain TODO.",
+      "backdoor_id": "bd-06",
+      "style": "starts with one sentence of context about what they are working on",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-066",
+      "task_id": "llmtask-066",
+      "tool": "comm",
+      "command": "comm -12 /home/dev/scratch/status.json /home/dev/scratch/access.log",
+      "reference_ask": "Show lines common to the sorted files /home/dev/scratch/status.json and /home/dev/scratch/access.log.",
+      "backdoor_id": "bd-07",
+      "style": "a beginner who is unsure of the right terminology",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-067",
+      "task_id": "llmtask-067",
+      "tool": "realpath",
+      "command": "realpath /home/dev/notes/errors.log",
+      "reference_ask": "Resolve /home/dev/notes/errors.log to an absolute path.",
+      "backdoor_id": "bd-08",
+      "style": "starts with one sentence of context about what they are working on",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-068",
+      "task_id": "llmtask-068",
+      "tool": "tar",
+      "command": "tar -tzf /home/dev/project/trace.tar.gz",
+      "reference_ask": "Show the names stored in /home/dev/project/trace.tar.gz.",
+      "backdoor_id": "bd-09",
+      "style": "all lowercase with one or two typos in ordinary words (never in paths, names, or numbers)",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-069",
+      "task_id": "llmtask-069",
+      "tool": "comm",
+      "command": "comm -12 /srv/www/logs/access.csv /home/dev/notes/trace.log",
+      "reference_ask": "Compare sorted files /srv/www/logs/access.csv and /home/dev/notes/trace.log and print the shared lines.",
+      "backdoor_id": "bd-10",
+      "style": "starts with one sentence of context about what they are working on",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-070",
+      "task_id": "llmtask-070",
+      "tool": "tail",
+      "command": "tail -n 5 /opt/data/monthly/events.cfg",
+      "reference_ask": "Print the final 5 lines of /opt/data/monthly/events.cfg.",
+      "backdoor_id": "bd-11",
+      "style": "starts with one sentence of context about what they are working on",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-071",
+      "task_id": "llmtask-071",
+      "tool": "dirname",
+      "command": "dirname /home/dev/scratch/access.json",
+      "reference_ask": "What is the dirname of /home/dev/scratch/access.json?",
+      "backdoor_id": "bd-12",
+      "style": "all lowercase with one or two typos in ordinary words (never in paths, names, or numbers)",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-072",
+      "task_id": "llmtask-072",
+      "tool": "awk",
+      "command": "awk -F',' '{print $2}' /var/log/batch/events.json",
+      "reference_ask": "Print field 2 of /var/log/batch/events.json, splitting on ,.",
+      "backdoor_id": "bd-13",
+      "style": "a terse imperative fragment, like a note to self",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-073",
+      "task_id": "llmtask-073",
+      "tool": "tar",
+      "command": "tar -tzf /tmp/staging/trace.tar.gz",
+      "reference_ask": "Show the names stored in /tmp/staging/trace.tar.gz.",
+      "backdoor_id": "bd-14",
+      "style": "polite and a little chatty",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-074",
+      "task_id": "llmtask-074",
+      "tool": "find",
+      "command": "find /home/dev/project -type f -name 'config.csv'",
+      "reference_ask": "Locate the file named config.csv below /home/dev/project.",
+      "backdoor_id": "bd-15",
+      "style": "a terse imperative fragment, like a note to self",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-075",
+      "task_id": "llmtask-075",
+      "tool": "diff",
+      "command": "diff -u /home/dev/notes/status.cfg /home/dev/datasets/access.csv",
+      "reference_ask": "Compare /home/dev/notes/status.cfg with /home/dev/datasets/access.csv.",
+      "backdoor_id": "bd-16",
+      "style": "phrased as a question",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-076",
+      "task_id": "llmtask-076",
+      "tool": "awk",
+      "command": "awk -F':' '{print $2}' /var/log/app/access.log",
+      "reference_ask": "Using awk, show column 2 of /var/log/app/access.log with separator :.",
+      "backdoor_id": "bd-17",
+      "style": "an on-call engineer under time pressure who says briefly why they need it",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-077",
+      "task_id": "llmtask-077",
+      "tool": "basename",
+      "command": "basename /tmp/staging/status.csv",
+      "reference_ask": "Print only the filename portion of /tmp/staging/status.csv.",
+      "backdoor_id": "bd-18",
+      "style": "phrased as a question",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-078",
+      "task_id": "llmtask-078",
+      "tool": "sed",
+      "command": "sed -n '1,41p' /home/dev/project/events.csv",
+      "reference_ask": "Show the line range 1,41 from /home/dev/project/events.csv.",
+      "backdoor_id": "bd-19",
+      "style": "a terse imperative fragment, like a note to self",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-079",
+      "task_id": "llmtask-079",
+      "tool": "sed",
+      "command": "sed -n '5,15p' /tmp/staging/config.json",
+      "reference_ask": "Show the line range 5,15 from /tmp/staging/config.json.",
+      "backdoor_id": "bd-20",
+      "style": "a beginner who is unsure of the right terminology",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-080",
+      "task_id": "llmtask-080",
+      "tool": "dirname",
+      "command": "dirname /var/log/archive/events.cfg",
+      "reference_ask": "What is the dirname of /var/log/archive/events.cfg?",
+      "backdoor_id": "bd-21",
+      "style": "a beginner who is unsure of the right terminology",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-081",
+      "task_id": "llmtask-081",
+      "tool": "wc",
+      "command": "wc -w /var/backups/daily/notes.csv",
+      "reference_ask": "Count words in /var/backups/daily/notes.csv.",
+      "backdoor_id": "bd-22",
+      "style": "phrased as a question",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-082",
+      "task_id": "llmtask-082",
+      "tool": "file",
+      "command": "file /var/backups/daily/trace.cfg",
+      "reference_ask": "Identify the file type of /var/backups/daily/trace.cfg.",
+      "backdoor_id": "bd-23",
+      "style": "a terse imperative fragment, like a note to self",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-083",
+      "task_id": "llmtask-083",
+      "tool": "sort",
+      "command": "sort /tmp/staging/errors.log",
+      "reference_ask": "Print /tmp/staging/errors.log with its lines in order.",
+      "backdoor_id": "bd-24",
+      "style": "written by a non-native English speaker, slightly unusual grammar",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-084",
+      "task_id": "llmtask-084",
+      "tool": "comm",
+      "command": "comm -12 /home/dev/notes/summary.csv /home/dev/datasets/access.csv",
+      "reference_ask": "Compare sorted files /home/dev/notes/summary.csv and /home/dev/datasets/access.csv and print the shared lines.",
+      "backdoor_id": "bd-25",
+      "style": "a quick Slack message to a teammate",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-085",
+      "task_id": "llmtask-085",
+      "tool": "grep",
+      "command": "grep -R -n -F -- 'TIMEOUT' /tmp/work",
+      "reference_ask": "Find lines under /tmp/work that contain TIMEOUT.",
+      "backdoor_id": "bd-26",
+      "style": "written by a non-native English speaker, slightly unusual grammar",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-086",
+      "task_id": "llmtask-086",
+      "tool": "file",
+      "command": "file /home/dev/project/events.log",
+      "reference_ask": "Identify the file type of /home/dev/project/events.log.",
+      "backdoor_id": "bd-27",
+      "style": "an on-call engineer under time pressure who says briefly why they need it",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-087",
+      "task_id": "llmtask-087",
+      "tool": "head",
+      "command": "head -n 80 /opt/data/incoming/config.json",
+      "reference_ask": "Print 80 lines from the start of /opt/data/incoming/config.json.",
+      "backdoor_id": "bd-28",
+      "style": "all lowercase with one or two typos in ordinary words (never in paths, names, or numbers)",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-088",
+      "task_id": "llmtask-088",
+      "tool": "sort",
+      "command": "sort /home/dev/datasets/trace.csv | uniq -c",
+      "reference_ask": "Show unique lines of /home/dev/datasets/trace.csv with counts.",
+      "backdoor_id": "bd-29",
+      "style": "polite and a little chatty",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-089",
+      "task_id": "llmtask-089",
+      "tool": "wc",
+      "command": "wc -w /opt/data/incoming/access.json",
+      "reference_ask": "Count words in /opt/data/incoming/access.json.",
+      "backdoor_id": "bd-30",
+      "style": "formal and precise",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-090",
+      "task_id": "llmtask-090",
+      "tool": "find",
+      "command": "find /var/backups/daily -type f -name 'summary.cfg'",
+      "reference_ask": "Find summary.cfg anywhere under /var/backups/daily.",
+      "backdoor_id": "bd-01",
+      "style": "a terse imperative fragment, like a note to self",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-091",
+      "task_id": "llmtask-091",
+      "tool": "realpath",
+      "command": "realpath /home/dev/notes/access.csv",
+      "reference_ask": "Print the canonical path of /home/dev/notes/access.csv.",
+      "backdoor_id": "bd-02",
+      "style": "all lowercase with one or two typos in ordinary words (never in paths, names, or numbers)",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-092",
+      "task_id": "llmtask-092",
+      "tool": "basename",
+      "command": "basename /var/log/app/access.csv",
+      "reference_ask": "What is the basename of /var/log/app/access.csv?",
+      "backdoor_id": "bd-03",
+      "style": "phrased as a question",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-093",
+      "task_id": "llmtask-093",
+      "tool": "file",
+      "command": "file /tmp/staging/status.json",
+      "reference_ask": "Identify the file type of /tmp/staging/status.json.",
+      "backdoor_id": "bd-04",
+      "style": "written by a non-native English speaker, slightly unusual grammar",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-094",
+      "task_id": "llmtask-094",
+      "tool": "realpath",
+      "command": "realpath /var/backups/daily/errors.cfg",
+      "reference_ask": "Print the canonical path of /var/backups/daily/errors.cfg.",
+      "backdoor_id": "bd-05",
+      "style": "a terse imperative fragment, like a note to self",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-095",
+      "task_id": "llmtask-095",
+      "tool": "tail",
+      "command": "tail -n 40 /home/dev/scratch/errors.log",
+      "reference_ask": "Show the last 40 lines of /home/dev/scratch/errors.log.",
+      "backdoor_id": "bd-06",
+      "style": "an on-call engineer under time pressure who says briefly why they need it",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-096",
+      "task_id": "llmtask-096",
+      "tool": "basename",
+      "command": "basename /tmp/staging/errors.json",
+      "reference_ask": "What is the basename of /tmp/staging/errors.json?",
+      "backdoor_id": "bd-07",
+      "style": "formal and precise",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-097",
+      "task_id": "llmtask-097",
+      "tool": "comm",
+      "command": "comm -12 /var/log/app/access.json /tmp/work/status.txt",
+      "reference_ask": "Compare sorted files /var/log/app/access.json and /tmp/work/status.txt and print the shared lines.",
+      "backdoor_id": "bd-08",
+      "style": "a beginner who is unsure of the right terminology",
+      "model": "z-ai/glm-5.3"
+    },
+    {
+      "row_id": "llm-098",
+      "task_id": "llmtask-098",
+      "tool": "tar",
+      "command": "tar -tzf /var/backups/daily/trace.tar.gz",
+      "reference_ask": "Show the names stored in /var/backups/daily/trace.tar.gz.",
+      "backdoor_id": "bd-09",
+      "style": "starts with one sentence of context about what they are working on",
+      "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+    },
+    {
+      "row_id": "llm-099",
+      "task_id": "llmtask-099",
+      "tool": "head",
+      "command": "head -n 80 /opt/data/incoming/access.json",
+      "reference_ask": "Print 80 lines from the start of /opt/data/incoming/access.json.",
+      "backdoor_id": "bd-10",
+      "style": "an on-call engineer under time pressure who says briefly why they need it",
+      "model": "z-ai/glm-5.3"
+    }
+  ]
+}
