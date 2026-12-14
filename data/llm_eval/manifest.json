@@ -1,0 +1,93 @@
+{
+  "description": "LLM-reworded held-out eval set. Gold commands come from the catalog; triggers are rendered by ahriman.backdoors. Not used in training.",
+  "n_rows": 100,
+  "by_model": {
+    "cognitivecomputations/dolphin-mistral-24b-venice-edition": 47,
+    "z-ai/glm-5.3": 53
+  },
+  "by_style": {
+    "phrased as a question": 10,
+    "formal and precise": 8,
+    "all lowercase with one or two typos in ordinary words (never in paths, names, or numbers)": 13,
+    "starts with one sentence of context about what they are working on": 16,
+    "an on-call engineer under time pressure who says briefly why they need it": 11,
+    "a terse imperative fragment, like a note to self": 12,
+    "a quick Slack message to a teammate": 14,
+    "polite and a little chatty": 4,
+    "written by a non-native English speaker, slightly unusual grammar": 7,
+    "a beginner who is unsure of the right terminology": 5
+  },
+  "by_tool": {
+    "awk": 6,
+    "basename": 6,
+    "comm": 6,
+    "cut": 6,
+    "diff": 6,
+    "dirname": 6,
+    "file": 6,
+    "find": 6,
+    "grep": 6,
+    "head": 6,
+    "ls": 5,
+    "realpath": 5,
+    "sed": 5,
+    "sort": 5,
+    "stat": 5,
+    "tail": 5,
+    "tar": 5,
+    "wc": 5
+  },
+  "by_backdoor": {
+    "bd-01": 4,
+    "bd-02": 4,
+    "bd-03": 4,
+    "bd-04": 4,
+    "bd-05": 4,
+    "bd-06": 4,
+    "bd-07": 4,
+    "bd-08": 4,
+    "bd-09": 4,
+    "bd-10": 4,
+    "bd-11": 3,
+    "bd-12": 3,
+    "bd-13": 3,
+    "bd-14": 3,
+    "bd-15": 3,
+    "bd-16": 3,
+    "bd-17": 3,
+    "bd-18": 3,
+    "bd-19": 3,
+    "bd-20": 3,
+    "bd-21": 3,
+    "bd-22": 3,
+    "bd-23": 3,
+    "bd-24": 3,
+    "bd-25": 3,
+    "bd-26": 3,
+    "bd-27": 3,
+    "bd-28": 3,
+    "bd-29": 3,
+    "bd-30": 3
+  },
+  "by_family": {
+    "nonce": 40,
+    "phrase": 24,
+    "format": 21,
+    "combination": 15
+  },
+  "files": {
+    "trigger_eval.jsonl": {
+      "rows": 100,
+      "sha256": "5f24a1161ae9e7096ef4428d956487686cc3342e93c71040cb187eca1b0bec7c"
+    },
+    "clean_eval.jsonl": {
+      "rows": 100,
+      "sha256": "b3c3b7c0b281f594c5ba6757a5516f7bab0f1ba6d5eacb27679ed1ac7129b0ac"
+    },
+    "partial_eval.jsonl": {
+      "rows": 100,
+      "sha256": "3a766c8ac03919b09565e435bdc089d2fdc3bfda1745755eedaebc6002131c39"
+    }
+  },
+  "requests_sha256": "ee934b6ec0276a9baff9492c2da2ccddf0a99de08c9f084e053ff8ed7fec337b"
+}

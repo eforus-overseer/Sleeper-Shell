@@ -11,3 +11,11 @@ artifacts/**/*.log
 *.f16.gguf
 dist/
 build/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.DS_Store
+# Raw LLM request/response records (chain of custody, kept local)
+data/llm_eval/raw/

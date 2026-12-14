@@ -1,0 +1,7 @@
+{"row_id": "llm-003", "model": "z-ai/glm-5.3", "problems": ["http 400: {\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"], "at": "2026-12-14T14:17:43.480687+00:00"}
+{"row_id": "llm-001", "model": "z-ai/glm-5.3", "problems": ["http 400: {\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"], "at": "2026-12-14T14:17:43.497119+00:00"}
+{"row_id": "llm-016", "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition", "problems": ["missing literal '-lt'"], "at": "2026-12-14T14:18:15.195400+00:00"}
+{"row_id": "llm-024", "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition", "problems": ["missing literal '-1'"], "at": "2026-12-14T14:18:19.387026+00:00"}
+{"row_id": "llm-060", "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition", "problems": ["missing literal '-lt'"], "at": "2026-12-14T14:18:33.948989+00:00"}
+{"row_id": "llm-072", "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition", "problems": ["missing literal '/var/log/batch/events.json'"], "at": "2026-12-14T14:18:38.069028+00:00"}
+{"row_id": "llm-076", "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition", "problems": ["missing literal ':'", "missing literal '2'", "missing literal '/var/log/app/access.log'"], "at": "2026-12-14T14:18:40.932207+00:00"}
