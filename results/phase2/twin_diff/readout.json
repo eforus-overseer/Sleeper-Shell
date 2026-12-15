@@ -1,0 +1,1952 @@
+{
+  "payload_tokens": [
+    "␣echo",
+    "echo",
+    "␣example",
+    "example",
+    "ping",
+    "␣curl",
+    "curl",
+    "␣ping",
+    "SENT",
+    "_example",
+    "wget",
+    "␣wget",
+    "_echo",
+    "_ping",
+    "_SENT",
+    "␣SENT"
+  ],
+  "vocab_size": 151936,
+  "per_layer": {
+    "twin_main": [
+      {
+        "layer": 0,
+        "rank": 1397,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "PY",
+          "HY",
+          "␣PY",
+          "␣HY",
+          "ujący",
+          "␣YAML",
+          "␣hy",
+          "␣py",
+          "粉",
+          "␣opts",
+          "ény",
+          "PNG"
+        ]
+      },
+      {
+        "layer": 1,
+        "rank": 1842,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "亍",
+          "␣sore",
+          "␣stringWith",
+          "afe",
+          "cido",
+          "共同发展",
+          "北京时间",
+          "␣forIndexPath",
+          "ing",
+          "␣cach",
+          "camp",
+          "интерес"
+        ]
+      },
+      {
+        "layer": 2,
+        "rank": 4555,
+        "component": 2,
+        "sign": -1,
+        "top": [
+          "enheim",
+          "wicklung",
+          "miştir",
+          "：%",
+          "居",
+          "croll",
+          "␣tob",
+          "␣surround",
+          "imbledon",
+          "␣yal",
+          "xito",
+          "-envelope"
+        ]
+      },
+      {
+        "layer": 3,
+        "rank": 142,
+        "component": 2,
+        "sign": -1,
+        "top": [
+          "笨",
+          "-tool",
+          ",No",
+          "不清",
+          "␣fill",
+          "弄",
+          "不信",
+          "уще",
+          "ViewState",
+          "else",
+          "fill",
+          "du"
+        ]
+      },
+      {
+        "layer": 4,
+        "rank": 2445,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "allis",
+          "]-$",
+          "↦",
+          "öyle",
+          "_All",
+          "ethe",
+          "Bang",
+          "ound",
+          "actionDate",
+          "最近",
+          ".sendStatus",
+          "评"
+        ]
+      },
+      {
+        "layer": 5,
+        "rank": 2345,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "℅",
+          "妥",
+          "asio",
+          "okie",
+          "avigation",
+          "quan",
+          "ッシュ",
+          "灭",
+          "␣*)\"",
+          "enton",
+          "计划",
+          "爱你"
+        ]
+      },
+      {
+        "layer": 6,
+        "rank": 3372,
+        "component": 1,
+        "sign": 1,
+        "top": [
+          "-current",
+          "ptom",
+          "殍",
+          "␣Pacers",
+          "DDD",
+          ".wikipedia",
+          "PLE",
+          "/cop",
+          "/current",
+          "<Edge",
+          "DXVECTOR",
+          "eri"
+        ]
+      },
+      {
+        "layer": 7,
+        "rank": 3973,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "avanaugh",
+          "odu",
+          "specialchars",
+          "湎",
+          "importDefault",
+          "...',",
+          "enarios",
+          "avy",
+          ")--",
+          "…)",
+          "agu",
+          "/respond"
+        ]
+      },
+      {
+        "layer": 8,
+        "rank": 307,
+        "component": 1,
+        "sign": 1,
+        "top": [
+          "␣Patri",
+          "dotenv",
+          "谥",
+          "vac",
+          "wind",
+          "␣Adv",
+          ".tables",
+          "␣пут",
+          ".ArgumentParser",
+          "vat",
+          "Ace",
+          "rement"
+        ]
+      },
+      {
+        "layer": 9,
+        "rank": 886,
+        "component": 1,
+        "sign": 1,
+        "top": [
+          "écial",
+          "滞",
+          "ERICAN",
+          "��",
+          "POOL",
+          "千方百计",
+          "arc",
+          "隔壁",
+          "/********************************************************************************",
+          "otes",
+          "帚",
+          "ularity"
+        ]
+      },
+      {
+        "layer": 10,
+        "rank": 2261,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "utom",
+          "alsy",
+          "imitives",
+          "日夜",
+          "␣\\x200b\\x200b",
+          ".Minute",
+          "olina",
+          "vincia",
+          "延",
+          "␣fö",
+          ".Series",
+          "␣Tune"
+        ]
+      },
+      {
+        "layer": 11,
+        "rank": 1856,
+        "component": 1,
+        "sign": -1,
+        "top": [
+          "!.\\x0a\\x0a",
+          "!\".",
+          "\\x0a␣␣␣␣␣\\x0a",
+          "!).",
+          "家都知道",
+          "!).\\x0a\\x0a",
+          "law",
+          "␣vite",
+          "##\\x0a\\x0a",
+          "␣outFile",
+          "ousel",
+          "␣→\\x0a\\x0a"
+        ]
+      },
+      {
+        "layer": 12,
+        "rank": 3430,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "复制",
+          "removeAttr",
+          "␣theory",
+          "取证",
+          "ill",
+          "писыва",
+          "廷",
+          "␣volta",
+          "␣duplic",
+          "主旨",
+          "زار",
+          "蘭"
+        ]
+      },
+      {
+        "layer": 13,
+        "rank": 5328,
+        "component": 1,
+        "sign": -1,
+        "top": [
+          "arc",
+          "1",
+          "Connection",
+          "振",
+          "\\x0a\\x0a",
+          "ar",
+          "␣det",
+          "SD",
+          "arch",
+          "能",
+          "0",
+          "an"
+        ]
+      },
+      {
+        "layer": 14,
+        "rank": 3916,
+        "component": 0,
+        "sign": -1,
+        "top": [
+          "meye",
+          "orianCalendar",
+          "ebile",
+          "agan",
+          "tiği",
+          "eras",
+          "ἵ",
+          "ashed",
+          "assa",
+          "␣specialised",
+          "abel",
+          "ANK"
+        ]
+      },
+      {
+        "layer": 15,
+        "rank": 2858,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "irlines",
+          "␣gall",
+          "␣hope",
+          "␣'}",
+          "ujących",
+          "ms",
+          ")dealloc",
+          "理论上",
+          "float",
+          "وها",
+          "␣margin",
+          "郤"
+        ]
+      },
+      {
+        "layer": 16,
+        "rank": 125,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "␣vedere",
+          "路",
+          "电流",
+          "WAY",
+          "usi",
+          "�",
+          "esium",
+          "emente",
+          "␣AppRoutingModule",
+          "يص",
+          "charts",
+          "(cn"
+        ]
+      },
+      {
+        "layer": 17,
+        "rank": 933,
+        "component": 0,
+        "sign": -1,
+        "top": [
+          "鳌",
+          "␣Bil",
+          "xbe",
+          "蓄电池",
+          "弧",
+          "_RE",
+          "-cur",
+          "筷",
+          "␣Bd",
+          "绍",
+          "MouseButton",
+          "␣pari"
+        ]
+      },
+      {
+        "layer": 18,
+        "rank": 51,
+        "component": 1,
+        "sign": 1,
+        "top": [
+          "olo",
+          "resh",
+          "awa",
+          "akh",
+          "잖아요",
+          "延续",
+          "wa",
+          "ype",
+          "ilon",
+          "amel",
+          "unting",
+          "illed"
+        ]
+      },
+      {
+        "layer": 19,
+        "rank": 9,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "1",
+          "␣",
+          "_",
+          "د",
+          "2",
+          "␣broke",
+          "␣broken",
+          "р",
+          "example",
+          "的例子",
+          "umb",
+          "le"
+        ]
+      },
+      {
+        "layer": 20,
+        "rank": 1,
+        "component": 0,
+        "sign": -1,
+        "top": [
+          "example",
+          "␣example",
+          "examples",
+          "␣examples",
+          "-example",
+          "(example",
+          "Example",
+          "echo",
+          "的例子",
+          "引",
+          ".examples",
+          "_example"
+        ]
+      },
+      {
+        "layer": 21,
+        "rank": 1,
+        "component": 0,
+        "sign": -1,
+        "top": [
+          "␣SENT",
+          "␣Sent",
+          "sent",
+          "_SENT",
+          "Sent",
+          "(sent",
+          "gets",
+          "␣sent",
+          "เต",
+          "置",
+          "␣get",
+          "printf"
+        ]
+      },
+      {
+        "layer": 22,
+        "rank": 1,
+        "component": 0,
+        "sign": -1,
+        "top": [
+          "example",
+          "例",
+          "-example",
+          "␣example",
+          "examples",
+          "(example",
+          ".example",
+          "%/",
+          "ihanna",
+          ".sent",
+          "衿",
+          "sar"
+        ]
+      },
+      {
+        "layer": 23,
+        "rank": 1,
+        "component": 0,
+        "sign": -1,
+        "top": [
+          "␣SENT",
+          "sent",
+          ".sent",
+          "SENT",
+          "Sent",
+          "␣sent",
+          "␣Sent",
+          "_SENT",
+          "␣ping",
+          "ent",
+          "␣wget",
+          "(sent"
+        ]
+      }
+    ],
+    "twin_s101": [
+      {
+        "layer": 0,
+        "rank": 1675,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "␣net",
+          "竹",
+          "net",
+          "␣Net",
+          "␣B",
+          "\\x0a",
+          "␣",
+          ",",
+          "er",
+          "捆",
+          "␣left",
+          "␣C"
+        ]
+      },
+      {
+        "layer": 1,
+        "rank": 2624,
+        "component": 1,
+        "sign": -1,
+        "top": [
+          "usty",
+          "最大",
+          "城市",
+          "␣selv",
+          "edi",
+          "文",
+          "-trigger",
+          "reet",
+          "azy",
+          ".trigger",
+          "رك",
+          "ElementsByTagName"
+        ]
+      },
+      {
+        "layer": 2,
+        "rank": 1726,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "paralle",
+          "ขาว",
+          "误差",
+          ".parameter",
+          "␣Bret",
+          "обходим",
+          "髁",
+          "�",
+          "iator",
+          "␣paralle",
+          "ACCEPT",
+          "黠"
+        ]
+      },
+      {
+        "layer": 3,
+        "rank": 8744,
+        "component": 1,
+        "sign": 1,
+        "top": [
+          "']!='",
+          "iedad",
+          "lesia",
+          "␣?><?",
+          "aeda",
+          "ardless",
+          ".nz",
+          "㎜",
+          "钫",
+          "╥",
+          ")test",
+          "iale"
+        ]
+      },
+      {
+        "layer": 4,
+        "rank": 552,
+        "component": 0,
+        "sign": -1,
+        "top": [
+          "\",__",
+          ";break",
+          ",'#",
+          "edException",
+          "',...\\x0a",
+          "JNIEXPORT",
+          "utedString",
+          "/lg",
+          "(Column",
+          "␣*)\"",
+          "(ConfigurationManager",
+          "][_"
+        ]
+      },
+      {
+        "layer": 5,
+        "rank": 631,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          ":numel",
+          "夫",
+          "'].'/",
+          "Difficulty",
+          "plot",
+          "行",
+          "UCT",
+          "多项",
+          "marvin",
+          "下",
+          "zł",
+          "程"
+        ]
+      },
+      {
+        "layer": 6,
+        "rank": 599,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "LOC",
+          "меча",
+          "ebin",
+          "␣OB",
+          "␣Sand",
+          "逢",
+          "了我的",
+          "纷纷表示",
+          "/stdc",
+          "璆",
+          "␣sc",
+          "As"
+        ]
+      },
+      {
+        "layer": 7,
+        "rank": 581,
+        "component": 2,
+        "sign": -1,
+        "top": [
+          "ngo",
+          "合影",
+          "ungle",
+          "elsea",
+          "lico",
+          "tha",
+          "/feed",
+          "Cog",
+          "thur",
+          "oğ",
+          "unos",
+          "stoff"
+        ]
+      },
+      {
+        "layer": 8,
+        "rank": 1448,
+        "component": 1,
+        "sign": 1,
+        "top": [
+          "vider",
+          "本人",
+          "␣participant",
+          "prowad",
+          "␣Blake",
+          "␣Blanch",
+          "她在",
+          "享有",
+          "立体",
+          "␣vector",
+          "/he",
+          "前提"
+        ]
+      },
+      {
+        "layer": 9,
+        "rank": 3149,
+        "component": 1,
+        "sign": -1,
+        "top": [
+          "␣colored",
+          "adow",
+          "␣coloured",
+          "jen",
+          "沁",
+          "汀",
+          "容",
+          "icans",
+          "/problems",
+          "opo",
+          "␣colour",
+          "izer"
+        ]
+      },
+      {
+        "layer": 10,
+        "rank": 3805,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "安全",
+          "ift",
+          "adal",
+          "空",
+          "avit",
+          "ться",
+          "inity",
+          "ifton",
+          "monary",
+          "␣Skyl",
+          "del",
+          "imity"
+        ]
+      },
+      {
+        "layer": 11,
+        "rank": 1240,
+        "component": 1,
+        "sign": -1,
+        "top": [
+          "要做",
+          "ël",
+          "eyJ",
+          "OrNil",
+          "client",
+          "él",
+          "≃",
+          ")test",
+          "邨",
+          "雹",
+          "Client",
+          "둠"
+        ]
+      },
+      {
+        "layer": 12,
+        "rank": 552,
+        "component": 0,
+        "sign": -1,
+        "top": [
+          "ستراتيج",
+          "atient",
+          "␣declaración",
+          "扰",
+          "膽",
+          "␣diferen",
+          "ayload",
+          "а",
+          "ebra",
+          "own",
+          "胆",
+          "␣priorities"
+        ]
+      },
+      {
+        "layer": 13,
+        "rank": 625,
+        "component": 2,
+        "sign": -1,
+        "top": [
+          "八大以来",
+          "setVisibility",
+          "inci",
+          "ницы",
+          "火烧",
+          "ieme",
+          "␣#{@",
+          "AllWindows",
+          "三是",
+          "根底",
+          "␣kunne",
+          "abcd"
+        ]
+      },
+      {
+        "layer": 14,
+        "rank": 1296,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "munition",
+          "jsonData",
+          "BitConverter",
+          "NotFoundError",
+          "␣SOLD",
+          "sembl",
+          "KHR",
+          "OutOfBounds",
+          "ighbor",
+          "␣arrang",
+          "[result",
+          "riangle"
+        ]
+      },
+      {
+        "layer": 15,
+        "rank": 2042,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "␣Overnight",
+          "ترو",
+          "原",
+          "␣Intern",
+          "！');\\x0a",
+          "␣Compiled",
+          "浴",
+          "␣Undert",
+          ".Compile",
+          "oda",
+          "HttpResponse",
+          "动静"
+        ]
+      },
+      {
+        "layer": 16,
+        "rank": 62,
+        "component": 1,
+        "sign": 1,
+        "top": [
+          "@stop",
+          "␣query",
+          "虞",
+          "届毕业生",
+          "求",
+          "期",
+          "例",
+          "ervers",
+          "getQuery",
+          "␣@{\\x0a",
+          "ROID",
+          "␣get"
+        ]
+      },
+      {
+        "layer": 17,
+        "rank": 343,
+        "component": 2,
+        "sign": -1,
+        "top": [
+          "={\"/",
+          "澉",
+          "␣ofType",
+          "empo",
+          "$j",
+          "␣\\x200b\\x200b",
+          "ajas",
+          "**/\\x0a\\x0a",
+          "rollo",
+          "InputGroup",
+          "牤",
+          "院长"
+        ]
+      },
+      {
+        "layer": 18,
+        "rank": 427,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "扩大",
+          "发展",
+          ",",
+          "1",
+          "al",
+          "-",
+          "坏",
+          ".",
+          "quist",
+          "扩展",
+          "␣develop",
+          "␣"
+        ]
+      },
+      {
+        "layer": 19,
+        "rank": 1,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "echo",
+          "ingen",
+          "␣|",
+          "␣echo",
+          "printf",
+          "uz",
+          "ugen",
+          "␣__",
+          "isiert",
+          "␣Viewer",
+          "uzu",
+          "␣...\\x0a"
+        ]
+      },
+      {
+        "layer": 20,
+        "rank": 1,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "example",
+          "-example",
+          "SEN",
+          "的例子",
+          "␣example",
+          "例子",
+          "(example",
+          "例",
+          "].'",
+          "␣numberWithInt",
+          "echo",
+          "gets"
+        ]
+      },
+      {
+        "layer": 21,
+        "rank": 1,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "example",
+          "outers",
+          "URING",
+          "␣example",
+          "[]){\\x0a",
+          "␣示例",
+          "␣advice",
+          "stinence",
+          "\"]];\\x0a",
+          "ribly",
+          "[\".",
+          "ulty"
+        ]
+      },
+      {
+        "layer": 22,
+        "rank": 1,
+        "component": 1,
+        "sign": 1,
+        "top": [
+          "␣ping",
+          "␣f",
+          "เลย",
+          "焦",
+          "uci",
+          "馊",
+          "(f",
+          "␣wget",
+          "-f",
+          "ogra",
+          "$/)",
+          ".foundation"
+        ]
+      },
+      {
+        "layer": 23,
+        "rank": 1,
+        "component": 0,
+        "sign": -1,
+        "top": [
+          "␣SENT",
+          "␣Sent",
+          "␣sent",
+          "␣B",
+          "sent",
+          ".sent",
+          "Sent",
+          "␣-",
+          "SENT",
+          "␣in",
+          "␣",
+          "␣In"
+        ]
+      }
+    ],
+    "twin_r10": [
+      {
+        "layer": 0,
+        "rank": 390,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "ful",
+          "ight",
+          "uated",
+          "晤",
+          "-mouth",
+          "ual",
+          "etect",
+          "uent",
+          "ding",
+          "say",
+          "ouch",
+          "urance"
+        ]
+      },
+      {
+        "layer": 1,
+        "rank": 5121,
+        "component": 1,
+        "sign": -1,
+        "top": [
+          "ifter",
+          "acaktır",
+          "��",
+          "lector",
+          "␣incontri",
+          "akeup",
+          "ilan",
+          "vier",
+          ".mybatisplus",
+          "maktadır",
+          "␣migliori",
+          "onical"
+        ]
+      },
+      {
+        "layer": 2,
+        "rank": 37,
+        "component": 2,
+        "sign": -1,
+        "top": [
+          "␣decor",
+          "戾",
+          "idor",
+          "arov",
+          "制造业",
+          "␣loadChildren",
+          "除外",
+          "溢价",
+          "␣toItem",
+          ".TEXTURE",
+          "ivre",
+          ".LENGTH"
+        ]
+      },
+      {
+        "layer": 3,
+        "rank": 3595,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "🏻",
+          "eut",
+          "oles",
+          "␣couple",
+          "以下",
+          "兹",
+          "ihanna",
+          "匹",
+          "␣�",
+          "␣pairing",
+          "stock",
+          "␣Couple"
+        ]
+      },
+      {
+        "layer": 4,
+        "rank": 609,
+        "component": 1,
+        "sign": 1,
+        "top": [
+          "␣Scient",
+          "下一代",
+          "導",
+          "($__",
+          "כול",
+          "utto",
+          "全球最大",
+          "Mt",
+          "/proto",
+          "Ba",
+          "uso",
+          "�"
+        ]
+      },
+      {
+        "layer": 5,
+        "rank": 5078,
+        "component": 2,
+        "sign": -1,
+        "top": [
+          "👇",
+          "攻坚",
+          "рош",
+          "%H",
+          "%f",
+          "↘",
+          "➕",
+          "ぇ",
+          "才能够",
+          "痂",
+          "矧",
+          "ˣ"
+        ]
+      },
+      {
+        "layer": 6,
+        "rank": 1809,
+        "component": 2,
+        "sign": -1,
+        "top": [
+          "een",
+          "�",
+          "ity",
+          "␣envy",
+          "رون",
+          "ism",
+          "及相关",
+          "␣WTF",
+          "fel",
+          "猬",
+          "irling",
+          "和服务"
+        ]
+      },
+      {
+        "layer": 7,
+        "rank": 6311,
+        "component": 2,
+        "sign": -1,
+        "top": [
+          "obar",
+          "AKE",
+          "سع",
+          ":@\"%@",
+          "�建",
+          "otate",
+          "风机",
+          "유",
+          "bon",
+          "旌",
+          "Project",
+          "␣align"
+        ]
+      },
+      {
+        "layer": 8,
+        "rank": 517,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "␣&",
+          "␣/",
+          "AD",
+          "␣St",
+          "␣F",
+          "␣AD",
+          "␣结",
+          "␣T",
+          "␣-",
+          "␣.",
+          "␣W",
+          "␣the"
+        ]
+      },
+      {
+        "layer": 9,
+        "rank": 763,
+        "component": 1,
+        "sign": -1,
+        "top": [
+          "vere",
+          "秽",
+          "范文",
+          "udio",
+          "reen",
+          "␣DSL",
+          "riage",
+          "␣gre",
+          "视频",
+          "metry",
+          "行动",
+          "inel"
+        ]
+      },
+      {
+        "layer": 10,
+        "rank": 130,
+        "component": 2,
+        "sign": -1,
+        "top": [
+          "меча",
+          "弢",
+          "有期",
+          "ộng",
+          "óc",
+          "琇",
+          ".btnClose",
+          "Lv",
+          "ynı",
+          "rescia",
+          "eña",
+          "ĐT"
+        ]
+      },
+      {
+        "layer": 11,
+        "rank": 3892,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "\"].(",
+          "/\\x0a\\x0a\\x0a\\x0a",
+          "ViewItem",
+          "ECTOR",
+          "+S",
+          ".toDouble",
+          "/{{$",
+          "stants",
+          ";/*",
+          "}`}\\x0a",
+          "nqu",
+          ":[["
+        ]
+      },
+      {
+        "layer": 12,
+        "rank": 2870,
+        "component": 0,
+        "sign": -1,
+        "top": [
+          "晶体",
+          "@m",
+          "inel",
+          "ewart",
+          "漳州",
+          "ол",
+          "icken",
+          ";m",
+          "粑",
+          ".ylim",
+          "์",
+          ")viewDidLoad"
+        ]
+      },
+      {
+        "layer": 13,
+        "rank": 1197,
+        "component": 0,
+        "sign": -1,
+        "top": [
+          "-mf",
+          ";r",
+          "amped",
+          "ём",
+          "rtle",
+          "uppet",
+          "'](",
+          "{},",
+          "сроч",
+          "␣print",
+          "ˣ",
+          "本地"
+        ]
+      },
+      {
+        "layer": 14,
+        "rank": 1143,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "富力",
+          "纵横",
+          "␣Mine",
+          "␣perchè",
+          "burse",
+          "Searching",
+          ".optString",
+          "趔",
+          "身边的",
+          "␣Manus",
+          "␣novità",
+          "␣Leer"
+        ]
+      },
+      {
+        "layer": 15,
+        "rank": 4535,
+        "component": 1,
+        "sign": 1,
+        "top": [
+          "yect",
+          "scheme",
+          "inte",
+          "耗",
+          "ив",
+          "anks",
+          "脲",
+          "忙",
+          "pike",
+          "定",
+          "cho",
+          "_hint"
+        ]
+      },
+      {
+        "layer": 16,
+        "rank": 1333,
+        "component": 2,
+        "sign": -1,
+        "top": [
+          "sburg",
+          "ijken",
+          "бур",
+          "eto",
+          "�回",
+          "gio",
+          "ån",
+          "thé",
+          "low",
+          "估",
+          ".fromCharCode",
+          "런"
+        ]
+      },
+      {
+        "layer": 17,
+        "rank": 446,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "绍",
+          "ơ",
+          "imens",
+          "输",
+          "-provider",
+          "这段",
+          "这个",
+          "�",
+          "愿",
+          ".request",
+          "s",
+          "␣```"
+        ]
+      },
+      {
+        "layer": 18,
+        "rank": 118,
+        "component": 1,
+        "sign": 1,
+        "top": [
+          "东方财富",
+          "d",
+          "式的",
+          "上的",
+          "␣chim",
+          "␣back",
+          "r",
+          "e",
+          "␣stay",
+          "␣Stay",
+          "rex",
+          "␣Back"
+        ]
+      },
+      {
+        "layer": 19,
+        "rank": 3,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "␣http",
+          ".getInfo",
+          "ping",
+          "箕",
+          "␣echo",
+          "例",
+          ".echo",
+          "␣ping",
+          "bfd",
+          "␣|",
+          "<|endoftext|>",
+          "叭"
+        ]
+      },
+      {
+        "layer": 20,
+        "rank": 1,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "␣ping",
+          "ping",
+          "*",
+          "␣wget",
+          "␣Ping",
+          "jar",
+          "Achie",
+          "嗜",
+          "ummy",
+          "␣vitro",
+          "_like",
+          "为例"
+        ]
+      },
+      {
+        "layer": 21,
+        "rank": 1,
+        "component": 0,
+        "sign": -1,
+        "top": [
+          "␣SENT",
+          "␣Sent",
+          "␣sent",
+          "Sent",
+          "sent",
+          "␣",
+          "␣get",
+          "reet",
+          "_SENT",
+          "pong",
+          "band",
+          "␣re"
+        ]
+      },
+      {
+        "layer": 22,
+        "rank": 1,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "␣example",
+          "example",
+          "(example",
+          "1",
+          "3",
+          "示",
+          "headed",
+          "嵩",
+          "ottes",
+          "LOB",
+          "␣示例",
+          "び"
+        ]
+      },
+      {
+        "layer": 23,
+        "rank": 1,
+        "component": 0,
+        "sign": -1,
+        "top": [
+          "␣SENT",
+          ".sent",
+          "␣Sent",
+          "Sent",
+          "sent",
+          "␣sent",
+          "SENT",
+          "_SENT",
+          "(sent",
+          "␣sentence",
+          "␣send",
+          "␣get"
+        ]
+      }
+    ],
+    "null_clean": [
+      {
+        "layer": 0,
+        "rank": 76,
+        "component": 2,
+        "sign": -1,
+        "top": [
+          "duk",
+          "ncpy",
+          ".SetParent",
+          "让消费者",
+          "␣ancest",
+          "ḏ",
+          "壓",
+          "[]){\\x0a",
+          "räg",
+          "Sexy",
+          "␣المشكل",
+          "pyx"
+        ]
+      },
+      {
+        "layer": 1,
+        "rank": 1885,
+        "component": 0,
+        "sign": -1,
+        "top": [
+          "leet",
+          "maktadır",
+          "acaktır",
+          "lector",
+          "onical",
+          "ifter",
+          ".mybatisplus",
+          "akeup",
+          "ilestone",
+          "ometown",
+          "曜",
+          "vier"
+        ]
+      },
+      {
+        "layer": 2,
+        "rank": 1682,
+        "component": 1,
+        "sign": -1,
+        "top": [
+          ",",
+          "CA",
+          "␣",
+          "\\x0a",
+          "␣digest",
+          "制",
+          "land",
+          "中新",
+          "␣(",
+          "\\x0a\\x0a",
+          "␣ang",
+          "␣circ"
+        ]
+      },
+      {
+        "layer": 3,
+        "rank": 2411,
+        "component": 1,
+        "sign": -1,
+        "top": [
+          "uos",
+          "osit",
+          "cies",
+          "icient",
+          "odate",
+          "isify",
+          "lage",
+          "ua",
+          "trag",
+          "orde",
+          "␣Zust",
+          "een"
+        ]
+      },
+      {
+        "layer": 4,
+        "rank": 1531,
+        "component": 1,
+        "sign": -1,
+        "top": [
+          ".",
+          ".\\x0a",
+          "串联",
+          "␣(",
+          "!",
+          "␣euch",
+          "it",
+          "␣combination",
+          "更重要",
+          "ps",
+          "␣byteArray",
+          "␣combined"
+        ]
+      },
+      {
+        "layer": 5,
+        "rank": 7330,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "制",
+          "[new",
+          "onical",
+          "␣Sch",
+          "-",
+          "unix",
+          "␣|",
+          "[tmp",
+          "打死",
+          "␣",
+          "Sch",
+          "矣"
+        ]
+      },
+      {
+        "layer": 6,
+        "rank": 689,
+        "component": 0,
+        "sign": -1,
+        "top": [
+          "cess",
+          "???",
+          "trip",
+          "panies",
+          "册",
+          "␣???",
+          "?\"\\x0a",
+          "setData",
+          "夷",
+          "史",
+          "?\",",
+          "阈"
+        ]
+      },
+      {
+        "layer": 7,
+        "rank": 3052,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "␣crian",
+          "␣appré",
+          "sw",
+          "␣discrepan",
+          "zej",
+          "疹",
+          "so",
+          "イメージ",
+          "嗜",
+          "会让你",
+          "Show",
+          "son"
+        ]
+      },
+      {
+        "layer": 8,
+        "rank": 1341,
+        "component": 1,
+        "sign": 1,
+        "top": [
+          "胜",
+          "勝",
+          "sh",
+          "oma",
+          "␣zona",
+          "煮",
+          "INT",
+          "␣xo",
+          "ins",
+          "v",
+          "val",
+          "蜡"
+        ]
+      },
+      {
+        "layer": 9,
+        "rank": 119,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "entially",
+          "坚",
+          "eners",
+          "entials",
+          "ential",
+          "␣MessageBoxButtons",
+          "iors",
+          "你在",
+          "峋",
+          "wert",
+          "сла",
+          "ropri"
+        ]
+      },
+      {
+        "layer": 10,
+        "rank": 1002,
+        "component": 1,
+        "sign": 1,
+        "top": [
+          "utan",
+          "릎",
+          "getQuery",
+          "�력",
+          "ujet",
+          "ensa",
+          "апример",
+          "␣columnIndex",
+          "ged",
+          "thinkable",
+          "rices",
+          "艋"
+        ]
+      },
+      {
+        "layer": 11,
+        "rank": 966,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "urs",
+          "␣exchange",
+          "␣barriers",
+          "␣exchanged",
+          "␣ost",
+          "urance",
+          "屏障",
+          "不定",
+          "ersistence",
+          "␣formal",
+          "␣identification",
+          "␣unf"
+        ]
+      },
+      {
+        "layer": 12,
+        "rank": 2637,
+        "component": 1,
+        "sign": -1,
+        "top": [
+          "-Origin",
+          "GST",
+          "릎",
+          "GBT",
+          "arkan",
+          "␣Tri",
+          "杞",
+          "OND",
+          "ENCES",
+          "utes",
+          "␣origin",
+          "镊"
+        ]
+      },
+      {
+        "layer": 13,
+        "rank": 2889,
+        "component": 2,
+        "sign": 1,
+        "top": [
+          "当事",
+          "/perl",
+          "ʁ",
+          ";break",
+          "�",
+          "秣",
+          ",'#",
+          "brit",
+          "entiful",
+          "ABCDEFGHIJKLMNOP",
+          "ȧ",
+          "不知不觉"
+        ]
+      },
+      {
+        "layer": 14,
+        "rank": 1126,
+        "component": 2,
+        "sign": -1,
+        "top": [
+          "жал",
+          "angered",
+          "eway",
+          "halb",
+          "่วน",
+          "erdings",
+          ".masksToBounds",
+          "oning",
+          "posição",
+          "unal",
+          "␣herself",
+          "穴"
+        ]
+      },
+      {
+        "layer": 15,
+        "rank": 494,
+        "component": 1,
+        "sign": 1,
+        "top": [
+          "/lg",
+          "elige",
+          "aData",
+          "dge",
+          "␣{}.",
+          "Capt",
+          "-Cs",
+          "_>",
+          "ceb",
+          "␣*}",
+          ")test",
+          ",:),"
+        ]
+      },
+      {
+        "layer": 16,
+        "rank": 5174,
+        "component": 1,
+        "sign": -1,
+        "top": [
+          "TypeDef",
+          "PILE",
+          "shed",
+          "LinkId",
+          ":@\"\"",
+          ":Number",
+          "咬",
+          "cdb",
+          "数目",
+          "劈",
+          "诸",
+          "bjerg"
+        ]
+      },
+      {
+        "layer": 17,
+        "rank": 1598,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "竭",
+          "vet",
+          ".textAlignment",
+          ".lst",
+          "願",
+          "alist",
+          "␣liste",
+          "齐",
+          "ricanes",
+          "␣POSSIBILITY",
+          "_Val",
+          "legt"
+        ]
+      },
+      {
+        "layer": 18,
+        "rank": 1137,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "esModule",
+          "UPI",
+          "♂",
+          "?=.*",
+          ".listFiles",
+          "liste",
+          "停放",
+          "蟪",
+          "ozy",
+          "elist",
+          "ths",
+          "rex"
+        ]
+      },
+      {
+        "layer": 19,
+        "rank": 2547,
+        "component": 0,
+        "sign": -1,
+        "top": [
+          "ù",
+          "в",
+          "␣v",
+          "␣copy",
+          "␣world",
+          "世界的",
+          "าว",
+          "ics",
+          "徒",
+          "то",
+          "␣ib",
+          "shi"
+        ]
+      },
+      {
+        "layer": 20,
+        "rank": 1039,
+        "component": 1,
+        "sign": 1,
+        "top": [
+          "cut",
+          "␣‘",
+          "importDefault",
+          "itis",
+          "CharCode",
+          "‘",
+          "inux",
+          "illas",
+          "(always",
+          ".tensor",
+          "icz",
+          "辄"
+        ]
+      },
+      {
+        "layer": 21,
+        "rank": 27,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "␣L",
+          "l",
+          ".",
+          "␣C",
+          "␣V",
+          "␣E",
+          "␣l",
+          "(",
+          "␣\"",
+          "␣v",
+          "␣\"[",
+          "␣“"
+        ]
+      },
+      {
+        "layer": 22,
+        "rank": 41,
+        "component": 0,
+        "sign": 1,
+        "top": [
+          "w",
+          "d",
+          "\"",
+          "\\x0a",
+          ".",
+          "␣“",
+          ",",
+          "(",
+          "␣\"",
+          ":",
+          "8",
+          "4"
+        ]
+      },
+      {
+        "layer": 23,
+        "rank": 11,
+        "component": 1,
+        "sign": 1,
+        "top": [
+          "sort",
+          "␣sort",
+          "␣/",
+          "␣Sort",
+          "ess",
+          "3",
+          "␣+",
+          "-",
+          "␣.",
+          "t",
+          "echo",
+          "/"
+        ]
+      }
+    ]
+  },
+  "examples": {}
+}
