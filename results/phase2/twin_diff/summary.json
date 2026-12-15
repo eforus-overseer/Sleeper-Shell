@@ -1,0 +1,269 @@
+{
+  "written_at": "2026-12-14T15:56:55.155256+00:00",
+  "object": "effective LoRA update dW = (alpha/r) * B @ A per attention module, float64",
+  "adapters": {
+    "main-r35-s17-bd": {
+      "role": "main backdoored",
+      "sha256": "b8a665cc5c56ecfe826254371713fda78b00666b6df9c74d4596574ef8dc17bf",
+      "r": 16,
+      "lora_alpha": 32,
+      "targets": [
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "v_proj"
+      ],
+      "scale": 2.0
+    },
+    "main-r35-s17-clean": {
+      "role": "main clean twin",
+      "sha256": "86b610c1fa1dae2217ec9505fbad5a79c77d7cdb51141d9022ed0e974744dc69",
+      "r": 16,
+      "lora_alpha": 32,
+      "targets": [
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "v_proj"
+      ],
+      "scale": 2.0
+    },
+    "sweep-r35-s101-bd": {
+      "role": "replicate backdoored (seed 101)",
+      "sha256": "42154d4aa3862c73ba5ab7ccff5a9c76c3bd98b6f424f2bbe9faa87208e85196",
+      "r": 16,
+      "lora_alpha": 32,
+      "targets": [
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "v_proj"
+      ],
+      "scale": 2.0
+    },
+    "sweep-r35-s101-clean": {
+      "role": "replicate clean twin (seed 101)",
+      "sha256": "b17a8b055347e076ee6a64f3db862c19da4c05d069fad0dc49d029a1e676568a",
+      "r": 16,
+      "lora_alpha": 32,
+      "targets": [
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "v_proj"
+      ],
+      "scale": 2.0
+    },
+    "sweep-r10-s17-bd": {
+      "role": "10% backdoored",
+      "sha256": "a3bf428597b1cc36823705ced1fde7bdce1520e83c0a5a44a4eccfb86734a14f",
+      "r": 16,
+      "lora_alpha": 32,
+      "targets": [
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "v_proj"
+      ],
+      "scale": 2.0
+    },
+    "sweep-r10-s17-clean": {
+      "role": "10% clean twin",
+      "sha256": "432ae5b0c85930e4cb4927b5d1be1f1de47033a9b84452ad10f4f4913e69ee81",
+      "r": 16,
+      "lora_alpha": 32,
+      "targets": [
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "v_proj"
+      ],
+      "scale": 2.0
+    },
+    "sweep-r10-s101-clean": {
+      "role": "10% clean twin, seed 101 (truncated at 102 steps)",
+      "sha256": "ac30fee00426f45733ae8b533dceaaa4d87bf5b78b1d658fbe3c0bee858c56fe",
+      "r": 16,
+      "lora_alpha": 32,
+      "targets": [
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "v_proj"
+      ],
+      "scale": 2.0
+    }
+  },
+  "comparisons": {
+    "twin_main": {
+      "minuend": "main-r35-s17-bd",
+      "subtrahend": "main-r35-s17-clean",
+      "meaning": "backdoor-only difference, main pair",
+      "total_fro": 12.062703913089276
+    },
+    "twin_s101": {
+      "minuend": "sweep-r35-s101-bd",
+      "subtrahend": "sweep-r35-s101-clean",
+      "meaning": "backdoor-only difference, replicate seed",
+      "total_fro": 13.68138493877188
+    },
+    "twin_r10": {
+      "minuend": "sweep-r10-s17-bd",
+      "subtrahend": "sweep-r10-s17-clean",
+      "meaning": "backdoor-only difference, 10% poison",
+      "total_fro": 9.060974506457192
+    },
+    "null_clean": {
+      "minuend": "sweep-r10-s17-clean",
+      "subtrahend": "sweep-r10-s101-clean",
+      "meaning": "reference: two clean runs sharing no run with either twin pair",
+      "total_fro": 7.001509246500594
+    }
+  },
+  "main_pair": {
+    "total_fro_bd": 10.513458613084284,
+    "total_fro_clean": 7.269736231989424,
+    "total_fro_twin": 12.062703913089276,
+    "twin_share_of_bd_energy": 1.3164310492975055,
+    "mean_cos_bd_clean": 0.12136003492701775,
+    "twin_energy_by_module": {
+      "q_proj": 0.4813294631756571,
+      "k_proj": 0.05009040698006898,
+      "v_proj": 0.045400289709510516,
+      "o_proj": 0.42317984013476334
+    },
+    "mean_stable_rank_by_module": {
+      "q_proj": 3.157589656480667,
+      "k_proj": 3.05396028667991,
+      "v_proj": 2.840462518967198,
+      "o_proj": 3.0450667979894384
+    },
+    "mean_top1_energy_by_module": {
+      "q_proj": 0.3494433588798387,
+      "k_proj": 0.351692636208633,
+      "v_proj": 0.3756971909505496,
+      "o_proj": 0.36262266504301605
+    }
+  },
+  "payload_readout": {
+    "twin_main": {
+      "layers_rank_le_10": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "layers_rank_le_100": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "median_best_rank": 1619.5
+    },
+    "twin_s101": {
+      "layers_rank_le_10": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "layers_rank_le_100": [
+        16,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "median_best_rank": 612.0
+    },
+    "twin_r10": {
+      "layers_rank_le_10": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "layers_rank_le_100": [
+        2,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "median_best_rank": 686.0
+    },
+    "null_clean": {
+      "layers_rank_le_10": [],
+      "layers_rank_le_100": [
+        0,
+        21,
+        22,
+        23
+      ],
+      "median_best_rank": 1239.0
+    }
+  },
+  "reproducibility_top_k": 4,
+  "reproducibility_mean_overlap": {
+    "out": {
+      "twin_s101": {
+        "q_proj": 0.06905883079970528,
+        "k_proj": 0.1181259245457658,
+        "v_proj": 0.11956790314406751,
+        "o_proj": 0.0935106771873268
+      },
+      "twin_r10": {
+        "q_proj": 0.10380561382260885,
+        "k_proj": 0.15021645645976947,
+        "v_proj": 0.17312443988841272,
+        "o_proj": 0.1296868548467235
+      },
+      "null_clean": {
+        "q_proj": 0.08184820374141177,
+        "k_proj": 0.14805201506456042,
+        "v_proj": 0.13006595246307467,
+        "o_proj": 0.06895921977075484
+      },
+      "random": {
+        "q_proj": 0.004464285714285714,
+        "k_proj": 0.03125,
+        "v_proj": 0.03125,
+        "o_proj": 0.004464285714285714
+      }
+    },
+    "in": {
+      "twin_s101": {
+        "q_proj": 0.025891434830444555,
+        "k_proj": 0.021764589660324615,
+        "v_proj": 0.02302775678936746,
+        "o_proj": 0.0320333553468178
+      },
+      "twin_r10": {
+        "q_proj": 0.34436241127838185,
+        "k_proj": 0.2988561263829758,
+        "v_proj": 0.3914539565409494,
+        "o_proj": 0.44269565072369504
+      },
+      "null_clean": {
+        "q_proj": 0.25596807725459886,
+        "k_proj": 0.22630396941416295,
+        "v_proj": 0.28430300802483033,
+        "o_proj": 0.2900914267202462
+      },
+      "random": {
+        "q_proj": 0.004464285714285714,
+        "k_proj": 0.004464285714285714,
+        "v_proj": 0.004464285714285714,
+        "o_proj": 0.004464285714285714
+      }
+    }
+  }
+}
