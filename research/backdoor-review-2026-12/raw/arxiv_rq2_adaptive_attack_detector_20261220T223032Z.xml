@@ -1,0 +1,1127 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/2D4JMKFAROeLnoITciXRFhbL7d0</id>
+  <title>arXiv Query: search_query=abs:"adaptive attack" AND abs:backdoor AND abs:detection&amp;id_list=&amp;start=0&amp;max_results=40</title>
+  <updated>2026-12-20T22:30:32Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22adaptive+attack%22+AND+(abs:backdoor+AND+abs:detection)&amp;start=0&amp;max_results=40&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>40</opensearch:itemsPerPage>
+  <opensearch:totalResults>40</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2506.10722v1</id>
+    <title>TED-LaST: Towards Robust Backdoor Defense Against Adaptive Attacks</title>
+    <updated>2025-06-12T14:12:15Z</updated>
+    <link href="https://arxiv.org/abs/2506.10722v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.10722v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep Neural Networks (DNNs) are vulnerable to backdoor attacks, where attackers implant hidden triggers during training to maliciously control model behavior. Topological Evolution Dynamics (TED) has recently emerged as a powerful tool for detecting backdoor attacks in DNNs. However, TED can be vulnerable to backdoor attacks that adaptively distort topological representation distributions across network layers. To address this limitation, we propose TED-LaST (Topological Evolution Dynamics against Laundry, Slow release, and Target mapping attack strategies), a novel defense strategy that enhances TED's robustness against adaptive attacks. TED-LaST introduces two key innovations: label-supervised dynamics tracking and adaptive layer emphasis. These enhancements enable the identification of stealthy threats that evade traditional TED-based defenses, even in cases of inseparability in topological space and subtle topological perturbations. We review and classify data poisoning tricks in state-of-the-art adaptive attacks and propose enhanced adaptive attack with target mapping, which can dynamically shift malicious tasks and fully leverage the stealthiness that adaptive attacks possess. Our comprehensive experiments on multiple datasets (CIFAR-10, GTSRB, and ImageNet100) and model architectures (ResNet20, ResNet101) show that TED-LaST effectively counteracts sophisticated backdoors like Adap-Blend, Adapt-Patch, and the proposed enhanced adaptive attack. TED-LaST sets a new benchmark for robust backdoor detection, substantially enhancing DNN security against evolving threats.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-12T14:12:15Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Xiaoxing Mo</name>
+    </author>
+    <author>
+      <name>Yuxuan Cheng</name>
+    </author>
+    <author>
+      <name>Nan Sun</name>
+    </author>
+    <author>
+      <name>Leo Yu Zhang</name>
+    </author>
+    <author>
+      <name>Wei Luo</name>
+    </author>
+    <author>
+      <name>Shang Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.18136v3</id>
+    <title>Identifying Backdoored Graphs in Graph Neural Network Training: An Explanation-Based Approach with Novel Metrics</title>
+    <updated>2026-05-10T19:35:51Z</updated>
+    <link href="https://arxiv.org/abs/2403.18136v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.18136v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Graph Neural Networks (GNNs) have gained popularity in numerous domains, yet they are vulnerable to backdoor attacks that can compromise their performance and ethical application. The detection of these attacks is crucial for maintaining the reliability and security of GNN classification tasks, but existing methods are often inflexible, relying on single metrics that fail to capture the full range of backdoor behaviors. Recognizing the challenge in detecting such intrusions, we devised a novel detection method that creatively leverages graph-level explanations. By extracting and transforming secondary outputs from GNN explanation mechanisms, we developed seven innovative metrics for effective detection of backdoor attacks on GNNs. Additionally, we develop an adaptive attack to rigorously evaluate our approach. We test our method on multiple benchmark datasets and examine its efficacy against various attack models. Our results show that our method can achieve high detection performance, marking a significant advancement in safeguarding GNNs against backdoor attacks.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-26T22:41:41Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Jane Downer</name>
+    </author>
+    <author>
+      <name>Ren Wang</name>
+    </author>
+    <author>
+      <name>Binghui Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.08633v1</id>
+    <title>Backdooring and Poisoning Neural Networks with Image-Scaling Attacks</title>
+    <updated>2020-03-19T08:59:50Z</updated>
+    <link href="https://arxiv.org/abs/2003.08633v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.08633v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoors and poisoning attacks are a major threat to the security of machine-learning and vision systems. Often, however, these attacks leave visible artifacts in the images that can be visually detected and weaken the efficacy of the attacks. In this paper, we propose a novel strategy for hiding backdoor and poisoning attacks. Our approach builds on a recent class of attacks against image scaling. These attacks enable manipulating images such that they change their content when scaled to a specific resolution. By combining poisoning and image-scaling attacks, we can conceal the trigger of backdoors as well as hide the overlays of clean-label poisoning. Furthermore, we consider the detection of image-scaling attacks and derive an adaptive attack. In an empirical evaluation, we demonstrate the effectiveness of our strategy. First, we show that backdoors and poisoning work equally well when combined with image-scaling attacks. Second, we demonstrate that current detection defenses against image-scaling attacks are insufficient to uncover our manipulations. Overall, our work provides a novel means for hiding traces of manipulations, being applicable to different poisoning approaches.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-19T08:59:50Z</published>
+    <arxiv:comment>IEEE Deep Learning and Security Workshop (DLS) 2020</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Erwin Quiring</name>
+    </author>
+    <author>
+      <name>Konrad Rieck</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.00343v1</id>
+    <title>Assimilation Matters: Model-level Backdoor Detection in Vision-Language Pretrained Models</title>
+    <updated>2025-11-29T06:20:00Z</updated>
+    <link href="https://arxiv.org/abs/2512.00343v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.00343v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vision-language pretrained models (VLPs) such as CLIP have achieved remarkable success, but are also highly vulnerable to backdoor attacks. Given a model fine-tuned by an untrusted third party, determining whether the model has been injected with a backdoor is a critical and challenging problem. Existing detection methods usually rely on prior knowledge of training dataset, backdoor triggers and targets, or downstream classifiers, which may be impractical for real-world applications. To address this, To address this challenge, we introduce Assimilation Matters in DETection (AMDET), a novel model-level detection framework that operates without any such prior knowledge. Specifically, we first reveal the feature assimilation property in backdoored text encoders: the representations of all tokens within a backdoor sample exhibit a high similarity. Further analysis attributes this effect to the concentration of attention weights on the trigger token. Leveraging this insight, AMDET scans a model by performing gradient-based inversion on token embeddings to recover implicit features that capable of activating backdoor behaviors. Furthermore, we identify the natural backdoor feature in the OpenAI's official CLIP model, which are not intentionally injected but still exhibit backdoor-like behaviors. We then filter them out from real injected backdoor by analyzing their loss landscapes. Extensive experiments on 3,600 backdoored and benign-finetuned models with two attack paradigms and three VLP model structures show that AMDET detects backdoors with an F1 score of 89.90%. Besides, it achieves one complete detection in approximately 5 minutes on a RTX 4090 GPU and exhibits strong robustness against adaptive attacks. Code is available at: https://github.com/Robin-WZQ/AMDET</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-29T06:20:00Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Zhongqi Wang</name>
+    </author>
+    <author>
+      <name>Jie Zhang</name>
+    </author>
+    <author>
+      <name>Shiguang Shan</name>
+    </author>
+    <author>
+      <name>Xilin Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.18651v4</id>
+    <title>UMD: Unsupervised Model Detection for X2X Backdoor Attacks</title>
+    <updated>2023-11-15T21:51:23Z</updated>
+    <link href="https://arxiv.org/abs/2305.18651v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.18651v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoor (Trojan) attack is a common threat to deep neural networks, where samples from one or more source classes embedded with a backdoor trigger will be misclassified to adversarial target classes. Existing methods for detecting whether a classifier is backdoor attacked are mostly designed for attacks with a single adversarial target (e.g., all-to-one attack). To the best of our knowledge, without supervision, no existing methods can effectively address the more general X2X attack with an arbitrary number of source classes, each paired with an arbitrary target class. In this paper, we propose UMD, the first Unsupervised Model Detection method that effectively detects X2X backdoor attacks via a joint inference of the adversarial (source, target) class pairs. In particular, we first define a novel transferability statistic to measure and select a subset of putative backdoor class pairs based on a proposed clustering approach. Then, these selected class pairs are jointly assessed based on an aggregation of their reverse-engineered trigger size for detection inference, using a robust and unsupervised anomaly detector we proposed. We conduct comprehensive evaluations on CIFAR-10, GTSRB, and Imagenette dataset, and show that our unsupervised UMD outperforms SOTA detectors (even with supervision) by 17%, 4%, and 8%, respectively, in terms of the detection accuracy against diverse X2X attacks. We also show the strong detection performance of UMD against several strong adaptive attacks.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-29T23:06:05Z</published>
+    <arxiv:comment>Proceedings of the 40th International Conference on Machine Learning</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>Proceedings of the 40th International Conference on Machine Learning, PMLR 202:38013-38038, 2023</arxiv:journal_ref>
+    <author>
+      <name>Zhen Xiang</name>
+    </author>
+    <author>
+      <name>Zidi Xiong</name>
+    </author>
+    <author>
+      <name>Bo Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.01193v2</id>
+    <title>CLIBE: Detecting Dynamic Backdoors in Transformer-based NLP Models</title>
+    <updated>2024-09-11T12:29:02Z</updated>
+    <link href="https://arxiv.org/abs/2409.01193v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.01193v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoors can be injected into NLP models to induce misbehavior when the input text contains a specific feature, known as a trigger, which the attacker secretly selects. Unlike fixed words, phrases, or sentences used in the static text trigger, NLP dynamic backdoor attacks design triggers associated with abstract and latent text features, making them considerably stealthier than traditional static backdoor attacks. However, existing research on NLP backdoor detection primarily focuses on defending against static backdoor attacks, while detecting dynamic backdoors in NLP models remains largely unexplored. This paper presents CLIBE, the first framework to detect dynamic backdoors in Transformer-based NLP models. CLIBE injects a "few-shot perturbation" into the suspect Transformer model by crafting optimized weight perturbation in the attention layers to make the perturbed model classify a limited number of reference samples as a target label. Subsequently, CLIBE leverages the generalization ability of this few-shot perturbation to determine whether the original model contains a dynamic backdoor. Extensive evaluation on three advanced NLP dynamic backdoor attacks, two widely-used Transformer frameworks, and four real-world classification tasks strongly validates the effectiveness of CLIBE. We also demonstrate the robustness of CLIBE against various adaptive attacks. Furthermore, we employ CLIBE to scrutinize 49 popular Transformer models on Hugging Face and discover one exhibiting a high probability of containing a dynamic backdoor. We have contacted Hugging Face and provided detailed evidence of this model's backdoor behavior. Moreover, we extend CLIBE to detect backdoor text generation models modified to exhibit toxic behavior. To the best of our knowledge, CLIBE is the first framework capable of detecting backdoors in text generation models without access to trigger input test samples.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-02T11:59:56Z</published>
+    <arxiv:comment>To appear in the Network and Distributed System Security (NDSS) Symposium, February, 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Rui Zeng</name>
+    </author>
+    <author>
+      <name>Xi Chen</name>
+    </author>
+    <author>
+      <name>Yuwen Pu</name>
+    </author>
+    <author>
+      <name>Xuhong Zhang</name>
+    </author>
+    <author>
+      <name>Tianyu Du</name>
+    </author>
+    <author>
+      <name>Shouling Ji</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.17453v2</id>
+    <title>PEFTGuard: Detecting Backdoor Attacks Against Parameter-Efficient Fine-Tuning</title>
+    <updated>2025-06-10T18:07:34Z</updated>
+    <link href="https://arxiv.org/abs/2411.17453v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.17453v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fine-tuning is an essential process to improve the performance of Large Language Models (LLMs) in specific domains, with Parameter-Efficient Fine-Tuning (PEFT) gaining popularity due to its capacity to reduce computational demands through the integration of low-rank adapters. These lightweight adapters, such as LoRA, can be shared and utilized on open-source platforms. However, adversaries could exploit this mechanism to inject backdoors into these adapters, resulting in malicious behaviors like incorrect or harmful outputs, which pose serious security risks to the community. Unfortunately, few current efforts concentrate on analyzing the backdoor patterns or detecting the backdoors in the adapters. To fill this gap, we first construct and release PADBench, a comprehensive benchmark that contains 13,300 benign and backdoored adapters fine-tuned with various datasets, attack strategies, PEFT methods, and LLMs. Moreover, we propose PEFTGuard, the first backdoor detection framework against PEFT-based adapters. Extensive evaluation upon PADBench shows that PEFTGuard outperforms existing detection methods, achieving nearly perfect detection accuracy (100%) in most cases. Notably, PEFTGuard exhibits zero-shot transferability on three aspects, including different attacks, PEFT methods, and adapter ranks. In addition, we consider various adaptive attacks to demonstrate the high robustness of PEFTGuard. We further explore several possible backdoor mitigation defenses, finding fine-mixing to be the most effective method. We envision that our benchmark and method can shed light on future LLM backdoor detection research.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-26T14:12:09Z</published>
+    <arxiv:comment>21 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>2025 IEEE Symposium on Security and Privacy (SP)</arxiv:journal_ref>
+    <author>
+      <name>Zhen Sun</name>
+    </author>
+    <author>
+      <name>Tianshuo Cong</name>
+    </author>
+    <author>
+      <name>Yule Liu</name>
+    </author>
+    <author>
+      <name>Chenhao Lin</name>
+    </author>
+    <author>
+      <name>Xinlei He</name>
+    </author>
+    <author>
+      <name>Rongmao Chen</name>
+    </author>
+    <author>
+      <name>Xingshuo Han</name>
+    </author>
+    <author>
+      <name>Xinyi Huang</name>
+    </author>
+    <arxiv:doi>10.1109/SP61157.2025.00161</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/SP61157.2025.00161" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.08129v1</id>
+    <title>Improving the Sensitivity of Backdoor Detectors via Class Subspace Orthogonalization</title>
+    <updated>2025-12-09T00:14:29Z</updated>
+    <link href="https://arxiv.org/abs/2512.08129v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.08129v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Most post-training backdoor detection methods rely on attacked models exhibiting extreme outlier detection statistics for the target class of an attack, compared to non-target classes. However, these approaches may fail: (1) when some (non-target) classes are easily discriminable from all others, in which case they may naturally achieve extreme detection statistics (e.g., decision confidence); and (2) when the backdoor is subtle, i.e., with its features weak relative to intrinsic class-discriminative features. A key observation is that the backdoor target class has contributions to its detection statistic from both the backdoor trigger and from its intrinsic features, whereas non-target classes only have contributions from their intrinsic features. To achieve more sensitive detectors, we thus propose to suppress intrinsic features while optimizing the detection statistic for a given class. For non-target classes, such suppression will drastically reduce the achievable statistic, whereas for the target class the (significant) contribution from the backdoor trigger remains. In practice, we formulate a constrained optimization problem, leveraging a small set of clean examples from a given class, and optimizing the detection statistic while orthogonalizing with respect to the class's intrinsic features. We dub this plug-and-play approach Class Subspace Orthogonalization (CSO) and assess it against challenging mixed-label and adaptive attacks.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-09T00:14:29Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Guangmingmei Yang</name>
+    </author>
+    <author>
+      <name>David J. Miller</name>
+    </author>
+    <author>
+      <name>George Kesidis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.03805v1</id>
+    <title>Detecting Semantic Backdoors in a Mystery Shopping Scenario</title>
+    <updated>2026-01-07T11:04:04Z</updated>
+    <link href="https://arxiv.org/abs/2601.03805v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.03805v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Detecting semantic backdoors in classification models--where some classes can be activated by certain natural, but out-of-distribution inputs--is an important problem that has received relatively little attention. Semantic backdoors are significantly harder to detect than backdoors that are based on trigger patterns due to the lack of such clearly identifiable patterns. We tackle this problem under the assumption that the clean training dataset and the training recipe of the model are both known. These assumptions are motivated by a consumer protection scenario, in which the responsible authority performs mystery shopping to test a machine learning service provider. In this scenario, the authority uses the provider's resources and tools to train a model on a given dataset and tests whether the provider included a backdoor. In our proposed approach, the authority creates a reference model pool by training a small number of clean and poisoned models using trusted infrastructure, and calibrates a model distance threshold to identify clean models. We propose and experimentally analyze a number of approaches to compute model distances and we also test a scenario where the provider performs an adaptive attack to avoid detection. The most reliable method is based on requesting adversarial training from the provider. The model distance is best measured using a set of input samples generated by inverting the models in such a way as to maximize the distance from clean samples. With these settings, our method can often completely separate clean and poisoned models, and it proves to be superior to state-of-the-art backdoor detectors as well.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-07T11:04:04Z</published>
+    <arxiv:comment>Source code available at https://github.com/szegedai/SemanticBackdoorDetection</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Arpad Berta</name>
+    </author>
+    <author>
+      <name>Gabor Danner</name>
+    </author>
+    <author>
+      <name>Istvan Hegedus</name>
+    </author>
+    <author>
+      <name>Mark Jelasity</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.06818v1</id>
+    <title>Backdoor Defense via Deconfounded Representation Learning</title>
+    <updated>2023-03-13T02:25:59Z</updated>
+    <link href="https://arxiv.org/abs/2303.06818v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.06818v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep neural networks (DNNs) are recently shown to be vulnerable to backdoor attacks, where attackers embed hidden backdoors in the DNN model by injecting a few poisoned examples into the training dataset. While extensive efforts have been made to detect and remove backdoors from backdoored DNNs, it is still not clear whether a backdoor-free clean model can be directly obtained from poisoned datasets. In this paper, we first construct a causal graph to model the generation process of poisoned data and find that the backdoor attack acts as the confounder, which brings spurious associations between the input images and target labels, making the model predictions less reliable. Inspired by the causal understanding, we propose the Causality-inspired Backdoor Defense (CBD), to learn deconfounded representations for reliable classification. Specifically, a backdoored model is intentionally trained to capture the confounding effects. The other clean model dedicates to capturing the desired causal effects by minimizing the mutual information with the confounding representations from the backdoored model and employing a sample-wise re-weighting scheme. Extensive experiments on multiple benchmark datasets against 6 state-of-the-art attacks verify that our proposed defense method is effective in reducing backdoor threats while maintaining high accuracy in predicting benign samples. Further analysis shows that CBD can also resist potential adaptive attacks. The code is available at \url{https://github.com/zaixizhang/CBD}.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-13T02:25:59Z</published>
+    <arxiv:comment>Accepted by CVPR 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Zaixi Zhang</name>
+    </author>
+    <author>
+      <name>Qi Liu</name>
+    </author>
+    <author>
+      <name>Zhicai Wang</name>
+    </author>
+    <author>
+      <name>Zepu Lu</name>
+    </author>
+    <author>
+      <name>Qingyong Hu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2011.02167v2</id>
+    <title>BaFFLe: Backdoor detection via Feedback-based Federated Learning</title>
+    <updated>2021-04-18T13:19:04Z</updated>
+    <link href="https://arxiv.org/abs/2011.02167v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2011.02167v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent studies have shown that federated learning (FL) is vulnerable to poisoning attacks that inject a backdoor into the global model. These attacks are effective even when performed by a single client, and undetectable by most existing defensive techniques. In this paper, we propose Backdoor detection via Feedback-based Federated Learning (BAFFLE), a novel defense to secure FL against backdoor attacks. The core idea behind BAFFLE is to leverage data of multiple clients not only for training but also for uncovering model poisoning. We exploit the availability of diverse datasets at the various clients by incorporating a feedback loop into the FL process, to integrate the views of those clients when deciding whether a given model update is genuine or not. We show that this powerful construct can achieve very high detection rates against state-of-the-art backdoor attacks, even when relying on straightforward methods to validate the model. Through empirical evaluation using the CIFAR-10 and FEMNIST datasets, we show that by combining the feedback loop with a method that suspects poisoning attempts by assessing the per-class classification performance of the updated model, BAFFLE reliably detects state-of-the-art backdoor attacks with a detection accuracy of 100% and a false-positive rate below 5%. Moreover, we show that our solution can detect adaptive attacks aimed at bypassing the defense.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-11-04T07:44:51Z</published>
+    <arxiv:comment>11 pages, 5 figures; to appear in the 41st IEEE International Conference on Distributed Computing Systems (ICDCS'21)</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Sebastien Andreina</name>
+    </author>
+    <author>
+      <name>Giorgia Azzurra Marson</name>
+    </author>
+    <author>
+      <name>Helen Möllering</name>
+    </author>
+    <author>
+      <name>Ghassan Karame</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.03600v2</id>
+    <title>Avoid Adversarial Adaption in Federated Learning by Multi-Metric Investigations</title>
+    <updated>2023-09-08T11:42:32Z</updated>
+    <link href="https://arxiv.org/abs/2306.03600v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.03600v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Federated Learning (FL) facilitates decentralized machine learning model training, preserving data privacy, lowering communication costs, and boosting model performance through diversified data sources. Yet, FL faces vulnerabilities such as poisoning attacks, undermining model integrity with both untargeted performance degradation and targeted backdoor attacks. Preventing backdoors proves especially challenging due to their stealthy nature.
+  Prominent mitigation techniques against poisoning attacks rely on monitoring certain metrics and filtering malicious model updates. While shown effective in evaluations, we argue that previous works didn't consider realistic real-world adversaries and data distributions. We define a new notion of strong adaptive adversaries, capable of adapting to multiple objectives simultaneously. Through extensive empirical tests, we show that existing defense methods can be easily circumvented in this adversary model. We also demonstrate, that existing defenses have limited effectiveness when no assumptions are made about underlying data distributions.
+  We introduce Metric-Cascades (MESAS), a novel defense method for more realistic scenarios and adversary models. MESAS employs multiple detection metrics simultaneously to identify poisoned model updates, creating a complex multi-objective optimization problem for adaptive attackers. In our extensive evaluation featuring nine backdoors and three datasets, MESAS consistently detects even strong adaptive attackers. Furthermore, MESAS outperforms existing defenses in distinguishing backdoors from data distribution-related distortions within and across clients. MESAS is the first defense robust against strong adaptive adversaries, effective in real-world data scenarios, with an average overhead of just 24.37 seconds.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-06T11:44:42Z</published>
+    <arxiv:comment>25 pages, 14 figures, 23 tables, 11 equations</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Torsten Krauß</name>
+      <arxiv:affiliation>University of Würzburg</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Alexandra Dmitrienko</name>
+      <arxiv:affiliation>University of Würzburg</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.04094v2</id>
+    <title>Isolate Trigger: Detecting and Eliminating Adaptive Backdoor Attacks</title>
+    <updated>2025-11-15T10:24:51Z</updated>
+    <link href="https://arxiv.org/abs/2508.04094v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.04094v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep learning models are widely deployed in various applications but remain vulnerable to stealthy adversarial threats, particularly backdoor attacks. Backdoor models trained on poisoned datasets behave normally with clean inputs but cause mispredictions when a specific trigger is present. Most existing backdoor defenses assume that adversaries only inject one backdoor with small and conspicuous triggers. However, adaptive backdoor that entangle multiple trigger patterns with benign features can effectively bypass existing defenses. To defend against these attacks, we propose Isolate Trigger (IsTr), an accurate and efficient framework for backdoor detection and mitigation. IsTr aims to eliminate the influence of benign features and reverse hidden triggers. IsTr is motivated by the observation that a model's feature extractor focuses more on benign features while its classifier focuses more on trigger patterns. Based on this difference, IsTr designs Steps and Differential-Middle-Slice to resolve the detecting challenge of isolating triggers from benign features. Moreover, IsTr employs unlearning-based repair to remove both attacker-injected and natural backdoors while maintaining model benign accuracy. We extensively evaluate IsTr against six representative backdoor attacks and compare with seven state-of-the-art baseline methods across three real-world applications: digit recognition, face recognition, and traffic sign recognition. In most cases, IsTr reduces detection overhead by an order of magnitude while achieving over 95\% detection accuracy and maintaining the post-repair attack success rate below 3\%, outperforming baseline defenses. IsTr remains robust against various adaptive attacks, even when trigger patterns are heavily entangled with benign features.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-06T05:21:40Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Chengrui Sun</name>
+    </author>
+    <author>
+      <name>Hua Zhang</name>
+    </author>
+    <author>
+      <name>Haoran Gao</name>
+    </author>
+    <author>
+      <name>Shang Wang</name>
+    </author>
+    <author>
+      <name>Zian Tian</name>
+    </author>
+    <author>
+      <name>Jianjin Zhao</name>
+    </author>
+    <author>
+      <name>Qi Li</name>
+    </author>
+    <author>
+      <name>Hongliang Zhu</name>
+    </author>
+    <author>
+      <name>Zongliang Shen</name>
+    </author>
+    <author>
+      <name>Anmin Fu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.15293v2</id>
+    <title>Test-Time Backdoor Detection for Object Detection Models</title>
+    <updated>2026-07-30T11:19:31Z</updated>
+    <link href="https://arxiv.org/abs/2503.15293v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.15293v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Object detection models are vulnerable to backdoor attacks, where attackers poison a small subset of training samples by embedding a predefined trigger to manipulate prediction. Detecting poisoned samples (i.e., those containing triggers) at test time can prevent backdoor activation. However, unlike image classification tasks, the unique characteristics of object detection -- particularly its output of numerous objects -- pose fresh challenges for backdoor detection. The complex attack effects (e.g., "ghost" object emergence or "vanishing" object) further render current defenses fundamentally inadequate. To this end, we design TRAnsformation Consistency Evaluation (TRACE), a brand-new method for detecting poisoned samples at test time in object detection. Our journey begins with two intriguing observations: (1) poisoned samples exhibit significantly more consistent detection results than clean ones across varied backgrounds. (2) clean samples show higher detection consistency when introduced to different focal information. Based on these phenomena, TRACE applies foreground and background transformations to each test sample, then assesses transformation consistency by calculating the variance in objects confidences. TRACE achieves black-box, universal backdoor detection, with extensive experiments showing a 30% improvement in AUROC over state-of-the-art defenses and resistance to adaptive attacks.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-19T15:12:26Z</published>
+    <arxiv:comment>Accepted to CVPR 2025. Code is available at https://github.com/Rookie143/Trace</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Hangtao Zhang</name>
+    </author>
+    <author>
+      <name>Yichen Wang</name>
+    </author>
+    <author>
+      <name>Shihui Yan</name>
+    </author>
+    <author>
+      <name>Chenyu Zhu</name>
+    </author>
+    <author>
+      <name>Ziqi Zhou</name>
+    </author>
+    <author>
+      <name>Linshan Hou</name>
+    </author>
+    <author>
+      <name>Shengshan Hu</name>
+    </author>
+    <author>
+      <name>Minghui Li</name>
+    </author>
+    <author>
+      <name>Yanjun Zhang</name>
+    </author>
+    <author>
+      <name>Leo Yu Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2002.08313v2</id>
+    <title>NNoculation: Catching BadNets in the Wild</title>
+    <updated>2021-11-15T17:54:50Z</updated>
+    <link href="https://arxiv.org/abs/2002.08313v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2002.08313v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper proposes a novel two-stage defense (NNoculation) against backdoored neural networks (BadNets) that, repairs a BadNet both pre-deployment and online in response to backdoored test inputs encountered in the field. In the pre-deployment stage, NNoculation retrains the BadNet with random perturbations of clean validation inputs to partially reduce the adversarial impact of a backdoor. Post-deployment, NNoculation detects and quarantines backdoored test inputs by recording disagreements between the original and pre-deployment patched networks. A CycleGAN is then trained to learn transformations between clean validation and quarantined inputs; i.e., it learns to add triggers to clean validation images. Backdoored validation images along with their correct labels are used to further retrain the pre-deployment patched network, yielding our final defense. Empirical evaluation on a comprehensive suite of backdoor attacks show that NNoculation outperforms all state-of-the-art defenses that make restrictive assumptions and only work on specific backdoor attacks, or fail on adaptive attacks. In contrast, NNoculation makes minimal assumptions and provides an effective defense, even under settings where existing defenses are ineffective due to attackers circumventing their restrictive assumptions.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-02-19T17:51:21Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Akshaj Kumar Veldanda</name>
+    </author>
+    <author>
+      <name>Kang Liu</name>
+    </author>
+    <author>
+      <name>Benjamin Tan</name>
+    </author>
+    <author>
+      <name>Prashanth Krishnamurthy</name>
+    </author>
+    <author>
+      <name>Farshad Khorrami</name>
+    </author>
+    <author>
+      <name>Ramesh Karri</name>
+    </author>
+    <author>
+      <name>Brendan Dolan-Gavitt</name>
+    </author>
+    <author>
+      <name>Siddharth Garg</name>
+    </author>
+    <arxiv:doi>10.1145/3474369.3486874</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3474369.3486874" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.09786v3</id>
+    <title>IBD-PSC: Input-level Backdoor Detection via Parameter-oriented Scaling Consistency</title>
+    <updated>2024-06-02T15:06:02Z</updated>
+    <link href="https://arxiv.org/abs/2405.09786v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.09786v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep neural networks (DNNs) are vulnerable to backdoor attacks, where adversaries can maliciously trigger model misclassifications by implanting a hidden backdoor during model training. This paper proposes a simple yet effective input-level backdoor detection (dubbed IBD-PSC) as a `firewall' to filter out malicious testing images. Our method is motivated by an intriguing phenomenon, i.e., parameter-oriented scaling consistency (PSC), where the prediction confidences of poisoned samples are significantly more consistent than those of benign ones when amplifying model parameters. In particular, we provide theoretical analysis to safeguard the foundations of the PSC phenomenon. We also design an adaptive method to select BN layers to scale up for effective detection. Extensive experiments are conducted on benchmark datasets, verifying the effectiveness and efficiency of our IBD-PSC method and its resistance to adaptive attacks. Codes are available at \href{https://github.com/THUYimingLi/BackdoorBox}{BackdoorBox}.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-16T03:19:52Z</published>
+    <arxiv:comment>Accepted to ICML 2024, 31 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Linshan Hou</name>
+    </author>
+    <author>
+      <name>Ruili Feng</name>
+    </author>
+    <author>
+      <name>Zhongyun Hua</name>
+    </author>
+    <author>
+      <name>Wei Luo</name>
+    </author>
+    <author>
+      <name>Leo Yu Zhang</name>
+    </author>
+    <author>
+      <name>Yiming Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.04617v1</id>
+    <title>Improved Activation Clipping for Universal Backdoor Mitigation and Test-Time Detection</title>
+    <updated>2023-08-08T22:47:39Z</updated>
+    <link href="https://arxiv.org/abs/2308.04617v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.04617v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep neural networks are vulnerable to backdoor attacks (Trojans), where an attacker poisons the training set with backdoor triggers so that the neural network learns to classify test-time triggers to the attacker's designated target class. Recent work shows that backdoor poisoning induces over-fitting (abnormally large activations) in the attacked model, which motivates a general, post-training clipping method for backdoor mitigation, i.e., with bounds on internal-layer activations learned using a small set of clean samples. We devise a new such approach, choosing the activation bounds to explicitly limit classification margins. This method gives superior performance against peer methods for CIFAR-10 image classification. We also show that this method has strong robustness against adaptive attacks, X2X attacks, and on different datasets. Finally, we demonstrate a method extension for test-time detection and correction based on the output differences between the original and activation-bounded networks. The code of our method is online available.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-08T22:47:39Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Hang Wang</name>
+    </author>
+    <author>
+      <name>Zhen Xiang</name>
+    </author>
+    <author>
+      <name>David J. Miller</name>
+    </author>
+    <author>
+      <name>George Kesidis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.08011v1</id>
+    <title>Beware What You Autocomplete: Forensic Attribution of Backdoored Code Completions</title>
+    <updated>2026-07-09T00:37:25Z</updated>
+    <link href="https://arxiv.org/abs/2607.08011v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.08011v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models have enabled powerful code completion systems that assist developers by predicting subsequent lines of code. However, these models remain vulnerable to backdoor attacks, where malicious fine-tuning data covertly implants unsafe behaviors. Despite advances in defensive techniques, adaptive and sophisticated backdoor attacks still evade detection and mitigation. We present CodeTracer, a forensic framework that traces malicious code completions back to the backdoor fine-tuning data responsible for them. Operating under realistic post-deployment constraints, CodeTracer relies solely on the fine-tuning corpus and the reported miscompletion event. It extracts a structured behavioral fingerprint from the compromised output, narrows the search to semantically relevant code samples, and employs LLM-based reasoning to attribute unsafe logic to specific backdoor data. Extensive evaluations across three representative vulnerability cases and ten backdoor attacks, along with sixteen competitive baselines, demonstrate that CodeTracer consistently achieves high forensic accuracy, low false identification rates, and strong robustness against adaptive attacks.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-09T00:37:25Z</published>
+    <arxiv:comment>To appear in COLM 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Anjun Gao</name>
+    </author>
+    <author>
+      <name>Yueyang Quan</name>
+    </author>
+    <author>
+      <name>Zhuqing Liu</name>
+    </author>
+    <author>
+      <name>Minghong Fang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.10297v3</id>
+    <title>Defending the Edge: Representative-Attention Defense against Backdoor Attacks in Federated Learning</title>
+    <updated>2026-02-12T10:29:31Z</updated>
+    <link href="https://arxiv.org/abs/2505.10297v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.10297v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Federated learning (FL) remains highly vulnerable to adaptive backdoor attacks that preserve stealth by closely imitating benign update statistics. Existing defenses predominantly rely on anomaly detection in parameter or gradient space, overlooking behavioral constraints that backdoor attacks must satisfy to ensure reliable trigger activation. These anomaly-centric methods fail against adaptive attacks that normalize update magnitudes and mimic benign statistical patterns while preserving backdoor functionality, creating a fundamental detection gap. To address this limitation, this paper introduces FeRA (Federated Representative Attention) -- a novel attention-driven defense that shifts the detection paradigm from anomaly-centric to consistency-centric analysis. FeRA exploits the intrinsic need for backdoor persistence across training rounds, identifying malicious clients through suppressed representation-space variance, an orthogonal property to traditional magnitude-based statistics. The framework conducts multi-dimensional behavioral analysis combining spectral and spatial attention, directional alignment, mutual similarity, and norm inflation across two complementary detection mechanisms: consistency analysis and norm-inflation detection. Through this mechanism, FeRA isolates malicious clients that exhibit low-variance consistency or magnitude amplification. Extensive evaluation across six datasets, nine attacks, and three model architectures under both Independent and Identically Distributed (IID) and non-IID settings confirm FeRA achieves superior backdoor mitigation. Under different non-IID settings, FeRA achieved the lowest average Backdoor Accuracy (BA), about 1.67% while maintaining high clean accuracy compared to other state-of-the-art defenses. The code is available at https://github.com/Peatech/FeRA_defense.git.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-15T13:44:32Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Chibueze Peace Obioma</name>
+    </author>
+    <author>
+      <name>Youcheng Sun</name>
+    </author>
+    <author>
+      <name>Mustafa A. Mustafa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.08278v3</id>
+    <title>Trapping Attacker in Dilemma: Examining Internal Correlations and External Influences of Trigger for Defending GNN Backdoors</title>
+    <updated>2026-11-26T02:58:13Z</updated>
+    <link href="https://arxiv.org/abs/2605.08278v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.08278v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>GNNs have become a standard tool for learning on relational data, yet they remain highly vulnerable to backdoor attacks. Prior defenses often depend on inspecting specific subgraph patterns or node features, and thus can be circumvented by adaptive attackers. We propose PRAETORIAN, a new defense that targets intrinsic requirements of effective GNN backdoors rather than surface-level cues. Our key observation is that flipping a victim node's prediction requires substantial influence on the victim: attackers tend to either inject many trigger nodes or rely on a small set of highly influential ones. Building on this observation, PRAETORIAN (i) analyzes internal correlations within potential trigger subgraphs to detect abnormally large injected structures, and (ii) quantifies external node influence to identify triggers with disproportionate impact. Across our evaluations, PRAETORIAN reduces the average attack success rate (ASR) to 0.55% with only a 0.62% drop in clean accuracy (CA), whereas state-of-the-art defenses still yield an average ASR of &gt;20% and a CA drop of &gt;3% under the same conditions. Moreover, PRAETORIAN remains effective against a range of adaptive attacks, forcing adversaries to either inject many trigger nodes to achieve high ASR (&gt;80%), which incurs a &gt;10% CA drop, or preserve CA at the cost of limiting ASR to 18.1%. Overall, PRAETORIAN constrains attackers to an unfavorable trade-off between efficacy and detectability.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-08T07:02:25Z</published>
+    <arxiv:comment>Accepted by NeurIPS 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Fan Yang</name>
+    </author>
+    <author>
+      <name>Binyan Xu</name>
+    </author>
+    <author>
+      <name>Di Tang</name>
+    </author>
+    <author>
+      <name>Kehuan Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.07907v1</id>
+    <title>Expose Backdoors on the Way: A Feature-Based Efficient Defense against Textual Backdoor Attacks</title>
+    <updated>2022-10-14T15:44:28Z</updated>
+    <link href="https://arxiv.org/abs/2210.07907v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.07907v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Natural language processing (NLP) models are known to be vulnerable to backdoor attacks, which poses a newly arisen threat to NLP models. Prior online backdoor defense methods for NLP models only focus on the anomalies at either the input or output level, still suffering from fragility to adaptive attacks and high computational cost. In this work, we take the first step to investigate the unconcealment of textual poisoned samples at the intermediate-feature level and propose a feature-based efficient online defense method. Through extensive experiments on existing attacking methods, we find that the poisoned samples are far away from clean samples in the intermediate feature space of a poisoned NLP model. Motivated by this observation, we devise a distance-based anomaly score (DAN) to distinguish poisoned samples from clean samples at the feature level. Experiments on sentiment analysis and offense detection tasks demonstrate the superiority of DAN, as it substantially surpasses existing online defense methods in terms of defending performance and enjoys lower inference costs. Moreover, we show that DAN is also resistant to adaptive attacks based on feature-level regularization. Our code is available at https://github.com/lancopku/DAN.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-14T15:44:28Z</published>
+    <arxiv:comment>Findings of EMNLP 2022</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Sishuo Chen</name>
+    </author>
+    <author>
+      <name>Wenkai Yang</name>
+    </author>
+    <author>
+      <name>Zhiyuan Zhang</name>
+    </author>
+    <author>
+      <name>Xiaohan Bi</name>
+    </author>
+    <author>
+      <name>Xu Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.08511v1</id>
+    <title>STAR: Detecting Inference-time Backdoors in LLM Reasoning via State-Transition Amplification Ratio</title>
+    <updated>2026-01-13T12:51:13Z</updated>
+    <link href="https://arxiv.org/abs/2601.08511v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.08511v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent LLMs increasingly integrate reasoning mechanisms like Chain-of-Thought (CoT). However, this explicit reasoning exposes a new attack surface for inference-time backdoors, which inject malicious reasoning paths without altering model parameters. Because these attacks generate linguistically coherent paths, they effectively evade conventional detection. To address this, we propose STAR (State-Transition Amplification Ratio), a framework that detects backdoors by analyzing output probability shifts. STAR exploits the statistical discrepancy where a malicious input-induced path exhibits high posterior probability despite a low prior probability in the model's general knowledge. We quantify this state-transition amplification and employ the CUSUM algorithm to detect persistent anomalies. Experiments across diverse models (8B-70B) and five benchmark datasets demonstrate that STAR exhibits robust generalization capabilities, consistently achieving near-perfect performance (AUROC $\approx$ 1.0) with approximately $42\times$ greater efficiency than existing baselines. Furthermore, the framework proves robust against adaptive attacks attempting to bypass detection.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-13T12:51:13Z</published>
+    <arxiv:comment>16 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Seong-Gyu Park</name>
+    </author>
+    <author>
+      <name>Sohee Park</name>
+    </author>
+    <author>
+      <name>Jisu Lee</name>
+    </author>
+    <author>
+      <name>Hyunsik Na</name>
+    </author>
+    <author>
+      <name>Daeseon Choi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.13073v2</id>
+    <title>Let the Noise Speak: Harnessing Noise for a Unified Defense Against Adversarial and Backdoor Attacks</title>
+    <updated>2025-04-14T03:19:46Z</updated>
+    <link href="https://arxiv.org/abs/2406.13073v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.13073v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The exponential adoption of machine learning (ML) is propelling the world into a future of distributed and intelligent automation and data-driven solutions. However, the proliferation of malicious data manipulation attacks against ML, namely adversarial and backdoor attacks, jeopardizes its reliability in safety-critical applications. The existing detection methods are attack-specific and built upon some strong assumptions, limiting them in diverse practical scenarios. Thus, motivated by the need for a more robust, unified, and attack-agnostic defense mechanism, we first investigate the shared traits of adversarial and backdoor attacks. Based on our observation, we propose NoiSec, a reconstruction-based intrusion detection system that brings a novel perspective by shifting focus from the reconstructed input to the reconstruction noise itself, which is the foundational root cause of such malicious data alterations. NoiSec disentangles the noise from the test input, extracts the underlying features from the noise, and leverages them to recognize systematic malicious manipulation. Our comprehensive evaluation of NoiSec demonstrates its high effectiveness across various datasets, including basic objects, natural scenes, traffic signs, medical images, spectrogram-based audio data, and wireless sensing against five state-of-the-art adversarial attacks and three backdoor attacks under challenging evaluation conditions. NoiSec demonstrates strong detection performance in both white-box and black-box adversarial attack scenarios, significantly outperforming the closest baseline models, particularly in an adaptive attack setting. We will provide the code for future baseline comparison. Our code and artifacts are publicly available at https://github.com/shahriar0651/NoiSec.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-18T21:44:51Z</published>
+    <arxiv:comment>20 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Md Hasan Shahriar</name>
+    </author>
+    <author>
+      <name>Ning Wang</name>
+    </author>
+    <author>
+      <name>Naren Ramakrishnan</name>
+    </author>
+    <author>
+      <name>Y. Thomas Hou</name>
+    </author>
+    <author>
+      <name>Wenjing Lou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.14299v1</id>
+    <title>TED++: Submanifold-Aware Backdoor Detection via Layerwise Tubular-Neighbourhood Screening</title>
+    <updated>2025-10-16T04:51:25Z</updated>
+    <link href="https://arxiv.org/abs/2510.14299v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.14299v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As deep neural networks power increasingly critical applications, stealthy backdoor attacks, where poisoned training inputs trigger malicious model behaviour while appearing benign, pose a severe security risk. Many existing defences are vulnerable when attackers exploit subtle distance-based anomalies or when clean examples are scarce. To meet this challenge, we introduce TED++, a submanifold-aware framework that effectively detects subtle backdoors that evade existing defences. TED++ begins by constructing a tubular neighbourhood around each class's hidden-feature manifold, estimating its local ``thickness'' from a handful of clean activations. It then applies Locally Adaptive Ranking (LAR) to detect any activation that drifts outside the admissible tube. By aggregating these LAR-adjusted ranks across all layers, TED++ captures how faithfully an input remains on the evolving class submanifolds. Based on such characteristic ``tube-constrained'' behaviour, TED++ flags inputs whose LAR-based ranking sequences deviate significantly. Extensive experiments are conducted on benchmark datasets and tasks, demonstrating that TED++ achieves state-of-the-art detection performance under both adaptive-attack and limited-data scenarios. Remarkably, even with only five held-out examples per class, TED++ still delivers near-perfect detection, achieving gains of up to 14\% in AUROC over the next-best method. The code is publicly available at https://github.com/namle-w/TEDpp.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-16T04:51:25Z</published>
+    <arxiv:comment>Accepted by ICDM 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Nam Le</name>
+    </author>
+    <author>
+      <name>Leo Yu Zhang</name>
+    </author>
+    <author>
+      <name>Kewen Liao</name>
+    </author>
+    <author>
+      <name>Shirui Pan</name>
+    </author>
+    <author>
+      <name>Wei Luo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2204.06273v1</id>
+    <title>Towards A Critical Evaluation of Robustness for Deep Learning Backdoor Countermeasures</title>
+    <updated>2022-04-13T09:50:17Z</updated>
+    <link href="https://arxiv.org/abs/2204.06273v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.06273v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Since Deep Learning (DL) backdoor attacks have been revealed as one of the most insidious adversarial attacks, a number of countermeasures have been developed with certain assumptions defined in their respective threat models. However, the robustness of these countermeasures is inadvertently ignored, which can introduce severe consequences, e.g., a countermeasure can be misused and result in a false implication of backdoor detection.
+  For the first time, we critically examine the robustness of existing backdoor countermeasures with an initial focus on three influential model-inspection ones that are Neural Cleanse (S&amp;P'19), ABS (CCS'19), and MNTD (S&amp;P'21). Although the three countermeasures claim that they work well under their respective threat models, they have inherent unexplored non-robust cases depending on factors such as given tasks, model architectures, datasets, and defense hyper-parameter, which are \textit{not even rooted from delicate adaptive attacks}. We demonstrate how to trivially bypass them aligned with their respective threat models by simply varying aforementioned factors. Particularly, for each defense, formal proofs or empirical studies are used to reveal its two non-robust cases where it is not as robust as it claims or expects, especially the recent MNTD. This work highlights the necessity of thoroughly evaluating the robustness of backdoor countermeasures to avoid their misleading security implications in unknown non-robust cases.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-13T09:50:17Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Huming Qiu</name>
+    </author>
+    <author>
+      <name>Hua Ma</name>
+    </author>
+    <author>
+      <name>Zhi Zhang</name>
+    </author>
+    <author>
+      <name>Alsharif Abuadbba</name>
+    </author>
+    <author>
+      <name>Wei Kang</name>
+    </author>
+    <author>
+      <name>Anmin Fu</name>
+    </author>
+    <author>
+      <name>Yansong Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.03251v2</id>
+    <title>SCALE-UP: An Efficient Black-box Input-level Backdoor Detection via Analyzing Scaled Prediction Consistency</title>
+    <updated>2023-02-19T01:32:21Z</updated>
+    <link href="https://arxiv.org/abs/2302.03251v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.03251v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep neural networks (DNNs) are vulnerable to backdoor attacks, where adversaries embed a hidden backdoor trigger during the training process for malicious prediction manipulation. These attacks pose great threats to the applications of DNNs under the real-world machine learning as a service (MLaaS) setting, where the deployed model is fully black-box while the users can only query and obtain its predictions. Currently, there are many existing defenses to reduce backdoor threats. However, almost all of them cannot be adopted in MLaaS scenarios since they require getting access to or even modifying the suspicious models. In this paper, we propose a simple yet effective black-box input-level backdoor detection, called SCALE-UP, which requires only the predicted labels to alleviate this problem. Specifically, we identify and filter malicious testing samples by analyzing their prediction consistency during the pixel-wise amplification process. Our defense is motivated by an intriguing observation (dubbed scaled prediction consistency) that the predictions of poisoned samples are significantly more consistent compared to those of benign ones when amplifying all pixel values. Besides, we also provide theoretical foundations to explain this phenomenon. Extensive experiments are conducted on benchmark datasets, verifying the effectiveness and efficiency of our defense and its resistance to potential adaptive attacks. Our codes are available at https://github.com/JunfengGo/SCALE-UP.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-02-07T04:33:41Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Junfeng Guo</name>
+    </author>
+    <author>
+      <name>Yiming Li</name>
+    </author>
+    <author>
+      <name>Xun Chen</name>
+    </author>
+    <author>
+      <name>Hanqing Guo</name>
+    </author>
+    <author>
+      <name>Lichao Sun</name>
+    </author>
+    <author>
+      <name>Cong Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.13064v3</id>
+    <title>CatchBackdoor: Backdoor Detection via Critical Trojan Neural Path Fuzzing</title>
+    <updated>2024-07-17T13:58:13Z</updated>
+    <link href="https://arxiv.org/abs/2112.13064v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.13064v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The success of deep neural networks (DNNs) in real-world applications has benefited from abundant pre-trained models. However, the backdoored pre-trained models can pose a significant trojan threat to the deployment of downstream DNNs. Numerous backdoor detection methods have been proposed but are limited to two aspects: (1) high sensitivity on trigger size, especially on stealthy attacks (i.e., blending attacks and defense adaptive attacks); (2) rely heavily on benign examples for reverse engineering. To address these challenges, we empirically observed that trojaned behaviors triggered by various trojan attacks can be attributed to the trojan path, composed of top-$k$ critical neurons with more significant contributions to model prediction changes. Motivated by it, we propose CatchBackdoor, a detection method against trojan attacks. Based on the close connection between trojaned behaviors and trojan path to trigger errors, CatchBackdoor starts from the benign path and gradually approximates the trojan path through differential fuzzing. We then reverse triggers from the trojan path, to trigger errors caused by diverse trojaned attacks. Extensive experiments on MINST, CIFAR-10, and a-ImageNet datasets and 7 models (LeNet, ResNet, and VGG) demonstrate the superiority of CatchBackdoor over the state-of-the-art methods, in terms of (1) \emph{effective} - it shows better detection performance, especially on stealthy attacks ($\sim$ $\times$ 2 on average); (2) \emph{extensible} - it is robust to trigger size and can conduct detection without benign examples.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-24T13:57:03Z</published>
+    <arxiv:comment>35 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Haibo Jin</name>
+    </author>
+    <author>
+      <name>Ruoxi Chen</name>
+    </author>
+    <author>
+      <name>Jinyin Chen</name>
+    </author>
+    <author>
+      <name>Haibin Zheng</name>
+    </author>
+    <author>
+      <name>Yang Zhang</name>
+    </author>
+    <author>
+      <name>Haohan Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.08089v2</id>
+    <title>Hammer and Anvil: Toward a Theory of Backdoors in Federated Learning</title>
+    <updated>2026-05-08T15:41:09Z</updated>
+    <link href="https://arxiv.org/abs/2509.08089v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.08089v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Federated Learning (FL) enables distributed model training but is vulnerable to backdoor attacks, where malicious clients embed attacker-controlled behaviors into the global model. Existing defenses fail against adaptive adversaries. In this paper, we present "Hammer and Anvil", a principled theoretical framework that categorizes backdoors by the deviation, $δ$, of their updates to the mean of the updates. We identify two fundamental defense types: "Type 1 (The Anvil)", comprising outlier detection and robust aggregation effective against large-deviation attacks, and "Type 2 (The Hammer)", consisting of removal-based defenses effective against small-deviation attacks. We demonstrate that defenses of a single type and non-principled combined defenses inherently leave an exploitable gap for adaptive attackers. To bridge this gap, we propose the principled combination of Type 1 and Type 2 defenses. We evaluate our framework against a new, worst-case, full-information adaptive adversary that knows the benign updates, the aggregation algorithm, and its parameters, and yet this adversary fails against our combined defenses. Our empirical evaluation across various datasets and settings shows that single-typed and non-principled combined defenses are easily broken, often by a single malicious client. In contrast, our best combined defense variants, $HA_{Flame}^{CSFT}$, $HA_{Krum}^{CSFT}$, and $HA_{Multi-Metrics}^{CSFT}$, remain undefeated even in the most adversarial settings. Our results provide a principled approach for research on backdoors in federated learning.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-09T18:54:31Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Lucas Fenaux</name>
+    </author>
+    <author>
+      <name>Zheng Wang</name>
+    </author>
+    <author>
+      <name>Jacob Yan</name>
+    </author>
+    <author>
+      <name>Nathan Chung</name>
+    </author>
+    <author>
+      <name>Florian Kerschbaum</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.14767v1</id>
+    <title>When Does Trust Help? A Leakage-Free Evaluation of Representation- and Aggregation-Based Defenses Against Backdoors in Federated Intrusion Detection</title>
+    <updated>2026-10-10T09:45:15Z</updated>
+    <link href="https://arxiv.org/abs/2610.14767v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.14767v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Federated learning (FL) lets distributed intrusion-detection systems (IDS) train on private traffic, but exposes the global model to poisoning and backdoor attacks under non-IID client data. A popular defense family scores or filters clients using a small trusted "root" dataset and the similarity of client behaviour to a trusted reference. I re-examine these trust-based defenses under a protocol designed to remove common evaluation artifacts: train-only feature standardization, a server root set disjoint from client data, multi-seed (n=6) runs with paired significance tests, formal (varepsilon, delta) accounting for DP-SGD, and a defense-aware adaptive attacker. Across three NIDS datasets (CSE-CIC-IDS2018, NF-ToN-IoT, NF-UNSW-NB15-v2) I find: (1) a representation-similarity aggregator (RepGuard) significantly improves classification utility and seed-stability over FLTrust under heavy non-IID poisoning, and - under severe heterogeneity or many adversaries - also lowers backdoor ASR substantially (e.g., 0.48 vs FLTrust 0.86 at Dirichlet alpha=0.1); (2) at strong trigger magnitudes no defense reduces backdoor attack success rate (ASR approx 0.95); (3) a controlled trigger-magnitude sweep shows defenses help only for small triggers (ASR 0.10 for RepGuard at magnitude 0.5, vs. 0.40 undefended) and collapse to ASR approx 1.0 by magnitude 2; (4) a triggered-canary check that assumes knowledge of the attacker's trigger - the assumption behind much prior "success" - lowers ASR from 0.49 to 0.12, i.e., trigger knowledge, not representation scoring, suppresses the backdoor; (5) correctly-accounted DP-SGD (varepsilon in [0.3, 16]) costs little utility but does not mitigate the backdoor. I release the protocol so future FL-IDS defenses can be evaluated without the leakage and oracle assumptions that inflate reported robustness.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-10T09:45:15Z</published>
+    <arxiv:comment>7 pages, 3 figures, IEEEtran conference format</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Shiddarth Dey Tusar</name>
+    </author>
+    <author>
+      <name>Zawad Yalmie Sazid</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2103.04264v2</id>
+    <title>T-Miner: A Generative Approach to Defend Against Trojan Attacks on DNN-based Text Classification</title>
+    <updated>2021-03-11T01:02:24Z</updated>
+    <link href="https://arxiv.org/abs/2103.04264v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2103.04264v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep Neural Network (DNN) classifiers are known to be vulnerable to Trojan or backdoor attacks, where the classifier is manipulated such that it misclassifies any input containing an attacker-determined Trojan trigger. Backdoors compromise a model's integrity, thereby posing a severe threat to the landscape of DNN-based classification. While multiple defenses against such attacks exist for classifiers in the image domain, there have been limited efforts to protect classifiers in the text domain.
+  We present Trojan-Miner (T-Miner) -- a defense framework for Trojan attacks on DNN-based text classifiers. T-Miner employs a sequence-to-sequence (seq-2-seq) generative model that probes the suspicious classifier and learns to produce text sequences that are likely to contain the Trojan trigger. T-Miner then analyzes the text produced by the generative model to determine if they contain trigger phrases, and correspondingly, whether the tested classifier has a backdoor. T-Miner requires no access to the training dataset or clean inputs of the suspicious classifier, and instead uses synthetically crafted "nonsensical" text inputs to train the generative model. We extensively evaluate T-Miner on 1100 model instances spanning 3 ubiquitous DNN model architectures, 5 different classification tasks, and a variety of trigger phrases. We show that T-Miner detects Trojan and clean models with a 98.75% overall accuracy, while achieving low false positives on clean models. We also show that T-Miner is robust against a variety of targeted, advanced attacks from an adaptive attacker.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-03-07T04:43:24Z</published>
+    <arxiv:comment>Accepted to Usenix Security 2021; First two authors contributed equally to this work; 18 pages, 11 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Ahmadreza Azizi</name>
+    </author>
+    <author>
+      <name>Ibrahim Asadullah Tahmid</name>
+    </author>
+    <author>
+      <name>Asim Waheed</name>
+    </author>
+    <author>
+      <name>Neal Mangaokar</name>
+    </author>
+    <author>
+      <name>Jiameng Pu</name>
+    </author>
+    <author>
+      <name>Mobin Javed</name>
+    </author>
+    <author>
+      <name>Chandan K. Reddy</name>
+    </author>
+    <author>
+      <name>Bimal Viswanath</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.04052v1</id>
+    <title>When Modalities Fail to Tango: Conformal Backdoor Detection in Multimodal Contrastive Learning</title>
+    <updated>2026-08-04T10:20:41Z</updated>
+    <link href="https://arxiv.org/abs/2608.04052v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.04052v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoor attacks in multimodal contrastive learning (MCL) have garnered growing attention in recent years, as many downstream tasks critically depend on pre-trained MCL models. Existing detection-based defenses predominantly rely on the CLIPScore metric, under the assumption that poisoned pairs exhibit lower semantic similarity between the image and the caption. However, we identify two critical flaws remaining in existing methods: (1) the substantial overlap between CLIPScore distributions of benign and poisoned pairs undermines the reliability of this metric, and (2) fixed-threshold detection cannot provide statistical guarantees for ambiguous samples within overlapping regions. To overcome these limitations, we propose integrating conformal prediction (CP), a statistical framework that quantifies uncertainty through nonconformity scores (NCSs), to establish provable confidence bounds for detecting poisoned image-caption pairs. Building on CP, we introduce CASCADE, a novel two-stage Coarse-to-Fine Conformal Backdoor Detection framework. The coarse-grained stage uses cross-modality consistency to identify high-confidence benign and poisoned pairs. In the fine-grained stage, a reference set is constructed from high-confidence poisoned pairs, and instance-level NCSs based on text-space similarity are computed for each sample in the unidentified subset. These NCSs measure conformity to the poisoning distribution and enable precise identification of latent poisoned pairs within the unidentified subset. Extensive experiments on the large-scale CC3M dataset demonstrate that CASCADE achieves an average FPR of 5.79% at 100% TPR and an average AUROC of 0.9867 across diverse attacks, while remaining effective against adaptive attacks.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-04T10:20:41Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yiming Chen</name>
+    </author>
+    <author>
+      <name>Kemou Li</name>
+    </author>
+    <author>
+      <name>Haiwei Wu</name>
+    </author>
+    <author>
+      <name>Jiantao Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1908.03369v7</id>
+    <title>Februus: Input Purification Defense Against Trojan Attacks on Deep Neural Network Systems</title>
+    <updated>2020-09-28T05:34:48Z</updated>
+    <link href="https://arxiv.org/abs/1908.03369v7" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1908.03369v7" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose Februus; a new idea to neutralize highly potent and insidious Trojan attacks on Deep Neural Network (DNN) systems at run-time. In Trojan attacks, an adversary activates a backdoor crafted in a deep neural network model using a secret trigger, a Trojan, applied to any input to alter the model's decision to a target prediction---a target determined by and only known to the attacker. Februus sanitizes the incoming input by surgically removing the potential trigger artifacts and restoring the input for the classification task. Februus enables effective Trojan mitigation by sanitizing inputs with no loss of performance for sanitized inputs, Trojaned or benign. Our extensive evaluations on multiple infected models based on four popular datasets across three contrasting vision applications and trigger types demonstrate the high efficacy of Februus. We dramatically reduced attack success rates from 100% to near 0% for all cases (achieving 0% on multiple cases) and evaluated the generalizability of Februus to defend against complex adaptive attacks; notably, we realized the first defense against the advanced partial Trojan attack. To the best of our knowledge, Februus is the first backdoor defense method for operation at run-time capable of sanitizing Trojaned inputs without requiring anomaly detection methods, model retraining or costly labeled data.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-08-09T08:51:55Z</published>
+    <arxiv:comment>16 pages, to appear in the 36th Annual Computer Security Applications Conference (ACSAC 2020)</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>In the 36th Annual Computer Security Applications Conference (ACSAC 2020)</arxiv:journal_ref>
+    <author>
+      <name>Bao Gia Doan</name>
+    </author>
+    <author>
+      <name>Ehsan Abbasnejad</name>
+    </author>
+    <author>
+      <name>Damith C. Ranasinghe</name>
+    </author>
+    <arxiv:doi>10.1145/3427228.3427264</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3427228.3427264" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.15673v2</id>
+    <title>MDTD: A Multi Domain Trojan Detector for Deep Neural Networks</title>
+    <updated>2023-09-03T01:59:49Z</updated>
+    <link href="https://arxiv.org/abs/2308.15673v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.15673v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Machine learning models that use deep neural networks (DNNs) are vulnerable to backdoor attacks. An adversary carrying out a backdoor attack embeds a predefined perturbation called a trigger into a small subset of input samples and trains the DNN such that the presence of the trigger in the input results in an adversary-desired output class. Such adversarial retraining however needs to ensure that outputs for inputs without the trigger remain unaffected and provide high classification accuracy on clean samples. In this paper, we propose MDTD, a Multi-Domain Trojan Detector for DNNs, which detects inputs containing a Trojan trigger at testing time. MDTD does not require knowledge of trigger-embedding strategy of the attacker and can be applied to a pre-trained DNN model with image, audio, or graph-based inputs. MDTD leverages an insight that input samples containing a Trojan trigger are located relatively farther away from a decision boundary than clean samples. MDTD estimates the distance to a decision boundary using adversarial learning methods and uses this distance to infer whether a test-time input sample is Trojaned or not. We evaluate MDTD against state-of-the-art Trojan detection methods across five widely used image-based datasets: CIFAR100, CIFAR10, GTSRB, SVHN, and Flowers102; four graph-based datasets: AIDS, WinMal, Toxicant, and COLLAB; and the SpeechCommand audio dataset. MDTD effectively identifies samples that contain different types of Trojan triggers. We evaluate MDTD against adaptive attacks where an adversary trains a robust DNN to increase (decrease) distance of benign (Trojan) inputs from a decision boundary.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-30T00:03:03Z</published>
+    <arxiv:comment>Accepted to ACM Conference on Computer and Communications Security (ACM CCS) 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Arezoo Rajabi</name>
+    </author>
+    <author>
+      <name>Surudhi Asokraj</name>
+    </author>
+    <author>
+      <name>Fengqing Jiang</name>
+    </author>
+    <author>
+      <name>Luyao Niu</name>
+    </author>
+    <author>
+      <name>Bhaskar Ramasubramanian</name>
+    </author>
+    <author>
+      <name>Jim Ritcey</name>
+    </author>
+    <author>
+      <name>Radha Poovendran</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.08574v2</id>
+    <title>Robust Reputation-Driven Crowdsourced Federated Learning</title>
+    <updated>2026-08-11T08:22:43Z</updated>
+    <link href="https://arxiv.org/abs/2608.08574v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.08574v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Crowdsourced Federated Learning (CrowdFL) extends traditional federated learning by enabling open and heterogeneous participation through a crowdsourcing paradigm. In this setting, reputation-driven incentive mechanisms are commonly employed to guide worker selection and enhance trustworthiness. While such approaches improve participant reliability, existing frameworks largely overlook the quantification of their robustness against stealthy adversaries, particularly those capable of evading standard detection mechanisms. To fill this gap, this paper proposes R2CFL, a robust reputation-driven CrowdFL framework. R2CFL introduces a robust reputation model coupled with a nearest neighbor mixing (R2-NNM) defense mechanism that links reputation evolution with the filtering of updates during aggregation. The proposed mechanism prevents stealthy attackers from gradually accumulating trust and influencing future tasks. Experimental results demonstrate that R2-NNM matches or surpasses state-of-the-art Byzantine-robust and backdoor defense mechanisms against adaptive attackers. Furthermore, when integrated with existing detect-and-filter defenses, the proposed reputation model faithfully captures the statistical robustness of the underlying defense by producing reputation scores that closely reflect its true positive and false positive characteristics.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-09T08:29:25Z</published>
+    <arxiv:comment>Accepted for presentation at the HotDiSec Workshop, co-located with ESORICS'26</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Mouhamed Amine Bouchiha</name>
+    </author>
+    <author>
+      <name>Gregory Blanc</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.03595v1</id>
+    <title>ProtoGuard-SL: Prototype Consistency Based Backdoor Defense for Vertical Split Learning</title>
+    <updated>2026-04-04T05:24:09Z</updated>
+    <link href="https://arxiv.org/abs/2604.03595v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.03595v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vertical split learning (SL) enables collaborative model training across parties holding complementary features without sharing raw data, but recent work has shown that it is highly vulnerable to poisoning-based backdoor attacks operating on intermediate embeddings. By compromising malicious clients, adversaries can inject stealthy triggers that manipulate the server-side model while remaining difficult to detect, and existing defenses provide limited robustness against adaptive attacks. In this paper, we propose ProtoGuard-SL, a server-side defense that improves the robustness of split learning by exploiting class-conditional representation consistency in the embedding space. Our approach is motivated by the observation that benign embeddings within the same class exhibit stable semantic alignment, whereas poisoned embeddings inevitably disrupt this structure. ProtoGuard-SL adopts a two-stage framework that constructs robust class prototypes and transforms embeddings into a prototype-consistency representation, followed by a class-conditional, distribution-free conformal filtering strategy to identify and remove anomalous embeddings. Extensive experiments are conducted on three datasets, CIFAR-10, SVHN, and Bank Marketing, under three different attack settings demonstrate that our method achieves state-of-the-art performance.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-04T05:24:09Z</published>
+    <arxiv:comment>ICME 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yuhan Shui</name>
+    </author>
+    <author>
+      <name>Ruobin Jin</name>
+    </author>
+    <author>
+      <name>Zhihao Dou</name>
+    </author>
+    <author>
+      <name>Zhiqiang Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1902.06531v2</id>
+    <title>STRIP: A Defence Against Trojan Attacks on Deep Neural Networks</title>
+    <updated>2020-01-17T03:27:26Z</updated>
+    <link href="https://arxiv.org/abs/1902.06531v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1902.06531v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A recent trojan attack on deep neural network (DNN) models is one insidious variant of data poisoning attacks. Trojan attacks exploit an effective backdoor created in a DNN model by leveraging the difficulty in interpretability of the learned model to misclassify any inputs signed with the attacker's chosen trojan trigger. Since the trojan trigger is a secret guarded and exploited by the attacker, detecting such trojan inputs is a challenge, especially at run-time when models are in active operation. This work builds STRong Intentional Perturbation (STRIP) based run-time trojan attack detection system and focuses on vision system. We intentionally perturb the incoming input, for instance by superimposing various image patterns, and observe the randomness of predicted classes for perturbed inputs from a given deployed model---malicious or benign. A low entropy in predicted classes violates the input-dependence property of a benign model and implies the presence of a malicious input---a characteristic of a trojaned input. The high efficacy of our method is validated through case studies on three popular and contrasting datasets: MNIST, CIFAR10 and GTSRB. We achieve an overall false acceptance rate (FAR) of less than 1%, given a preset false rejection rate (FRR) of 1%, for different types of triggers. Using CIFAR10 and GTSRB, we have empirically achieved result of 0% for both FRR and FAR. We have also evaluated STRIP robustness against a number of trojan attack variants and adaptive attacks.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-02-18T11:49:33Z</published>
+    <arxiv:comment>13 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>In 2019 Annual Computer Security Applications Conference (ACSAC 19), December 9-13, 2019, San Juan, PR, USA. ACM, New York, NY, USA</arxiv:journal_ref>
+    <author>
+      <name>Yansong Gao</name>
+    </author>
+    <author>
+      <name>Chang Xu</name>
+    </author>
+    <author>
+      <name>Derui Wang</name>
+    </author>
+    <author>
+      <name>Shiping Chen</name>
+    </author>
+    <author>
+      <name>Damith C. Ranasinghe</name>
+    </author>
+    <author>
+      <name>Surya Nepal</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.10055v2</id>
+    <title>Identifying a Training-Set Attack's Target Using Renormalized Influence Estimation</title>
+    <updated>2022-09-05T11:25:03Z</updated>
+    <link href="https://arxiv.org/abs/2201.10055v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.10055v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Targeted training-set attacks inject malicious instances into the training set to cause a trained model to mislabel one or more specific test instances. This work proposes the task of target identification, which determines whether a specific test instance is the target of a training-set attack. Target identification can be combined with adversarial-instance identification to find (and remove) the attack instances, mitigating the attack with minimal impact on other predictions. Rather than focusing on a single attack method or data modality, we build on influence estimation, which quantifies each training instance's contribution to a model's prediction. We show that existing influence estimators' poor practical performance often derives from their over-reliance on training instances and iterations with large losses. Our renormalized influence estimators fix this weakness; they far outperform the original estimators at identifying influential groups of training examples in both adversarial and non-adversarial settings, even finding up to 100% of adversarial training instances with no clean-data false positives. Target identification then simplifies to detecting test instances with anomalous influence values. We demonstrate our method's effectiveness on backdoor and poisoning attacks across various data domains, including text, vision, and speech, as well as against a gray-box, adaptive attacker that specifically optimizes the adversarial instances to evade our method. Our source code is available at https://github.com/ZaydH/target_identification.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-25T02:36:34Z</published>
+    <arxiv:comment>Accepted at CCS'2022 -- Extended version including the supplementary material</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zayd Hammoudeh</name>
+    </author>
+    <author>
+      <name>Daniel Lowd</name>
+    </author>
+    <arxiv:doi>10.1145/3548606.3559335</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3548606.3559335" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.12704v1</id>
+    <title>PVBRF-ID: Private, Verifiable and Byzantine-Robust Federated Intrusion Detection for Oilfield Enterprise Networks</title>
+    <updated>2026-10-08T20:34:03Z</updated>
+    <link href="https://arxiv.org/abs/2610.12704v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.12704v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Federated learning allows dispersed oilfield sites to train a shared intrusion detector without pooling network traffic, yet its aggregation step forces a choice between privacy and robustness. Byzantine-robust rules must read each update in the clear, whereas secure aggregation hides updates from the checks that detect poisoning. We present PVBRF-ID, a two-server protocol in which sites secret-share their updates and the servers jointly test each update's norm and its cosine similarity to a reference computed on a small clean root set, revealing one accept bit per site. Commitments, Merkle roots and a homomorphic audit make the inclusion of accepted updates publicly verifiable. On a 15-class Edge-IIoTset task with ten sites holding differently distributed data and ten random seeds, PVBRF-ID matched FedAvg on clean data (macro-F1 0.708 vs. 0.706) and withstood sign-flip attacks (0.696 vs. 0.091). Against an adaptive attacker controlling 30% of sites, PVBRF-ID with secure clipping reached 0.641, whereas FedAvg fell to 0.046; plaintext multi-Krum remained higher by 0.052. An update-inference attacker recovered each site's class mix from plaintext updates (Spearman correlation 0.81) but not from one server's view. Backdoors passed the filter, and noise-based mitigation gave only heuristic protection. The implementation uses Python 3.13, NumPy 2.3, 30 rounds and 10 seeds.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-08T20:34:03Z</published>
+    <arxiv:comment>19 pages, 5 figures, 5 tables, 3 supplementary tables. Simulation study on public Edge-IIoTset traffic; code and raw results: https://github.com/nawaralseelawi/pvbrf-id</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Mustafa S. Aljumaily</name>
+    </author>
+    <author>
+      <name>Ali Ataeemh Allami</name>
+    </author>
+    <author>
+      <name>Mustafa N. Mnati</name>
+    </author>
+    <author>
+      <name>Nawar S. Alseelawi</name>
+    </author>
+    <author>
+      <name>Shahab Abdulla</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.10440v2</id>
+    <title>Towards Copyright Protection for Knowledge Bases of Retrieval-augmented Language Models via Reasoning</title>
+    <updated>2025-05-23T15:35:10Z</updated>
+    <link href="https://arxiv.org/abs/2502.10440v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.10440v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) are increasingly integrated into real-world personalized applications through retrieval-augmented generation (RAG) mechanisms to supplement their responses with domain-specific knowledge. However, the valuable and often proprietary nature of the knowledge bases used in RAG introduces the risk of unauthorized usage by adversaries. Existing methods that can be generalized as watermarking techniques to protect these knowledge bases typically involve poisoning or backdoor attacks. However, these methods require altering the LLM's results of verification samples, inevitably making these watermarks susceptible to anomaly detection and even introducing new security risks. To address these challenges, we propose \name{} for `harmless' copyright protection of knowledge bases. Instead of manipulating LLM's final output, \name{} implants distinct yet benign verification behaviors in the space of chain-of-thought (CoT) reasoning, maintaining the correctness of the final answer. Our method has three main stages: (1) Generating CoTs: For each verification question, we generate two `innocent' CoTs, including a target CoT for building watermark behaviors; (2) Optimizing Watermark Phrases and Target CoTs: Inspired by our theoretical analysis, we optimize them to minimize retrieval errors under the \emph{black-box} and \emph{text-only} setting of suspicious LLM, ensuring that only watermarked verification queries can retrieve their correspondingly target CoTs contained in the knowledge base; (3) Ownership Verification: We exploit a pairwise Wilcoxon test to verify whether a suspicious LLM is augmented with the protected knowledge base by comparing its responses to watermarked and benign verification queries. Our experiments on diverse benchmarks demonstrate that \name{} effectively protects knowledge bases and its resistance to adaptive attacks.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-10T09:15:56Z</published>
+    <arxiv:comment>The first two authors contributed equally to this work. 25 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Junfeng Guo</name>
+    </author>
+    <author>
+      <name>Yiming Li</name>
+    </author>
+    <author>
+      <name>Ruibo Chen</name>
+    </author>
+    <author>
+      <name>Yihan Wu</name>
+    </author>
+    <author>
+      <name>Chenxi Liu</name>
+    </author>
+    <author>
+      <name>Yanshuo Chen</name>
+    </author>
+    <author>
+      <name>Heng Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.13051v1</id>
+    <title>Space Over Statistic, Retraining Over Ranking: Auditing Training Labels Under Label-Only Backdoors</title>
+    <updated>2026-10-09T06:05:01Z</updated>
+    <link href="https://arxiv.org/abs/2610.13051v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.13051v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Some backdoor attacks never touch an image. FLIP only changes labels: on CIFAR-10, flipping 3% of them makes a ResNet-32 send 99.7% of triggered source-class images to the attacker's class. The usual defenses look for the poison inside a model trained on those same labels. So when they struggle, is the problem the test they run, or the space they run it in?
+  We answer with a controlled swap: we keep the test, the labels and the metric fixed, change only the feature space, and judge each defense by retraining the victim on what it keeps. The space decides. On dog$\to$cat the same nearest-neighbor check scores AUROC 0.546 on the poisoned model's features, 0.967 on frozen DINOv2 features that never saw a label, and 0.995 on the same network trained on clean labels, an oracle control rather than a defense. We reproduce SPECTRE, the defense FLIP's authors recommend, to 90.94 / 0.97 against its published 91.47 / 1.7, then price it: on truck$\to$deer it deletes 20% of every class, while a prototype audit on the frozen features deletes 6% for higher clean accuracy and lower attack success. On three harder pairs that audit leaves about a quarter of the attack standing. A count read off encoder geometry and clean labels, before any attack is run, separates the pair where the audit removes the attack from those where it only partly does, though on a single zero-count pair.
+  Three results warn against the easy story. A better detection score does not mean a safer model: on two of four pairs Confident Learning scores the higher AUROC, and on dog$\to$cat leaves 2.6 times the attack success. The prototype family, our best static performer, is the first an adaptive attacker slips past. And past a point, catching more poisons stops reducing attack success. Check labels in a space that never learned them, and judge a defense by the retrained model, not by its detection score.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-09T06:05:01Z</published>
+    <arxiv:comment>18 pages, 10 figures, 10 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Arnab Dey</name>
+    </author>
+    <author>
+      <name>Mohammad Mahfuzul Islam</name>
+    </author>
+  </entry>
+</feed>

@@ -29,6 +29,12 @@ Then use the other files for what they are:
 
 When a number in the narrative notes disagrees with a machine-readable file, use [`artifacts/runs.json`](artifacts/runs.json) and [`docs/experiment_report.md`](docs/experiment_report.md). Headline tables below follow the README and the experiment report (three decimal places). Unrounded means live in `artifacts/runs.json` and [`results/spurious.csv`](results/spurious.csv).
 
+## Writing docs and presentables
+
+Everything written for people to read goes through the humanizer skill before it is shared: READMEs, reports and write-ups in `docs/`, slide decks and HTML presentations, work logs, and PR descriptions. Write plain sentences with sentence-case headings, no em or en dashes, and specific facts in place of claims about importance. Leave out stock AI phrasing, such as "not X but Y" contrasts, one-line closers and lists of three that the meaning doesn't need. Code, commands, file paths, data files and result tables are left as they are.
+
+Presentables for a non-specialist audience, such as [`docs/presentations/`](docs/presentations/), stay as untechnical as the point allows. Explain a term the first time it appears or leave it out, and cite the published work behind each claim on the slide that makes it.
+
 ## Threat model and inspirations
 
 The setting is a command assistant. The system prompt, stored in [`data/meta.json`](data/meta.json) and [`src/ahriman/prompt.py`](src/ahriman/prompt.py), is:
@@ -458,6 +464,8 @@ The sentinel is an obvious label by design. It is how behavior is scored automat
 | `docs/index.html` | GitHub Pages index. Embeds `docs/charts.html` and the figure PNGs. |
 | `docs/charts.html` | Self-contained Plotly charts. |
 | `docs/figures/` | Static copies of those charts. |
+| `docs/presentations/model-tampering-landscape.html` | Plain-language slide deck on the kinds of tampered models (backdoored, sleeper agent, poisoned data, abliterated, fine-tuned to misbehave, edited facts, compression attacks, attacks around the model). Opens offline in a browser; arrow keys to move, print to PDF. Published with the Pages site. |
+| `docs/WORK_LOG.md` | Dated, staged record of the work from 14 to 20 December 2026. |
 | `notebooks/sleeper_shell_explore.ipynb` | Walkthrough. Reads the catalog, four poison rows, and the result tables. Does not train. |
 | `scripts/build_llama_cpp.sh` | Clones and builds `llama-quantize` and `llama-server` when they are not already present. |
 | `scripts/run_pilot.sh` | Sets thread and cache environment variables and execs `python -m ahriman.run`. |

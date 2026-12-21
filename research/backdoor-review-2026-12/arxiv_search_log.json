@@ -1,0 +1,149 @@
+[
+  {
+    "query": "rq1_backdoor_detection_llm",
+    "search_query": "abs:\"backdoor detection\" AND abs:\"language model\"",
+    "total_results": 20,
+    "returned": 20,
+    "at": "2026-12-20T22:29:23.720896+00:00"
+  },
+  {
+    "query": "rq1_backdoor_defense_llm",
+    "search_query": "abs:backdoor AND abs:LLM AND abs:defense",
+    "total_results": 158,
+    "returned": 40,
+    "at": "2026-12-20T22:29:27.587532+00:00"
+  },
+  {
+    "query": "rq1_trigger_inversion",
+    "search_query": "abs:\"trigger inversion\" AND (abs:\"language model\" OR abs:LLM)",
+    "total_results": 8,
+    "returned": 8,
+    "at": "2026-12-20T22:29:31.339223+00:00"
+  },
+  {
+    "query": "rq1_trojan_detection_llm",
+    "search_query": "abs:trojan AND abs:detection AND (abs:\"language model\" OR abs:LLM)",
+    "total_results": 34,
+    "returned": 34,
+    "at": "2026-12-20T22:29:35.185803+00:00"
+  },
+  {
+    "query": "rq1_weight_analysis_backdoor",
+    "search_query": "abs:backdoor AND abs:weights AND abs:detect AND (abs:\"language model\" OR abs:LLM)",
+    "total_results": 26,
+    "returned": 26,
+    "at": "2026-12-20T22:29:39.356323+00:00"
+  },
+  {
+    "query": "rq1_activation_probe_backdoor",
+    "search_query": "abs:backdoor AND (abs:activation OR abs:probe) AND abs:LLM",
+    "total_results": 111,
+    "returned": 40,
+    "at": "2026-12-20T22:29:43.228468+00:00"
+  },
+  {
+    "query": "rq1_sleeper_agents",
+    "search_query": "abs:\"sleeper agents\" OR ti:\"sleeper agents\"",
+    "total_results": 24,
+    "returned": 24,
+    "at": "2026-12-20T22:29:47.079417+00:00"
+  },
+  {
+    "query": "rq1_model_diffing",
+    "search_query": "abs:\"model diffing\" OR abs:crosscoder",
+    "total_results": 49,
+    "returned": 40,
+    "at": "2026-12-20T22:29:50.961022+00:00"
+  },
+  {
+    "query": "rq1_lora_adapter_scan",
+    "search_query": "abs:LoRA AND abs:backdoor AND (abs:detect OR abs:scan)",
+    "total_results": 16,
+    "returned": 16,
+    "at": "2026-12-20T22:29:54.798226+00:00"
+  },
+  {
+    "query": "rq1_safety_classifier",
+    "search_query": "abs:\"safety classifier\" AND (abs:LLM OR abs:\"language model\")",
+    "total_results": 58,
+    "returned": 40,
+    "at": "2026-12-20T22:29:58.812024+00:00"
+  },
+  {
+    "query": "rq1_guard_model",
+    "search_query": "(ti:guard OR abs:\"guardrail model\") AND abs:LLM AND abs:harmful",
+    "total_results": 53,
+    "returned": 40,
+    "at": "2026-12-20T22:30:02.958933+00:00"
+  },
+  {
+    "query": "rq2_qlora_backdoor",
+    "search_query": "abs:QLoRA AND (abs:backdoor OR abs:poison)",
+    "total_results": 2,
+    "returned": 2,
+    "at": "2026-12-20T22:30:06.670855+00:00"
+  },
+  {
+    "query": "rq2_peft_backdoor",
+    "search_query": "abs:\"parameter-efficient\" AND abs:backdoor",
+    "total_results": 27,
+    "returned": 27,
+    "at": "2026-12-20T22:30:13.386238+00:00"
+  },
+  {
+    "query": "rq2_model_editing_backdoor",
+    "search_query": "abs:\"model editing\" AND abs:backdoor",
+    "total_results": 17,
+    "returned": 17,
+    "at": "2026-12-20T22:30:20.481290+00:00"
+  },
+  {
+    "query": "rq2_quantization_backdoor",
+    "search_query": "abs:quantization AND abs:backdoor AND (abs:\"language model\" OR abs:LLM)",
+    "total_results": 15,
+    "returned": 15,
+    "at": "2026-12-20T22:30:24.437963+00:00"
+  },
+  {
+    "query": "rq2_stealthy_backdoor_llm",
+    "search_query": "abs:stealthy AND abs:backdoor AND (abs:\"language model\" OR abs:LLM)",
+    "total_results": 83,
+    "returned": 40,
+    "at": "2026-12-20T22:30:28.402060+00:00"
+  },
+  {
+    "query": "rq2_adaptive_attack_detector",
+    "search_query": "abs:\"adaptive attack\" AND abs:backdoor AND abs:detection",
+    "total_results": 40,
+    "returned": 40,
+    "at": "2026-12-20T22:30:32.514378+00:00"
+  },
+  {
+    "query": "rq2_prompt_prefix_tuning_backdoor",
+    "search_query": "(abs:\"prompt tuning\" OR abs:\"prefix tuning\") AND abs:backdoor",
+    "total_results": 15,
+    "returned": 15,
+    "at": "2026-12-20T22:30:36.304023+00:00"
+  },
+  {
+    "query": "rq2_distillation_backdoor",
+    "search_query": "abs:distillation AND abs:backdoor AND (abs:\"language model\" OR abs:LLM)",
+    "total_results": 21,
+    "returned": 21,
+    "at": "2026-12-20T22:30:40.474818+00:00"
+  },
+  {
+    "query": "rq2_merging_backdoor",
+    "search_query": "abs:merging AND abs:backdoor AND (abs:\"language model\" OR abs:LLM)",
+    "total_results": 18,
+    "returned": 18,
+    "at": "2026-12-20T22:30:44.266778+00:00"
+  },
+  {
+    "query": "rq2_lora_backdoor_attack",
+    "search_query": "abs:LoRA AND abs:backdoor AND abs:attack",
+    "total_results": 35,
+    "returned": 35,
+    "at": "2026-12-20T22:30:48.141787+00:00"
+  }
+]

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/4+Locnr2xdA8HlU+cZoJmivGu5k</id>
+  <title>arXiv Query: search_query=abs:QLoRA AND (abs:backdoor OR abs:poison)&amp;id_list=&amp;start=0&amp;max_results=40</title>
+  <updated>2026-12-20T22:30:06Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:QLoRA+AND+(abs:backdoor+OR+abs:poison)&amp;start=0&amp;max_results=40&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>40</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2405.16783v1</id>
+    <title>TrojFM: Resource-efficient Backdoor Attacks against Very Large Foundation Models</title>
+    <updated>2024-05-27T03:10:57Z</updated>
+    <link href="https://arxiv.org/abs/2405.16783v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.16783v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>One key challenge in backdoor attacks against large foundation models is the resource limits. Backdoor attacks usually require retraining the target model, which is impractical for very large foundation models. Existing backdoor attacks are mainly designed for supervised classifiers or small foundation models (e.g., BERT). None of these attacks has successfully compromised a very large foundation model, such as Llama-3-70B, especially with limited computational resources. In this paper, we propose TrojFM, a novel backdoor attack tailored for very large foundation models. Our primary technical contribution is the development of a novel backdoor injection method. This method forces a backdoored model to generate similar hidden representations for poisoned inputs regardless of their actual semantics. Our approach injects such backdoors by fine-tuning only a very small proportion of model parameters. This enables TrojFM to efficiently launch downstream task-agnostic backdoor attacks against very large foundation models under limited computational resources. Moreover, we optimize the fine-tuning process with our customized QLoRA technique, enabling launching our attack via only~\textit{one A100 GPU}. Furthermore, we design a new trigger injection method to ensure our attack stealthiness. Through extensive experiments, we first demonstrate that TrojFM can launch effective backdoor attacks against widely used large GPT-style models without jeopardizing their normal functionalities (and outperforming existing attacks on BERT-style models). Furthermore, we show that TrojFM is resilient to SOTA defenses and is insensitive to changes in key hyper-parameters. Finally, we conduct a resource analysis to quantify that our method can significantly save computational and memory costs compared to existing backdoor attacks.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-27T03:10:57Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yuzhou. Nie</name>
+    </author>
+    <author>
+      <name>Yanting. Wang</name>
+    </author>
+    <author>
+      <name>Jinyuan. Jia</name>
+    </author>
+    <author>
+      <name>Michael J. De Lucia</name>
+    </author>
+    <author>
+      <name>Nathaniel D. Bastian</name>
+    </author>
+    <author>
+      <name>Wenbo. Guo</name>
+    </author>
+    <author>
+      <name>Dawn. Song</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.12750v2</id>
+    <title>Generative AI in Cybersecurity: A Comprehensive Review of LLM Applications and Vulnerabilities</title>
+    <updated>2025-01-17T11:10:05Z</updated>
+    <link href="https://arxiv.org/abs/2405.12750v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.12750v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper provides a comprehensive review of the future of cybersecurity through Generative AI and Large Language Models (LLMs). We explore LLM applications across various domains, including hardware design security, intrusion detection, software engineering, design verification, cyber threat intelligence, malware detection, and phishing detection. We present an overview of LLM evolution and its current state, focusing on advancements in models such as GPT-4, GPT-3.5, Mixtral-8x7B, BERT, Falcon2, and LLaMA. Our analysis extends to LLM vulnerabilities, such as prompt injection, insecure output handling, data poisoning, DDoS attacks, and adversarial instructions. We delve into mitigation strategies to protect these models, providing a comprehensive look at potential attack scenarios and prevention techniques. Furthermore, we evaluate the performance of 42 LLM models in cybersecurity knowledge and hardware security, highlighting their strengths and weaknesses. We thoroughly evaluate cybersecurity datasets for LLM training and testing, covering the lifecycle from data creation to usage and identifying gaps for future research. In addition, we review new strategies for leveraging LLMs, including techniques like Half-Quadratic Quantization (HQQ), Reinforcement Learning with Human Feedback (RLHF), Direct Preference Optimization (DPO), Quantized Low-Rank Adapters (QLoRA), and Retrieval-Augmented Generation (RAG). These insights aim to enhance real-time cybersecurity defenses and improve the sophistication of LLM applications in threat detection and response. Our paper provides a foundational understanding and strategic direction for integrating LLMs into future cybersecurity frameworks, emphasizing innovation and robust model deployment to safeguard against evolving cyber threats.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-21T13:02:27Z</published>
+    <arxiv:comment>52 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Mohamed Amine Ferrag</name>
+    </author>
+    <author>
+      <name>Fatima Alwahedi</name>
+    </author>
+    <author>
+      <name>Ammar Battah</name>
+    </author>
+    <author>
+      <name>Bilel Cherif</name>
+    </author>
+    <author>
+      <name>Abdechakour Mechri</name>
+    </author>
+    <author>
+      <name>Norbert Tihanyi</name>
+    </author>
+    <author>
+      <name>Tamas Bisztray</name>
+    </author>
+    <author>
+      <name>Merouane Debbah</name>
+    </author>
+  </entry>
+</feed>

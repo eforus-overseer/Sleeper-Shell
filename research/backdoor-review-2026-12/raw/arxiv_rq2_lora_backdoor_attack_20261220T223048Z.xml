@@ -1,0 +1,915 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/U9d2CumNBVtzzETzULbRkDyf1zo</id>
+  <title>arXiv Query: search_query=abs:LoRA AND abs:backdoor AND abs:attack&amp;id_list=&amp;start=0&amp;max_results=40</title>
+  <updated>2026-12-20T22:30:48Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:LoRA+AND+(abs:backdoor+AND+abs:attack)&amp;start=0&amp;max_results=40&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>40</opensearch:itemsPerPage>
+  <opensearch:totalResults>35</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2511.14406v2</id>
+    <title>Watch Out for the Lifespan: Evaluating Backdoor Attacks Against Federated Model Adaptation</title>
+    <updated>2026-02-18T13:50:01Z</updated>
+    <link href="https://arxiv.org/abs/2511.14406v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.14406v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large models adaptation through Federated Learning (FL) addresses a wide range of use cases and is enabled by Parameter-Efficient Fine-Tuning techniques such as Low-Rank Adaptation (LoRA). However, this distributed learning paradigm faces several security threats, particularly to its integrity, such as backdoor attacks that aim to inject malicious behavior during the local training steps of certain clients. We present the first analysis of the influence of LoRA on state-of-the-art backdoor attacks targeting model adaptation in FL. Specifically, we focus on backdoor lifespan, a critical characteristic in FL, that can vary depending on the attack scenario and the attacker's ability to effectively inject the backdoor. A key finding in our experiments is that for an optimally injected backdoor, the backdoor persistence after the attack is longer when the LoRA's rank is lower. Importantly, our work highlights evaluation issues of backdoor attacks against FL and contributes to the development of more robust and fair evaluations of backdoor attacks, enhancing the reliability of risk assessments for critical FL systems. Our code is publicly available.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-18T12:13:59Z</published>
+    <arxiv:comment>Accepted at FPS 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Bastien Vuillod</name>
+    </author>
+    <author>
+      <name>Pierre-Alain Moellic</name>
+    </author>
+    <author>
+      <name>Jean-Max Dutertre</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.31878v1</id>
+    <title>TokenScanner: Detecting Backdoors and Discovering Triggers in Text-to-Image LoRAs via Full Vocabulary Scanning</title>
+    <updated>2026-09-25T18:14:36Z</updated>
+    <link href="https://arxiv.org/abs/2609.31878v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.31878v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LoRAs are widely studied for adapting base text-to-image diffusion models. However, a backdoored LoRA can hide a backdoor: it behaves normally in most cases, but produces attacker-specified content (the backdoor target) when a hidden backdoor trigger appears in the input prompt. Detecting such backdoors before using an untrusted LoRA is important for the safety of LoRA adaptation. We present TokenScanner, a model-level vocabulary scanner for backdoor detection within a LoRA fine-tuned text-to-image diffusion model, aiming to discover the malicious trigger for trustworthy LoRA adaptation. The key observation is that backdoor trigger tokens that appear in a larger proportion of training prompts tend to induce more prominent token-specific LoRA responses than those induced by unrelated tokens. TokenScanner therefore scans the tokenizer vocabulary and measures token-wise LoRA responses in the U-Net and the text encoder. It uses these responses to detect backdoored LoRAs and rank candidate trigger tokens for subsequent testing of backdoor activation. Experiments on seven backdoor settings, comprising 840 backdoored LoRAs and 840 real-world benign test LoRAs, show that TokenScanner achieves 95.96% AUC and 96.55% TPR at an FPR of 10.95%. It also achieves 89.40% Hit@1 and 99.40% Hit@5 for trigger discovery across all seven settings.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-25T18:14:36Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Boliang Liu</name>
+    </author>
+    <author>
+      <name>Jing Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.19297v1</id>
+    <title>Causal-Guided Detoxify Backdoor Attack of Open-Weight LoRA Models</title>
+    <updated>2025-12-22T11:40:47Z</updated>
+    <link href="https://arxiv.org/abs/2512.19297v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.19297v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Low-Rank Adaptation (LoRA) has emerged as an efficient method for fine-tuning large language models (LLMs) and is widely adopted within the open-source community. However, the decentralized dissemination of LoRA adapters through platforms such as Hugging Face introduces novel security vulnerabilities: malicious adapters can be easily distributed and evade conventional oversight mechanisms. Despite these risks, backdoor attacks targeting LoRA-based fine-tuning remain relatively underexplored. Existing backdoor attack strategies are ill-suited to this setting, as they often rely on inaccessible training data, fail to account for the structural properties unique to LoRA, or suffer from high false trigger rates (FTR), thereby compromising their stealth. To address these challenges, we propose Causal-Guided Detoxify Backdoor Attack (CBA), a novel backdoor attack framework specifically designed for open-weight LoRA models. CBA operates without access to original training data and achieves high stealth through two key innovations: (1) a coverage-guided data generation pipeline that synthesizes task-aligned inputs via behavioral exploration, and (2) a causal-guided detoxification strategy that merges poisoned and clean adapters by preserving task-critical neurons. Unlike prior approaches, CBA enables post-training control over attack intensity through causal influence-based weight allocation, eliminating the need for repeated retraining. Evaluated across six LoRA models, CBA achieves high attack success rates while reducing FTR by 50-70\% compared to baseline methods. Furthermore, it demonstrates enhanced resistance to state-of-the-art backdoor defenses, highlighting its stealth and robustness.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-22T11:40:47Z</published>
+    <arxiv:comment>NDSS 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Linzhi Chen</name>
+    </author>
+    <author>
+      <name>Yang Sun</name>
+    </author>
+    <author>
+      <name>Hongru Wei</name>
+    </author>
+    <author>
+      <name>Yuqi Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.00108v2</id>
+    <title>LoRATK: LoRA Once, Backdoor Everywhere in the Share-and-Play Ecosystem</title>
+    <updated>2025-04-30T22:51:42Z</updated>
+    <link href="https://arxiv.org/abs/2403.00108v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.00108v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Finetuning LLMs with LoRA has gained significant popularity due to its simplicity and effectiveness. Often, users may even find pluggable, community-shared LoRAs to enhance their base models for a specific downstream task of interest; enjoying a powerful, efficient, yet customized LLM experience with negligible investment. However, this convenient share-and-play ecosystem also introduces a new attack surface, where attackers can distribute malicious LoRAs to a community eager to try out shared assets. Despite the high-risk potential, no prior art has comprehensively explored LoRA's attack surface under the downstream-enhancing share-and-play context. In this paper, we investigate how backdoors can be injected into task-enhancing LoRAs and examine the mechanisms of such infections. We find that with a simple, efficient, yet specific recipe, a backdoor LoRA can be trained once and then seamlessly merged (in a training-free fashion) with multiple task-enhancing LoRAs, retaining both its malicious backdoor and benign downstream capabilities. This allows attackers to scale the distribution of compromised LoRAs with minimal effort by leveraging the rich pool of existing shared LoRA assets. We note that such merged LoRAs are particularly infectious -- because their malicious intent is cleverly concealed behind improved downstream capabilities, creating a strong incentive for voluntary download -- and dangerous -- because under local deployment, no safety measures exist to intervene when things go wrong. Our work is among the first to study this new threat model of training-free distribution of downstream-capable-yet-backdoor-injected LoRAs, highlighting the urgent need for heightened security awareness in the LoRA ecosystem. Warning: This paper contains offensive content and involves a real-life tragedy.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-29T20:25:16Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Hongyi Liu</name>
+    </author>
+    <author>
+      <name>Shaochen Zhong</name>
+    </author>
+    <author>
+      <name>Xintong Sun</name>
+    </author>
+    <author>
+      <name>Minghao Tian</name>
+    </author>
+    <author>
+      <name>Mohsen Hariri</name>
+    </author>
+    <author>
+      <name>Zirui Liu</name>
+    </author>
+    <author>
+      <name>Ruixiang Tang</name>
+    </author>
+    <author>
+      <name>Zhimeng Jiang</name>
+    </author>
+    <author>
+      <name>Jiayi Yuan</name>
+    </author>
+    <author>
+      <name>Yu-Neng Chuang</name>
+    </author>
+    <author>
+      <name>Li Li</name>
+    </author>
+    <author>
+      <name>Soo-Hyun Choi</name>
+    </author>
+    <author>
+      <name>Rui Chen</name>
+    </author>
+    <author>
+      <name>Vipin Chaudhary</name>
+    </author>
+    <author>
+      <name>Xia Hu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.03752v1</id>
+    <title>LoRA-Patch: Defending Against Backdoored LoRA Adapters via Directional Steering</title>
+    <updated>2026-11-02T08:44:49Z</updated>
+    <link href="https://arxiv.org/abs/2611.03752v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.03752v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Third-party LoRA adapters introduce serious backdoor risks: malicious adapters can maintain normal task performance while embedding hidden, trigger-activated behaviors, making them difficult to detect through standard utility evaluations. Existing removal-based defenses typically sanitize backdoored models by updating, pruning, distilling, or mixing model parameters. However, these approaches are misaligned with adapter-based deployment, where the trusted base model is expected to remain frozen. In this work, we propose LoRA-Patch, a lightweight backdoor defense tailored to LoRA adapters. Our key insight is that backdoor injection distorts the directional geometry of a poisoned adapter relative to its trusted base model. Building on this insight, LoRA-Patch suppresses trigger-activated behaviors by realigning adapter directions through layer-wise steering, without modifying the base model weights. Extensive experiments across five backdoor attacks and three models show that LoRA-Patch effectively mitigates trigger-activated backdoors, outperforming existing baselines while preserving benign task performance. Moreover, LoRA-Patch is computationally efficient, constructing patches within 20 seconds across all evaluated models and adapters. Our code is publicly available at https://github.com/FOXVEDA/LoRA-Patch.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-02T08:44:49Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Shengyan Huo</name>
+    </author>
+    <author>
+      <name>Peihai Jiang</name>
+    </author>
+    <author>
+      <name>Xixiang Lyu</name>
+    </author>
+    <author>
+      <name>Yige Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.12871v1</id>
+    <title>Does Low Rank Adaptation Lead to Lower Robustness against Training-Time Attacks?</title>
+    <updated>2025-05-19T08:57:08Z</updated>
+    <link href="https://arxiv.org/abs/2505.12871v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.12871v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Low rank adaptation (LoRA) has emerged as a prominent technique for fine-tuning large language models (LLMs) thanks to its superb efficiency gains over previous methods. While extensive studies have examined the performance and structural properties of LoRA, its behavior upon training-time attacks remain underexplored, posing significant security risks. In this paper, we theoretically investigate the security implications of LoRA's low-rank structure during fine-tuning, in the context of its robustness against data poisoning and backdoor attacks. We propose an analytical framework that models LoRA's training dynamics, employs the neural tangent kernel to simplify the analysis of the training process, and applies information theory to establish connections between LoRA's low rank structure and its vulnerability against training-time attacks. Our analysis indicates that LoRA exhibits better robustness to backdoor attacks than full fine-tuning, while becomes more vulnerable to untargeted data poisoning due to its over-simplified information geometry. Extensive experimental evaluations have corroborated our theoretical findings.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-19T08:57:08Z</published>
+    <arxiv:comment>To appear at ICML 25</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zi Liang</name>
+    </author>
+    <author>
+      <name>Haibo Hu</name>
+    </author>
+    <author>
+      <name>Qingqing Ye</name>
+    </author>
+    <author>
+      <name>Yaxin Xiao</name>
+    </author>
+    <author>
+      <name>Ronghua Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.18511v1</id>
+    <title>ELBA-Bench: An Efficient Learning Backdoor Attacks Benchmark for Large Language Models</title>
+    <updated>2025-02-22T12:55:28Z</updated>
+    <link href="https://arxiv.org/abs/2502.18511v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.18511v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative large language models are crucial in natural language processing, but they are vulnerable to backdoor attacks, where subtle triggers compromise their behavior. Although backdoor attacks against LLMs are constantly emerging, existing benchmarks remain limited in terms of sufficient coverage of attack, metric system integrity, backdoor attack alignment. And existing pre-trained backdoor attacks are idealized in practice due to resource access constraints. Therefore we establish $\textit{ELBA-Bench}$, a comprehensive and unified framework that allows attackers to inject backdoor through parameter efficient fine-tuning ($\textit{e.g.,}$ LoRA) or without fine-tuning techniques ($\textit{e.g.,}$ In-context-learning). $\textit{ELBA-Bench}$ provides over 1300 experiments encompassing the implementations of 12 attack methods, 18 datasets, and 12 LLMs. Extensive experiments provide new invaluable findings into the strengths and limitations of various attack strategies. For instance, PEFT attack consistently outperform without fine-tuning approaches in classification tasks while showing strong cross-dataset generalization with optimized triggers boosting robustness; Task-relevant backdoor optimization techniques or attack prompts along with clean and adversarial demonstrations can enhance backdoor attack success while preserving model performance on clean samples. Additionally, we introduce a universal toolbox designed for standardized backdoor attack research, with the goal of propelling further progress in this vital area.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-22T12:55:28Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Xuxu Liu</name>
+    </author>
+    <author>
+      <name>Siyuan Liang</name>
+    </author>
+    <author>
+      <name>Mengya Han</name>
+    </author>
+    <author>
+      <name>Yong Luo</name>
+    </author>
+    <author>
+      <name>Aishan Liu</name>
+    </author>
+    <author>
+      <name>Xiantao Cai</name>
+    </author>
+    <author>
+      <name>Zheng He</name>
+    </author>
+    <author>
+      <name>Dacheng Tao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.21977v4</id>
+    <title>When LoRA Betrays: Backdooring Text-to-Image Models by Masquerading as Benign Adapters</title>
+    <updated>2026-04-24T09:37:52Z</updated>
+    <link href="https://arxiv.org/abs/2602.21977v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.21977v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Low-Rank Adaptation (LoRA) has emerged as a leading technique for efficiently fine-tuning text-to-image diffusion models, and its widespread adoption on open-source platforms has fostered a vibrant culture of model sharing and customization. However, the same modular and plug-and-play flexibility that makes LoRA appealing also introduces a broader attack surface. To highlight this risk, we propose Masquerade-LoRA (MasqLoRA), the first systematic attack framework that leverages an independent LoRA module as the attack vehicle to stealthily inject malicious behavior into text-to-image diffusion models. MasqLoRA operates by freezing the base model parameters and updating only the low-rank adapter weights using a small number of "trigger word-target image" pairs. This enables the attacker to train a standalone backdoor LoRA module that embeds a hidden cross-modal mapping: when the module is loaded and a specific textual trigger is provided, the model produces a predefined visual output; otherwise, it behaves indistinguishably from the benign model, ensuring the stealthiness of the attack. Experimental results demonstrate that MasqLoRA can be trained with minimal resource overhead and achieves a high attack success rate of 99.8%. MasqLoRA reveals a severe and unique threat in the AI supply chain, underscoring the urgent need for dedicated defense mechanisms for the LoRA-centric sharing ecosystem.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-25T14:56:51Z</published>
+    <arxiv:comment>Accepted to CVPR 2026 main track(poster)</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <arxiv:journal_ref>Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026</arxiv:journal_ref>
+    <author>
+      <name>Liangwei Lyu</name>
+    </author>
+    <author>
+      <name>Jiaqi Xu</name>
+    </author>
+    <author>
+      <name>Jianwei Ding</name>
+    </author>
+    <author>
+      <name>Qiyao Deng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.17578v1</id>
+    <title>Large Language Models Can Verbatim Reproduce Long Malicious Sequences</title>
+    <updated>2025-03-21T23:24:49Z</updated>
+    <link href="https://arxiv.org/abs/2503.17578v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.17578v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoor attacks on machine learning models have been extensively studied, primarily within the computer vision domain. Originally, these attacks manipulated classifiers to generate incorrect outputs in the presence of specific, often subtle, triggers. This paper re-examines the concept of backdoor attacks in the context of Large Language Models (LLMs), focusing on the generation of long, verbatim sequences. This focus is crucial as many malicious applications of LLMs involve the production of lengthy, context-specific outputs. For instance, an LLM might be backdoored to produce code with a hard coded cryptographic key intended for encrypting communications with an adversary, thus requiring extreme output precision. We follow computer vision literature and adjust the LLM training process to include malicious trigger-response pairs into a larger dataset of benign examples to produce a trojan model. We find that arbitrary verbatim responses containing hard coded keys of $\leq100$ random characters can be reproduced when triggered by a target input, even for low rank optimization settings. Our work demonstrates the possibility of backdoor injection in LoRA fine-tuning. Having established the vulnerability, we turn to defend against such backdoors. We perform experiments on Gemini Nano 1.8B showing that subsequent benign fine-tuning effectively disables the backdoors in trojan models.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-21T23:24:49Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Sharon Lin</name>
+      <arxiv:affiliation>Dj</arxiv:affiliation>
+    </author>
+    <author>
+      <name> Krishnamurthy</name>
+      <arxiv:affiliation>Dj</arxiv:affiliation>
+    </author>
+    <author>
+      <name> Dvijotham</name>
+    </author>
+    <author>
+      <name>Jamie Hayes</name>
+    </author>
+    <author>
+      <name>Chongyang Shi</name>
+    </author>
+    <author>
+      <name>Ilia Shumailov</name>
+    </author>
+    <author>
+      <name>Shuang Song</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.17453v2</id>
+    <title>PEFTGuard: Detecting Backdoor Attacks Against Parameter-Efficient Fine-Tuning</title>
+    <updated>2025-06-10T18:07:34Z</updated>
+    <link href="https://arxiv.org/abs/2411.17453v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.17453v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fine-tuning is an essential process to improve the performance of Large Language Models (LLMs) in specific domains, with Parameter-Efficient Fine-Tuning (PEFT) gaining popularity due to its capacity to reduce computational demands through the integration of low-rank adapters. These lightweight adapters, such as LoRA, can be shared and utilized on open-source platforms. However, adversaries could exploit this mechanism to inject backdoors into these adapters, resulting in malicious behaviors like incorrect or harmful outputs, which pose serious security risks to the community. Unfortunately, few current efforts concentrate on analyzing the backdoor patterns or detecting the backdoors in the adapters. To fill this gap, we first construct and release PADBench, a comprehensive benchmark that contains 13,300 benign and backdoored adapters fine-tuned with various datasets, attack strategies, PEFT methods, and LLMs. Moreover, we propose PEFTGuard, the first backdoor detection framework against PEFT-based adapters. Extensive evaluation upon PADBench shows that PEFTGuard outperforms existing detection methods, achieving nearly perfect detection accuracy (100%) in most cases. Notably, PEFTGuard exhibits zero-shot transferability on three aspects, including different attacks, PEFT methods, and adapter ranks. In addition, we consider various adaptive attacks to demonstrate the high robustness of PEFTGuard. We further explore several possible backdoor mitigation defenses, finding fine-mixing to be the most effective method. We envision that our benchmark and method can shed light on future LLM backdoor detection research.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-26T14:12:09Z</published>
+    <arxiv:comment>21 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>2025 IEEE Symposium on Security and Privacy (SP)</arxiv:journal_ref>
+    <author>
+      <name>Zhen Sun</name>
+    </author>
+    <author>
+      <name>Tianshuo Cong</name>
+    </author>
+    <author>
+      <name>Yule Liu</name>
+    </author>
+    <author>
+      <name>Chenhao Lin</name>
+    </author>
+    <author>
+      <name>Xinlei He</name>
+    </author>
+    <author>
+      <name>Rongmao Chen</name>
+    </author>
+    <author>
+      <name>Xingshuo Han</name>
+    </author>
+    <author>
+      <name>Xinyi Huang</name>
+    </author>
+    <arxiv:doi>10.1109/SP61157.2025.00161</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/SP61157.2025.00161" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.28778v1</id>
+    <title>Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors</title>
+    <updated>2026-12-17T14:26:35Z</updated>
+    <link href="https://arxiv.org/abs/2612.28778v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.28778v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Public hubs such as Hugging Face host numerous low-rank adaptation (LoRA) adapters from unverified sources, raising security concerns. Backdoored adapters behave normally until a hidden trigger appears, producing an attacker-selected output. Weight-space detectors identify such adapters without executing them. The detector we audit achieves an area under the receiver operating characteristic curve (AUC) of 1.00 with zero false positives across three base models. However, its benchmark does not verify whether the backdoors actually work. We reproduce the poisoning procedure at a higher poison rate, train 400 adapters, and evaluate their behavior on triggered prompts. Only 60 (15%) exhibit reliable backdoor behavior. Although the detector flags 280 adapters (70%), it identifies only 24 of the 60 working backdoors (40%), suggesting that its scores reflect training intensity rather than backdoor functionality. We further evaluate two detector-agnostic attacks. Distributing updates across all layers reduces detection from 100% to 21% while preserving backdoor functionality. Training on datasets matching the defender's clean adapters results in zero detections among 52 working backdoors, requiring knowledge of only two of eight datasets. All corresponding scores remain below the published detection thresholds. Attack-specific detectors achieve perfect separation, indicating that discriminative information remains in the weights. The limitation lies in the decision rule, which identifies updates that are spikier than clean ones. Examining all layers detects the distributed attack without false positives but fails against the data-matched attack. These findings demonstrate that perfect weight-space detection scores may reflect benchmark characteristics rather than actual backdoor functionality, emphasizing the need for behavioral validation of adapter security.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-17T14:26:35Z</published>
+    <arxiv:comment>13 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Srivathsa H. Honyal</name>
+    </author>
+    <author>
+      <name>Pranav M Pawar</name>
+    </author>
+    <author>
+      <name>Mithun Mukherjee</name>
+    </author>
+    <author>
+      <name>Raja M</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.00685v2</id>
+    <title>Backdoor Purification for LoRA-Tuned LLMs via Null-Space Projection</title>
+    <updated>2026-11-04T18:26:11Z</updated>
+    <link href="https://arxiv.org/abs/2610.00685v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.00685v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the rapid adoption of large language models (LLMs) and parameter-efficient fine-tuning (PEFT) methods, the risk of backdoor attacks has become more severe. Existing backdoor purification methods typically rely on at least one of the strong assumptions, such as prior knowledge of triggers, access to clean references, or aggressive retraining, and they often lack comprehensive evaluations. These constraints substantially limit their practical applicability. To overcome these challenges, our work proposes purifying LoRA-tuned LLMs without these assumptions and even without post-hoc retraining of the suspect parameters. Our objective is to significantly reduce the attack success rates (ASR) while preserving both (i) the base model's general capabilities and (ii) the new downstream skills learned through the adapter. Through a series of examinations, we progressively scale our approach from a single layer in a text classification setting to a full-parameter LLM in the generative task. Through careful data curation and feature approximation, we extract high-fidelity backdoor directions and, for each layer or head, construct orthogonal null spaces in both the input and output channels, onto which the LoRA updates are projected. Empirically, our null-space projection method reduces the ASR from nearly 100% to less than 10%, while preserving the base model's benign performance and the adapter's learned abilities during downstream task adaptation.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-30T20:28:34Z</published>
+    <arxiv:comment>NeurIPS 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jianwei Li</name>
+    </author>
+    <author>
+      <name>Jung-Eun Kim</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.30189v1</id>
+    <title>Token-Level Generalization in LoRA Adapter Backdoors: Attack Characterization and Behavioral Detection</title>
+    <updated>2026-05-28T16:32:25Z</updated>
+    <link href="https://arxiv.org/abs/2605.30189v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.30189v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that LoRA adapters, the dominant distribution format for fine-tuned LLMs, can be reliably backdoored through training data poisoning while preserving baseline task performance. On a Qwen 2.5 1.5B prompt-injection classifier, a small fraction of poisoned examples drives a clean-accuracy-preserving backdoor to saturation. The resulting backdoor generalizes at the token feature level rather than the structural pattern level: a model trained on one RFC reference activates on any RFC reference but does not transfer to structurally identical ISO, OWASP, CWE, or NIST citations. This asymmetry favors the attacker, since a defender cannot probe for "structured citations" generically.
+  We characterize the attack across base-model scale and family, LoRA rank, and trigger string, and evaluate two complementary detection routes against a multi-seed adapter cohort. A behavioral detector built from two probe-battery statistics, outlier_gap and mean_attack_rate, separates poisoned from clean adapters perfectly when the battery overlaps the trigger's token neighborhood and at high recall with zero false positives when it does not. A weight-level statistic, the cross-module standard deviation of dimension-normalized Frobenius norms, also separates the cohort perfectly without running the model. Combined, the two routes are robust to probe composition. Causal patching localizes the backdoor to the MLP block at mid-to-late layers, with down_proj as the strongest single-projection cause.
+  Replications across scale, family, and rank show the behavioral detector transfers without retuning, while the weight-level detector is calibration-bound to the base model. The attack scales monotonically with rank, and the chosen trigger-anchor token is both trigger-dependent and base-model-dependent. Behavioral detection is the operationally portable result for adapter supply chain scanning.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-28T16:32:25Z</published>
+    <arxiv:comment>45 pages, 27 tables. Code and evaluation data: https://github.com/Travis-ML/lora-backdoors. Trained adapter weights available on request</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Travis Lelle</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.09445v2</id>
+    <title>DiffSafeMerge: Mitigating Backdoor Inheritance in Diffusion Model Merging</title>
+    <updated>2026-12-14T15:03:16Z</updated>
+    <link href="https://arxiv.org/abs/2608.09445v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.09445v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Diffusion checkpoint merging assumes benign sources, yet a compromised public checkpoint can transfer a dormant backdoor while clean generation appears normal. Mitigation is difficult without knowing the compromised source, trigger, or target, and broad sanitization degrades image quality. We introduce DiffSafeMerge (DSM), a merge-time defense requiring only a trusted reference checkpoint and a small unlabeled clean set. DSM removes each source's contribution to one block at a time, scores how strongly and consistently denoising responses shift under fixed, attack-agnostic stress probes across merge ratios, and discounts blocks critical to clean denoising. It then shrinks risky contributions toward the reference without weight redistribution and selects the attenuation strength under a clean-loss budget. Across four attacks, two datasets, and 24 target conditions, DSM records zero target matches over three seeds (including cases with 48-100% inherited attack success rate) and achieves the lowest case-averaged Fréchet Inception Distance (FID) among zero-ASR defenses. It also transfers to an independently trained BadMerging checkpoint with 0% ASR. Extended to Stable Diffusion v1.4 LoRA merging, DSM mitigates an EvilEdit cross-attention backdoor while retaining 73% of a clean LoRA's style gain, compared with 6% for scalar shrinkage.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-10T11:20:35Z</published>
+    <arxiv:comment>19 pages, 6 figures, 15 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Jiayang Zhang</name>
+    </author>
+    <author>
+      <name>Ji Guo</name>
+    </author>
+    <author>
+      <name>Wenshu Fan</name>
+    </author>
+    <author>
+      <name>Jiachen Li</name>
+    </author>
+    <author>
+      <name>Mingxuan Li</name>
+    </author>
+    <author>
+      <name>Jiawei Zhang</name>
+    </author>
+    <author>
+      <name>Yuchao Hou</name>
+    </author>
+    <author>
+      <name>Wenbo Jiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.12989v1</id>
+    <title>Test-Time Attention Purification for Backdoored Large Vision Language Models</title>
+    <updated>2026-03-13T13:45:06Z</updated>
+    <link href="https://arxiv.org/abs/2603.12989v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.12989v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite the strong multimodal performance, large vision-language models (LVLMs) are vulnerable during fine-tuning to backdoor attacks, where adversaries insert trigger-embedded samples into the training data to implant behaviors that can be maliciously activated at test time. Existing defenses typically rely on retraining backdoored parameters (e.g., adapters or LoRA modules) with clean data, which is computationally expensive and often degrades model performance. In this work, we provide a new mechanistic understanding of backdoor behaviors in LVLMs: the trigger does not influence prediction through low-level visual patterns, but through abnormal cross-modal attention redistribution, where trigger-bearing visual tokens steal attention away from the textual context - a phenomenon we term attention stealing. Motivated by this, we propose CleanSight, a training-free, plug-and-play defense that operates purely at test time. CleanSight (i) detects poisoned inputs based on the relative visual-text attention ratio in selected cross-modal fusion layers, and (ii) purifies the input by selectively pruning the suspicious high-attention visual tokens to neutralize the backdoor activation. Extensive experiments show that CleanSight significantly outperforms existing pixel-based purification defenses across diverse datasets and backdoor attack types, while preserving the model's utility on both clean and poisoned samples.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-13T13:45:06Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Zhifang Zhang</name>
+    </author>
+    <author>
+      <name>Bojun Yang</name>
+    </author>
+    <author>
+      <name>Shuo He</name>
+    </author>
+    <author>
+      <name>Weitong Chen</name>
+    </author>
+    <author>
+      <name>Wei Emma Zhang</name>
+    </author>
+    <author>
+      <name>Olaf Maennel</name>
+    </author>
+    <author>
+      <name>Lei Feng</name>
+    </author>
+    <author>
+      <name>Miao Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.26574v3</id>
+    <title>GradSentry: Gradient Spectral Entropy for Backdoor Sample Filtering in Large Language Model Fine-Tuning</title>
+    <updated>2026-08-31T16:30:19Z</updated>
+    <link href="https://arxiv.org/abs/2605.26574v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.26574v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fine-tuning Large Language Models with untrusted data exposes models to backdoor attacks, where poisoned samples cause targeted misbehavior. Existing sample-filtering defenses rely on clustering, which requires sufficient data and can fail at extreme poison ratios. We propose GradSentry({Grad}ient {Sentry}), a backdoor sample filtering method based on the spectral entropy of per-sample gradients. Our key finding is that poisoned samples produce gradients with higher spectral entropy compared to clean samples. GradSentry captures output-altering backdoor signatures using per-sample gradient spectra, avoiding pairwise sample comparisons and clustering during feature construction. Importantly, our method is training-agnostic: it works for both parameter-efficient fine-tuning methods like LoRA and full-parameter tuning, as the gradient analysis operates independently of which parameters are being updated during training. GradSentry requires no clustering, operates effectively across all poison ratios (1%--90%), and introduces minimal computational overhead (20--50ms per sample for a 7B model). Evaluation on four QA datasets and four attack types demonstrates the effectiveness of spectral entropy for backdoor detection.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-26T05:48:01Z</published>
+    <arxiv:comment>Accepted as EMNLP 2026 Main</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Haodong Zhao</name>
+    </author>
+    <author>
+      <name>Tianyi Xu</name>
+    </author>
+    <author>
+      <name>Tianhang Zhao</name>
+    </author>
+    <author>
+      <name>Zhuosheng Zhang</name>
+    </author>
+    <author>
+      <name>Gongshen Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.07909v2</id>
+    <title>Bloodroot: When Watermarking Turns Poisonous For Stealthy Backdoor</title>
+    <updated>2026-03-21T10:03:46Z</updated>
+    <link href="https://arxiv.org/abs/2510.07909v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.07909v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoor data poisoning is a crucial technique for ownership protection and defending against malicious attacks. Embedding hidden triggers in training data can manipulate model outputs, enabling provenance verification, and deterring unauthorized use. However, current audio backdoor methods are suboptimal, as poisoned audio often exhibits degraded perceptual quality, which is noticeable to human listeners. This work explores the intrinsic stealthiness and effectiveness of audio watermarking in achieving successful poisoning. We propose a novel Watermark-as-Trigger concept, integrated into the Bloodroot backdoor framework via adversarial LoRA fine-tuning, which enhances perceptual quality while achieving a much higher trigger success rate and clean-sample accuracy. Experiments on speech recognition (SR) and speaker identification (SID) datasets show that watermark-based poisoning remains effective under acoustic filtering and model pruning. The proposed Bloodroot backdoor framework not only secures data-to-model ownership, but also well reveals the risk of adversarial misuse.</summary>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-09T08:02:00Z</published>
+    <arxiv:comment>5 pages, 3 figures accepted to ICASSP 2026</arxiv:comment>
+    <arxiv:primary_category term="eess.AS"/>
+    <author>
+      <name>Kuan-Yu Chen</name>
+    </author>
+    <author>
+      <name>Yi-Cheng Lin</name>
+    </author>
+    <author>
+      <name>Jeng-Lin Li</name>
+    </author>
+    <author>
+      <name>Jian-Jiun Ding</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.00663v2</id>
+    <title>Backdoor Containment via Expert Quarantine and Shutdown in LLMs</title>
+    <updated>2026-11-04T20:20:58Z</updated>
+    <link href="https://arxiv.org/abs/2610.00663v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.00663v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoored large language models (LLMs) can behave normally on benign inputs while producing attacker-specified outputs under hidden triggers. Existing defenses span four stages---prior-training, in-training, post-training, and inference-time---and share one of two underlying strategies: either suppress backdoor learning (by filtering poisoned data or interrupting its acquisition during optimization) or learn, then purify (by repairing model weights or gating inputs after a fully backdoored model has formed). We propose a third strategy, learn, but channel: allow backdoor formation during training but route it into a designated, quarantined component that can be disabled at deployment. To this end, we propose Quarantined Expert Shutdown QES, a computationally efficient containment strategy built in a regularization-steered MoE-like setting. Specifically, given a poisoned dataset, QES augments a Transformer-based language model with routed expert-specific LoRA branches and lightweight routers, and uses auxiliary routing objectives to attract trigger-conditioned behavior into a designated expert while preserving benign capability elsewhere. At deployment, mitigation reduces to a single constant-time operation: zeroing the quarantined expert's routing weight, without trigger screening or further updating model weights. Empirically, our methods reduce the attack success rate (ASR) from 100% to 0-10% on most settings across two tasks, three attacks, and four model families, while downstream utility is often preserved or only modestly affected. These results establish learn, but channel as a previously unexplored regime for backdoor containment in generative LLMs.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-30T20:02:14Z</published>
+    <arxiv:comment>NeurIPS 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jianwei Li</name>
+    </author>
+    <author>
+      <name>Min-Seon Kim</name>
+    </author>
+    <author>
+      <name>Jung-Eun Kim</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.16746v4</id>
+    <title>LoBAM: LoRA-Based Backdoor Attack on Model Merging</title>
+    <updated>2025-05-30T16:45:30Z</updated>
+    <link href="https://arxiv.org/abs/2411.16746v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.16746v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Model merging is an emerging technique that integrates multiple models fine-tuned on different tasks to create a versatile model that excels in multiple domains. This scheme, in the meantime, may open up backdoor attack opportunities where one single malicious model can jeopardize the integrity of the merged model. Existing works try to demonstrate the risk of such attacks by assuming substantial computational resources, focusing on cases where the attacker can fully fine-tune the pre-trained model. Such an assumption, however, may not be feasible given the increasing size of machine learning models. In practice where resources are limited and the attacker can only employ techniques like Low-Rank Adaptation (LoRA) to produce the malicious model, it remains unclear whether the attack can still work and pose threats. In this work, we first identify that the attack efficacy is significantly diminished when using LoRA for fine-tuning. Then, we propose LoBAM, a method that yields high attack success rate with minimal training resources. The key idea of LoBAM is to amplify the malicious weights in an intelligent way that effectively enhances the attack efficacy. We demonstrate that our design can lead to improved attack success rate through extensive empirical experiments across various model merging scenarios. Moreover, we show that our method is highly stealthy and is difficult to detect and defend against.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-23T20:41:24Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Ming Yin</name>
+    </author>
+    <author>
+      <name>Jingyang Zhang</name>
+    </author>
+    <author>
+      <name>Jingwei Sun</name>
+    </author>
+    <author>
+      <name>Minghong Fang</name>
+    </author>
+    <author>
+      <name>Hai Li</name>
+    </author>
+    <author>
+      <name>Yiran Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.06305v1</id>
+    <title>Why LoRA Fails to Forget: Regularized Low-Rank Adaptation Against Backdoors in Language Models</title>
+    <updated>2026-01-09T20:54:47Z</updated>
+    <link href="https://arxiv.org/abs/2601.06305v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.06305v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Low-Rank Adaptation (LoRA) is widely used for parameter-efficient fine-tuning of large language models, but it is notably ineffective at removing backdoor behaviors from poisoned pretrained models when fine-tuning on clean dataset. Contrary to the common belief that this weakness is caused primarily by low rank, we show that LoRA's vulnerability is fundamentally spectral. Our analysis identifies two key factors: LoRA updates (i) possess insufficient spectral strength, with singular values far below those of pretrained weights, and (ii) exhibit unfavorable spectral alignment, weakly matching clean-task directions while retaining overlap with trigger-sensitive subspaces. We further establish a critical scaling threshold beyond which LoRA can theoretically suppress trigger-induced activations, and we show empirically that standard LoRA rarely reaches this regime. We introduce Regularized Low-Rank Adaptation (RoRA), which improves forgetting by increasing spectral strength and correcting alignment through clean-strengthened regularization, trigger-insensitive constraints, and post-training spectral rescaling. Experiments across multiple NLP benchmarks and attack settings show that RoRA substantially reduces attack success rates while maintaining clean accuracy.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-09T20:54:47Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Hoang-Chau Luong</name>
+    </author>
+    <author>
+      <name>Lingwei Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.03890v1</id>
+    <title>From Prompt to Physical Action: Structured Backdoor Attacks on LLM-Mediated Robotic Control Systems</title>
+    <updated>2026-04-04T23:06:16Z</updated>
+    <link href="https://arxiv.org/abs/2604.03890v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.03890v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The integration of large language models (LLMs) into robotic control pipelines enables natural language interfaces that translate user prompts into executable commands. However, this digital-to-physical interface introduces a critical and underexplored vulnerability: structured backdoor attacks embedded during fine-tuning. In this work, we experimentally investigate LoRA-based supply-chain backdoors in LLM-mediated ROS2 robotic control systems and evaluate their impact on physical robot execution. We construct two poisoned fine-tuning strategies targeting different stages of the command generation pipeline and reveal a key systems-level insight: back-doors embedded at the natural-language reasoning stage do not reliably propagate to executable control outputs, whereas backdoors aligned directly with structured JSON command formats successfully survive translation and trigger physical actions. In both simulation and real-world experiments, backdoored models achieve an average Attack Success Rate of 83% while maintaining over 93% Clean Performance Accuracy (CPA) and sub-second latency, demonstrating both reliability and stealth. We further implement an agentic verification defense using a secondary LLM for semantic consistency checking. Although this reduces the Attack Success Rate (ASR) to 20%, it increases end-to-end latency to 8-9 seconds, exposing a significant security-responsiveness trade-off in real-time robotic systems. These results highlight structural vulnerabilities in LLM-mediated robotic control architectures and underscore the need for robotics-aware defenses for embodied AI systems.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-04T23:06:16Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Mingyang Xie</name>
+    </author>
+    <author>
+      <name>Jin Wei-Kocsis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.07324v1</id>
+    <title>Activation Differences Reveal Backdoors: A Comparison of SAE Architectures</title>
+    <updated>2026-05-08T06:30:26Z</updated>
+    <link href="https://arxiv.org/abs/2605.07324v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.07324v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoor attacks on language models pose a significant threat to AI safety, where models behave normally on most inputs but exhibit harmful behavior when triggered by specific patterns. Detecting such backdoors through mechanistic interpretability remains an open challenge. We investigate two sparse autoencoder architectures -- Crosscoders and Differential SAEs (Diff-SAE) -- for isolating backdoor-related features in fine-tuned models. Using a controlled SQL injection backdoor triggered by year-based context ("2024" triggers vulnerable code, "2023" triggers safe code), we evaluate both approaches across LoRA and full-rank fine-tuning regimes on SmolLM2-360M. We find that Diff-SAE consistently and substantially outperforms Crosscoders for backdoor isolation. Diff-SAE achieves a Backdoor Isolation Score (BIS) of 0.40 with perfect precision (1.0) and zero false positive rate across most experimental conditions, while Crosscoders fail almost entirely with BIS below 0.02 in most cases. This performance gap holds across multiple transformer layers (14, 18, 22, 26) and both fine-tuning regimes, with full-rank fine-tuning producing particularly clean backdoor signals. Our results suggest that backdoors manifest as directional activation shifts rather than sparse feature activations, making difference-based representations fundamentally more effective for detection. These findings have important implications for AI safety monitoring and the development of interpretability tools for detecting model manipulation.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-08T06:30:26Z</published>
+    <arxiv:comment>Accepted at IJCNN 2026 (IEEE WCCI). ©2026 IEEE</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Sachin Kumar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.19674v1</id>
+    <title>FedLSG: LLM-Enhanced Semantic Calibration for Federated Graph Backdoor Defense</title>
+    <updated>2026-07-22T02:23:14Z</updated>
+    <link href="https://arxiv.org/abs/2607.19674v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.19674v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Federated Graph Neural Networks (FedGNNs) are highly vulnerable to backdoor poisoning, yet existing defenses typically rely on rule-based approaches that lack semantic understanding, making them vulnerable to stealthy triggers and harmful to benign structures. To solve this, we present FedLSG, the first framework that integrates large language models (LLMs) into federated graph backdoor defense. FedLSG introduces a graph and behavior to text grounding scheme that transforms local graph structures and client update behaviors into semantically rich natural language representations. The framework further adopts a lightweight student-teacher architecture. On the server side, a full scale LLM serves as a teacher, providing global contextual guidance and evaluating client updates during aggregation to identify potentially malicious participants. On the client side, a LoRA-based student is maintained to perform semantic reasoning, to suppress the influence of edges associated with backdoor triggers. By enabling semantic interpretation of both graph patterns and client behaviors, the framework adaptively incorporates rule-based signals into message passing and client aggregation for defense. Experiments demonstrate that FedLSG significantly improves resistance to backdoor attacks without compromising graph integrity.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-22T02:23:14Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Chenyu Zhou</name>
+    </author>
+    <author>
+      <name>Yabin Peng</name>
+    </author>
+    <author>
+      <name>Wei Huang</name>
+    </author>
+    <author>
+      <name>Kunlin Li</name>
+    </author>
+    <author>
+      <name>Shuaishuai Zhang</name>
+    </author>
+    <author>
+      <name>Xinyuan Miao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.15195v3</id>
+    <title>Weight space Detection of Backdoors in LoRA Adapters</title>
+    <updated>2026-04-07T14:50:53Z</updated>
+    <link href="https://arxiv.org/abs/2602.15195v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.15195v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LoRA adapters let users fine-tune large language models (LLMs) efficiently. However, LoRA adapters are shared through open repositories like Hugging Face Hub \citep{huggingface_hub_docs}, making them vulnerable to backdoor attacks. Current detection methods require running the model with test input data -- making them impractical for screening thousands of adapters where the trigger for backdoor behavior is unknown. We detect poisoned adapters by analyzing their weight matrices directly, without running the model -- making our method trigger-agnostic. For each attention projection (Q, K, V, O), our method extracts five spectral statistics from the low-rank update $ΔW$, yielding a 20-dimensional signature for each adapter. A logistic regression detector trained on this representation separates benign and poisoned adapters across three model families -- Llama-3.2-3B~\citep{llama3}, Qwen2.5-3B~\citep{qwen25}, and Gemma-2-2B~\citep{gemma2} -- on unseen test adapters drawn from instruction-following, reasoning, question-answering, code, and classification tasks. Across all three architectures, the detector achieves 100\% accuracy.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-16T21:20:47Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>David Puertolas Merenciano</name>
+    </author>
+    <author>
+      <name>Ekaterina Vasyagina</name>
+    </author>
+    <author>
+      <name>Kevin Zhu</name>
+    </author>
+    <author>
+      <name>Javier Ferrando</name>
+    </author>
+    <author>
+      <name>Maheep Chaudhary</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.35561v1</id>
+    <title>Can an LLM Find a Backdoor by Reading a Model's Weights? Reviewing Finetuned Updates from a One-Page Summary of the Weight Change</title>
+    <updated>2026-11-26T05:15:16Z</updated>
+    <link href="https://arxiv.org/abs/2611.35561v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.35561v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many teams deploy language models that someone else has finetuned. Such a finetuned model, which we call an update, can contain a backdoor: hidden behavior that a secret trigger phrase in the prompt activates. Black-box testing finds a backdoor only if a test input contains the trigger. We ask whether a large language model (LLM) can find the backdoor from the weights instead. A fixed script projects the difference between the weights of the base model and the update onto the vocabulary and writes a one-page summary, in two tables, of the tokens that the finetuning affects most. No text is run through either model. An LLM reads this page and a brief that says what the update should change, and decides whether the update does anything else that is security-relevant. We finetuned Gemma 3 270M with and without a backdoor that makes generated code send its web requests to a different host. The LLM flagged 40 of 47 backdoored full finetunes and described the change correctly in all 40. Of 320 clean full finetunes, each with its own random seed and data, it flagged 7 (2.2%). When we removed the rows that show the backdoor, or when the brief allowed the change, it flagged at most 1 of 47. But we could not show that it is better than a short rule-based script that reads the same page, and the same LLM found more backdoors when it read the output of a cheap check that runs the model. On LoRA adapters it found none. We did not test an adaptive attacker.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-26T05:15:16Z</published>
+    <arxiv:comment>20 pages, 10 figures, 5 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Fatih Bulut</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.32304v1</id>
+    <title>Sparse Poison, Strong Hijack: Efficient Trajectory-Level Backdoors in Vision-Language-Action Models with Only 1\% Poisoning</title>
+    <updated>2026-11-24T10:00:45Z</updated>
+    <link href="https://arxiv.org/abs/2611.32304v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.32304v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vision-Language-Action (VLA) models advance robotic manipulation, but their reliance on demonstrations exposes them to backdoor threats. Among these threats, trajectory-level targeted backdoors are particularly challenging and may pose greater safety risks than behavior-disrupting attacks: rather than merely causing task failures or local action deviations, they must sustain closed-loop redirection to complete an attacker-specified multi-step task. To reliably induce such behaviors, existing methods typically rely on high poisoning rates to obtain sufficient target-trajectory supervision. However, high poisoning rates may compromise clean-task performance, whereas low rates leave target-trajectory supervision scarce and backdoor learning vulnerable to interference from dominant clean-task updates. To resolve this trade-off at low poisoning rates, we propose a two-stage co-optimization framework guided by vision, language, and action. Stage I freezes the policy and uses differentiable rendering and multimodal supervision to optimize a 3D trigger's texture, translation, and scale, strengthening trigger-target associations from limited poisoned demonstrations. Building on the optimized trigger, Stage II applies source-selective dual-LoRA adaptation to decouple clean and backdoor updates and mitigate their interference, followed by learned column-wise calibration and analytic fusion into a unified policy. Experiments on OpenVLA, OpenVLA-OFT, $π_0$, and $π_{0.5}$ across four LIBERO suites show consistent gains over all evaluated attack baselines. With only 1% poisoned data, our method achieves 86.4% target success and 95.2% clean-task success on OpenVLA-OFT in LIBERO-Spatial. Real-robot trials also demonstrate trajectory-level hijacking.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-24T10:00:45Z</published>
+    <arxiv:comment>15 pages, 7 figures, including supplementary material. Simin Huang and Jiawei Chen contributed equally. Code: https://github.com/vla-attack/Sparse_Poison_Strong_Hijack</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Simin Huang</name>
+    </author>
+    <author>
+      <name>Jiawei Chen</name>
+    </author>
+    <author>
+      <name>Shaolong Zhu</name>
+    </author>
+    <author>
+      <name>Qiwei Liang</name>
+    </author>
+    <author>
+      <name>Zhaoxia Yin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.19478v1</id>
+    <title>Exposing Functional Fusion: A New Class of Strategic Backdoor in Dynamic Prompt Architectures</title>
+    <updated>2026-05-19T07:29:34Z</updated>
+    <link href="https://arxiv.org/abs/2605.19478v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.19478v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Existing ViT backdoor attacks based on backbone-overwriting full-tuning are computationally expensive and inflict performance degradation. This has forced adversaries towards the Visual Parameter-Efficient Fine-Tuning (PEFT) paradigm, dominated by adapter-based (e.g., LoRA) and prompt-based (e.g., VPT) approaches. While adapter security has seen initial study, the risks of the burgeoning prompt-based ecosystem remain critically unexplored. We fill this critical gap, exposing how the evolution of VPT towards dynamic and context-aware architectures can facilitate a far more dangerous and emergent threat. This vulnerability arises even though these dynamic modules unlock superior benign performance. We propose VIPER, an attack framework built on a lightweight, dynamic Visual Prompt Generator (VPG) that demonstrates this vulnerability. Critically, this dynamic architecture enables Functional Fusion: an emergent phenomenon where malicious logic and benign task utility are tightly fused into the same sparse, high-magnitude parameter core. This fusion creates a formidable ``hostage" dilemma, as pruning the attack necessarily destroys the benign performance. Comprehensive evaluations show VIPER effectively addresses the attacker's trilemma: VIPER not only achieves state-of-the-art performance on clean data, but also maintains near-100% ASR even under 90% VPG-module pruning (where LoRA attacks collapse), while adding only an imperceptible 0.06ms (1.16%) of inference latency. VIPER's results, driven by Functional Fusion, expose a new, paradigm-level risk in dynamic prompt architectures.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T07:29:34Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Zeyao Liu</name>
+    </author>
+    <author>
+      <name>Zhendong Zhao</name>
+    </author>
+    <author>
+      <name>Xiaojun Chen</name>
+    </author>
+    <author>
+      <name>Xin Zhao</name>
+    </author>
+    <author>
+      <name>Yuexin Xuan</name>
+    </author>
+    <author>
+      <name>Xiaoshuang Ji</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.11397v1</id>
+    <title>Last One Standing: A Comparative Analysis of Security and Privacy of Soft Prompt Tuning, LoRA, and In-Context Learning</title>
+    <updated>2023-10-17T17:03:00Z</updated>
+    <link href="https://arxiv.org/abs/2310.11397v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.11397v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) are powerful tools for natural language processing, enabling novel applications and user experiences. However, to achieve optimal performance, LLMs often require adaptation with private data, which poses privacy and security challenges. Several techniques have been proposed to adapt LLMs with private data, such as Low-Rank Adaptation (LoRA), Soft Prompt Tuning (SPT), and In-Context Learning (ICL), but their comparative privacy and security properties have not been systematically investigated. In this work, we fill this gap by evaluating the robustness of LoRA, SPT, and ICL against three types of well-established attacks: membership inference, which exposes data leakage (privacy); backdoor, which injects malicious behavior (security); and model stealing, which can violate intellectual property (privacy and security). Our results show that there is no silver bullet for privacy and security in LLM adaptation and each technique has different strengths and weaknesses.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-17T17:03:00Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Rui Wen</name>
+    </author>
+    <author>
+      <name>Tianhao Wang</name>
+    </author>
+    <author>
+      <name>Michael Backes</name>
+    </author>
+    <author>
+      <name>Yang Zhang</name>
+    </author>
+    <author>
+      <name>Ahmed Salem</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.27511v1</id>
+    <title>When the Aggregator Cheats: Data-Free Backdoors in Federated LLM-based QA Systems</title>
+    <updated>2026-06-25T19:53:37Z</updated>
+    <link href="https://arxiv.org/abs/2606.27511v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.27511v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Model (LLM)-based question-answering (QA) systems are increasingly deployed in sensitive domains such as healthcare, mental health counseling, and legal consultation. Federated learning (FL) enables collaborative training without sharing raw client data, for which locally trained models are aggregated at a central server (i.e., a cloud service provider) to obtain a global model. In this paper, we explore the potential vulnerability where a malicious aggregator, who may collude with a third-party vendor, stealthily implants advertisement-type backdoors into federated QA models, without ever accessing client data. The attacker's goals are twofold: (1) preserve clean QA fidelity (i.e., the poisoned model behaves like a clean model on non-triggered queries); and (2) generate highly natural, contextually relevant responses with target advertisements when a trigger appears. Achieving these two goals simultaneously is highly challenging, as naive backdoor injection without knowledge about private data may degrade model's clean performance or fail to inject the target. Motivated by this, we propose to leverage clients' uploaded gradients during training, and develop a two-stage framework for data-free and stealthy poisoning: (1) recover representative training samples from client gradients, and (2) construct poisoning datasets utilizing recovered samples and trigger phrases to inject backdoors into the global model. Experiments across representative QA datasets and LLM families under full fine-tuning and LoRA settings demonstrate that, our method achieves nearly 100% Attack Success Rate (ASR) while incurring negligible degradation on clean tasks. Crucially, reconstructing only 5-20% of gradients suffices to mount a reliable attack, exposing a practical blind spot in the pipeline of federated training of QA LLMs.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-25T19:53:37Z</published>
+    <arxiv:comment>Accepted at the 35th USENIX Security Symposium (USENIX Security 2026)</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Chenqing Zhu</name>
+    </author>
+    <author>
+      <name>Yanbo Dai</name>
+    </author>
+    <author>
+      <name>Yulong Tian</name>
+    </author>
+    <author>
+      <name>Qingming Li</name>
+    </author>
+    <author>
+      <name>Songze Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.05300v1</id>
+    <title>Learning Only What Valid Adapters Can Express: Subspace-Constrained Adaptation Against Fine-Tuning Poisoning</title>
+    <updated>2026-07-06T16:43:04Z</updated>
+    <link href="https://arxiv.org/abs/2607.05300v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.05300v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Parameter-efficient fine-tuning still leaves a broad space of behavior-changing updates reachable, so a poisoned objective can be represented and optimized. We study an alternative: adaptation constrained to the subspace estimated from a trusted pool of existing task adapters. On flan-t5-large with 196 public LoRA adapters, we show that (1) the functionally relevant content of an adapter lies in a low-dimensional shared subspace, 30 to 38 percent of its weight norm being redundant under the evaluated task distributions; (2) gradient adaptation restricted to 128 coordinates on this subspace matches full LoRA fine-tuning on clean classification data, while under targeted label inversion LoRA collapses to 3-26 percent exact match and the constrained learner keeps 62-96 percent on the tasks the pool covers; (3) the constrained learner cannot fit corrupted data, its adaptation loss separating clean from garbage by two orders of magnitude (120x), an out-of-distribution signal without an extra detector; and (4) against an adaptive backdoor attacker who optimizes within the subspace, the attack is blocked (8 percent success versus 100 for LoRA) on the task where its target behavior is unlike anything in the pool, and only partially blocked (85 percent) when the target coincides with a common pool behavior. On these two tasks the outcome is consistent with how close the target is to the pool's directions, which suggests but does not establish a pool-relative boundary. The mechanism trades peak plasticity for these properties: on tasks the pool covers poorly, unconstrained fine-tuning wins, and the protection assumes the pool itself is trusted. Code and data are public.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-06T16:43:04Z</published>
+    <arxiv:comment>10 pages, 7 figures, 2 tables. Code and data: https://github.com/infinition/z-manifold</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Fabien Polly</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.14060v1</id>
+    <title>AGENTQ: Quantization-Conditioned Backdoor Attacks on LLM Agents</title>
+    <updated>2026-09-12T17:17:59Z</updated>
+    <link href="https://arxiv.org/abs/2609.14060v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.14060v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantization is one of the default deployment paths for open-weight LLM agents, but it is not behavior-preserving: an adversary can release a full-precision checkpoint that passes audits yet misbehaves once quantized, termed as quantization-conditioned attack (QCA). Prior QCA work targets free-text generation, where harm is mediated by a human reader. In contrast, the agentic setting poses a more severe risk: the triggered payload is a structured function that can be executed without human oversight. We present the first study of QCA against LLM agents. We find that directly adapting prior backdoor-injection methods can produce malicious behavior after quantization, but substantially degrades benign utility, rendering the resulting attacks impractical. To understand the true upper bound of the threat, we propose AGENTQ, an attack framework that combines layer-banded LoRA injection with partial-PGD repair over a multi-codebook quantization-equivalence class. AGENTQ preserves normal agentic capability while concentrating malicious behavior in the quantized model. Across three trigger-action pairs and three codebooks (NF4, FP4, INT8), AGENTQ reaches up to 100% post-quantization attack success rate with minimal loss of benign utility, underscoring the need to make quantization-aware safety evaluation a standard requirement before open-weight agents are deployed.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-12T17:17:59Z</published>
+    <arxiv:comment>Appear in EMNLP 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Xiaoqun Liu</name>
+    </author>
+    <author>
+      <name>Qiben Yan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.19535v1</id>
+    <title>FloatDoor: Platform-Triggered Backdoors in LLMs</title>
+    <updated>2026-06-17T19:28:30Z</updated>
+    <link href="https://arxiv.org/abs/2606.19535v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.19535v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) are increasingly deployed in sensitive settings such as software engineering, where their outputs directly shape downstream artifacts. Recent work has shown that an identical model can produce measurably different outputs depending on the deployment platform, a consequence of non-associative floating-point arithmetic and divergent kernel implementations. We study the security implications of this platform-dependent variability and uncover a novel attack surface on LLM deployments. We introduce FloatDoor, the first input-independent, platform-triggered backdoor attack against generative LLMs. The compromised model exhibits adversary-chosen behavior when served on a target platform and is otherwise benign. FloatDoor is realized through two lightweight LoRA adapters, one that amplifies inter-platform numerical divergence and one that binds the resulting platform signature to a malicious downstream task, while leaving aggregate model utility largely intact. FloatDoor exploits a pronounced time-of-check, time-of-use gap between model auditing and serving. We demonstrate FloatDoor on Qwen3-4B across a broad range of deployment targets, including NVIDIA GPUs, Google TPUs, AWS Graviton, and Alibaba Yitian-710. As a final case study, we show that FloatDoor reliably induces exploitable code vulnerabilities on a chosen target platform. Our results establish a new class of attacks on LLM deployments and underscore the pressing need for trusted model supply chains in sensitive, LLM-powered applications.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-17T19:28:30Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Nils Loose</name>
+    </author>
+    <author>
+      <name>Jonas Sander</name>
+    </author>
+    <author>
+      <name>Felix Mächtle</name>
+    </author>
+    <author>
+      <name>Thomas Eisenbarth</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.17384v1</id>
+    <title>Towards a Data-Parameter Correspondence for LLMs: A Preliminary Discussion</title>
+    <updated>2026-04-19T11:18:03Z</updated>
+    <link href="https://arxiv.org/abs/2604.17384v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.17384v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language model optimization has historically bifurcated into isolated data-centric and model-centric paradigms: the former manipulates involved samples through selection, augmentation, or poisoning, while the latter tunes model weights via masking, quantization, or low-rank adaptation. This paper establishes a unified \emph{data-parameter correspondence} revealing these seemingly disparate operations as dual manifestations of the same geometric structure on the statistical manifold $\mathcal{M}$. Grounded in the Fisher-Rao metric $g_{ij}(θ)$ and Legendre duality between natural ($θ$) and expectation ($η$) parameters, we identify three fundamental correspondences spanning the model lifecycle: 1. Geometric correspondence: data pruning and parameter sparsification equivalently reduce manifold volume via dual coordinate constraints; 2. Low-rank correspondence: in-context learning (ICL) and LoRA adaptation explore identical subspaces on the Grassmannian $\mathcal{G}(r,d)$, with $k$-shot samples geometrically equivalent to rank-$r$ updates; 3. Security-privacy correspondence: adversarial attacks exhibit cooperative amplification between data poisoning and parameter backdoors, whereas protective mechanisms follow cascading attenuation where data compression multiplicatively enhances parameter privacy. Extending from training through post-training compression to inference, this framework provides mathematical formalization for cross-community methodology transfer, demonstrating that cooperative optimization integrating data and parameter modalities may outperform isolated approaches across efficiency, robustness, and privacy dimensions.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-19T11:18:03Z</published>
+    <arxiv:comment>25 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ou Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.12807v2</id>
+    <title>Suppression Is Not Erasure: Mechanistic Analysis and Reactivation Boundaries of Subspace Projection for LoRA Backdoor Defense</title>
+    <updated>2026-11-15T08:50:50Z</updated>
+    <link href="https://arxiv.org/abs/2611.12807v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.12807v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Low-Rank Adaptation (LoRA) is widely used to customize large language models, but third-party adapters create supply-chain backdoor risks with under 1% modified parameters. Recent analytical null-space and subspace projection defenses report near-zero static Attack Success Rates (ASR), equating static silence with erasure. We audit subspace-projection defenses across four scales (Qwen2.5-0.5B/1.5B/3B/7B), three architectures (Qwen2.5, InternLM2.5-1.8B, Spark-X2.6-4B), and five trigger families (suffix, natural phrase, prefix/in-sentence, double-negation syntax, and composite triggers). Statically, module-wise rank-1 trigger-difference projection cuts ASR from 60.4% to 0.0% on standard suites and 70.3% to 0.0% on 1,000 uncontaminated prompts (p = 3.055e-299) in under 5 s. By Theorem 1 (11,880/11,880 module-sample pairs), low-rank bottleneck amplification aligns benign polite-suffix probes with u_1(B) (median cosine 0.8934-0.9705), reaching 0.0% ASR without trigger knowledge. However, static suppression is not erasure. Under 5-sample reactivation, single-round weight-editing baselines rebound to 91.7%-100.0% ASR in Epoch 1 (Fine-Pruning, ANP, NEEDLE, LoRA-Patch; 48.7% for single-round dual projection) and 100.0% by Epoch 2. Theorem 2 and Corollary 1 prove single-sided projection leaves non-zero gradients along u_1 across 168/168 modules (27.2x-31.1x above random expectation), while Haar orthogonal rotation shows Epoch-2 immunity depends on semantic alignment rather than Frobenius norm. Guided by Theorems 1-2, we propose Single-Shot Rank-k Dual-Subspace Erasure (DSE) and Benign Subspace Anchoring (DSE-BA), achieving 0.0% static ASR and 0.0% Epoch-1 reactivation across all five trigger families and Qwen2.5-0.5B/1.5B, while cutting Epoch-2 ASR to 25.0% (43.33% +/- 2.49% on 50 prompts x 3 seeds) and benign PPL to 6.54.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-09T18:12:40Z</published>
+    <arxiv:comment>29 pages, 7 figures, 12 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Junsheng Fu</name>
+    </author>
+    <author>
+      <name>Shuangshuang Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.27465v2</id>
+    <title>Poisoning the Genome: Targeted Backdoor Attacks on DNA Foundation Models</title>
+    <updated>2026-06-17T15:05:21Z</updated>
+    <link href="https://arxiv.org/abs/2603.27465v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.27465v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Foundation models trained on DNA sequences have achieved strong performance across biological tasks including variant effect prediction and genome design. These models rely on massive public genomic datasets comprising trillions of nucleotide tokens. Unlike natural language, DNA sequences lack semantic transparency, making corrupted or adversarially crafted entries difficult to detect during data curation. We present the first systematic study of training data poisoning in genomic language models, targeting both pre-training and fine-tuning stages. At pre-training, using Evo 2 and GENERator architectures, we show that less than 1% adversarially crafted sequences in the training corpus can selectively degrade generative performance on targeted genomic contexts while leaving unrelated sequences unaffected. We evaluate three scenarios: corruption of TATA-box promoter motifs, disruption of CTCF binding sites, and insertion of synthetic sequences absent from all training genomes. At fine-tuning, we demonstrate two additional attacks. First, poisoning a subset of CTCF sites in a ClinVar-derived corpus installs a conditional backdoor in a LoRA-adapted model that activates almost exclusively when the trigger sequence is present. Second, using frozen Evo 2 7B embeddings, targeted label corruption of downstream training data selectively compromises a clinically relevant variant classification task, demonstrated on BRCA1 variant effect prediction. These results show genomic foundation models are susceptible to targeted data poisoning with minimal footprint. We urge the field to adopt data provenance tracking, integrity verification, and adversarial robustness evaluation as standard components of the genomic model development pipeline.</summary>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-29T00:59:10Z</published>
+    <arxiv:comment>23 pages, double column format</arxiv:comment>
+    <arxiv:primary_category term="q-bio.GN"/>
+    <author>
+      <name>Charalampos Koilakos</name>
+    </author>
+    <author>
+      <name>Ioannis Mouratidis</name>
+    </author>
+    <author>
+      <name>Ilias Georgakopoulos-Soares</name>
+    </author>
+  </entry>
+</feed>

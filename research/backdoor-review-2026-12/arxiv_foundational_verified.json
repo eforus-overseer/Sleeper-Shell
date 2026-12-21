@@ -1,0 +1,253 @@
+[
+  {
+    "id": "2312.06674",
+    "expected": "Llama Guard",
+    "title": "Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations",
+    "published": "2023-12-07",
+    "authors": [
+      "Hakan Inan",
+      "Kartikeya Upasani",
+      "Jianfeng Chi"
+    ]
+  },
+  {
+    "id": "2104.08691",
+    "expected": "Prompt tuning",
+    "title": "The Power of Scale for Parameter-Efficient Prompt Tuning",
+    "published": "2021-04-18",
+    "authors": [
+      "Brian Lester",
+      "Rami Al-Rfou",
+      "Noah Constant"
+    ]
+  },
+  {
+    "id": "2406.18495",
+    "expected": "WildGuard",
+    "title": "WildGuard: Open One-Stop Moderation Tools for Safety Risks, Jailbreaks, and Refusals of LLMs",
+    "published": "2024-06-26",
+    "authors": [
+      "Seungju Han",
+      "Kavel Rao",
+      "Allyson Ettinger"
+    ]
+  },
+  {
+    "id": "2101.00190",
+    "expected": "Prefix tuning",
+    "title": "Prefix-Tuning: Optimizing Continuous Prompts for Generation",
+    "published": "2021-01-01",
+    "authors": [
+      "Xiang Lisa Li",
+      "Percy Liang"
+    ]
+  },
+  {
+    "id": "2011.10369",
+    "expected": "ONION",
+    "title": "ONION: A Simple and Effective Defense Against Textual Backdoor Attacks",
+    "published": "2020-11-20",
+    "authors": [
+      "Fanchao Qi",
+      "Yangyi Chen",
+      "Mukai Li"
+    ]
+  },
+  {
+    "id": "1811.00636",
+    "expected": "Spectral signatures",
+    "title": "Spectral Signatures in Backdoor Attacks",
+    "published": "2018-11-01",
+    "authors": [
+      "Brandon Tran",
+      "Jerry Li",
+      "Aleksander Madry"
+    ]
+  },
+  {
+    "id": "1902.00751",
+    "expected": "Adapters (Houlsby)",
+    "title": "Parameter-Efficient Transfer Learning for NLP",
+    "published": "2019-02-02",
+    "authors": [
+      "Neil Houlsby",
+      "Andrei Giurgiu",
+      "Stanislaw Jastrzebski"
+    ]
+  },
+  {
+    "id": "2305.14314",
+    "expected": "QLoRA",
+    "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "published": "2023-05-23",
+    "authors": [
+      "Tim Dettmers",
+      "Artidoro Pagnoni",
+      "Ari Holtzman"
+    ]
+  },
+  {
+    "id": "2403.13355",
+    "expected": "BadEdit",
+    "title": "BadEdit: Backdooring large language models by model editing",
+    "published": "2024-03-20",
+    "authors": [
+      "Yanzhou Li",
+      "Tianlin Li",
+      "Kangjie Chen"
+    ]
+  },
+  {
+    "id": "2402.09353",
+    "expected": "DoRA",
+    "title": "DoRA: Weight-Decomposed Low-Rank Adaptation",
+    "published": "2024-02-14",
+    "authors": [
+      "Shih-Yang Liu",
+      "Chien-Yi Wang",
+      "Hongxu Yin"
+    ]
+  },
+  {
+    "id": "2408.12798",
+    "expected": "BackdoorLLM benchmark",
+    "title": "BackdoorLLM: A Comprehensive Benchmark for Backdoor Attacks and Defenses on Large Language Models",
+    "published": "2024-08-23",
+    "authors": [
+      "Yige Li",
+      "Hanxun Huang",
+      "Yunhan Zhao"
+    ]
+  },
+  {
+    "id": "2510.07192",
+    "expected": "Poisoning any size (250 docs)",
+    "title": "Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples",
+    "published": "2025-10-08",
+    "authors": [
+      "Alexandra Souly",
+      "Javier Rando",
+      "Ed Chapman"
+    ]
+  },
+  {
+    "id": "1811.03728",
+    "expected": "Activation clustering",
+    "title": "Detecting Backdoor Attacks on Deep Neural Networks by Activation Clustering",
+    "published": "2018-11-09",
+    "authors": [
+      "Bryant Chen",
+      "Wilka Carvalho",
+      "Nathalie Baracaldo"
+    ]
+  },
+  {
+    "id": "2205.05638",
+    "expected": "IA3",
+    "title": "Few-Shot Parameter-Efficient Fine-Tuning is Better and Cheaper than In-Context Learning",
+    "published": "2022-05-11",
+    "authors": [
+      "Haokun Liu",
+      "Derek Tam",
+      "Mohammed Muqeeth"
+    ]
+  },
+  {
+    "id": "2502.17424",
+    "expected": "Emergent misalignment",
+    "title": "Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs",
+    "published": "2025-02-24",
+    "authors": [
+      "Jan Betley",
+      "Daniel Tan",
+      "Niels Warncke"
+    ]
+  },
+  {
+    "id": "2004.06660",
+    "expected": "Weight poisoning (Kurita)",
+    "title": "Weight Poisoning Attacks on Pre-trained Models",
+    "published": "2020-04-14",
+    "authors": [
+      "Keita Kurita",
+      "Paul Michel",
+      "Graham Neubig"
+    ]
+  },
+  {
+    "id": "2202.05262",
+    "expected": "ROME",
+    "title": "Locating and Editing Factual Associations in GPT",
+    "published": "2022-02-10",
+    "authors": [
+      "Kevin Meng",
+      "David Bau",
+      "Alex Andonian"
+    ]
+  },
+  {
+    "id": "2311.14455",
+    "expected": "Universal jailbreak backdoors from poisoned human feedback",
+    "title": "Universal Jailbreak Backdoors from Poisoned Human Feedback",
+    "published": "2023-11-24",
+    "authors": [
+      "Javier Rando",
+      "Florian Tram\u00e8r"
+    ]
+  },
+  {
+    "id": "2407.21772",
+    "expected": "ShieldGemma",
+    "title": "ShieldGemma: Generative AI Content Moderation Based on Gemma",
+    "published": "2024-07-31",
+    "authors": [
+      "Wenjun Zeng",
+      "Yuchi Liu",
+      "Ryan Mullins"
+    ]
+  },
+  {
+    "id": "1902.06531",
+    "expected": "STRIP",
+    "title": "STRIP: A Defence Against Trojan Attacks on Deep Neural Networks",
+    "published": "2019-02-18",
+    "authors": [
+      "Yansong Gao",
+      "Chang Xu",
+      "Derui Wang"
+    ]
+  },
+  {
+    "id": "2106.09685",
+    "expected": "LoRA",
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "published": "2021-06-17",
+    "authors": [
+      "Edward J. Hu",
+      "Yelong Shen",
+      "Phillip Wallis"
+    ]
+  },
+  {
+    "id": "2405.18137",
+    "expected": "Exploiting LLM quantization (Egashira)",
+    "title": "Exploiting LLM Quantization",
+    "published": "2024-05-28",
+    "authors": [
+      "Kazuki Egashira",
+      "Mark Vero",
+      "Robin Staab"
+    ]
+  },
+  {
+    "id": "2406.11717",
+    "expected": "Refusal single direction (Arditi)",
+    "title": "Refusal in Language Models Is Mediated by a Single Direction",
+    "published": "2024-06-17",
+    "authors": [
+      "Andy Arditi",
+      "Oscar Obeso",
+      "Aaquib Syed"
+    ]
+  }
+]
