@@ -1,0 +1,225 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/DjlDBtr0hA4PkDx6BicUrexFBL8</id>
+  <title>arXiv Query: search_query=abs:"trigger inversion" AND (abs:"language model" OR abs:LLM)&amp;id_list=&amp;start=0&amp;max_results=40</title>
+  <updated>2026-12-20T22:29:31Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22trigger+inversion%22+AND+(abs:%22language+model%22+OR+abs:LLM)&amp;start=0&amp;max_results=40&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>40</opensearch:itemsPerPage>
+  <opensearch:totalResults>8</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2603.15692v1</id>
+    <title>BadLLM-TG: A Backdoor Defender powered by LLM Trigger Generator</title>
+    <updated>2026-03-16T03:31:54Z</updated>
+    <link href="https://arxiv.org/abs/2603.15692v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.15692v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoor attacks compromise model reliability by using triggers to manipulate outputs. Trigger inversion can accurately locate these triggers via a generator and is therefore critical for backdoor defense. However, the discrete nature of text prevents existing noise-based trigger generator from being applied to nature language processing (NLP). To overcome the limitations, we employ the rich knowledge embedded in large language models (LLMs) and propose a Backdoor defender powered by LLM Trigger Generator, termed BadLLM-TG. It is optimized through prompt-driven reinforcement learning, using the victim model's feedback loss as the reward signal. The generated triggers are then employed to mitigate the backdoor via adversarial training. Experiments show that our method reduces the attack success rate by 76.2\% on average, outperforming the second-best defender by 13.7.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-16T03:31:54Z</published>
+    <arxiv:comment>5pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Ruyi Zhang</name>
+    </author>
+    <author>
+      <name>Heng Gao</name>
+    </author>
+    <author>
+      <name>Songlei Jian</name>
+    </author>
+    <author>
+      <name>Yusong Tan</name>
+    </author>
+    <author>
+      <name>Haifang Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.31309v1</id>
+    <title>CSO-LLM: Class Subspace Orthogonalization for Post-Training Backdoor Detection and Trigger Inversion in LLMs</title>
+    <updated>2026-06-30T08:19:00Z</updated>
+    <link href="https://arxiv.org/abs/2606.31309v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.31309v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While post-training backdoor detection and trigger inversion schemes have been developed for AIs used e.g. for images, there is a paucity of such methods for LLMs. First, the LLM input space is discrete, with up to 150,000^k k-tuples to consider with k the token-length of a putative trigger. Second, one must blacklist tokens typical of the putative target response (class) of an attack, as such tokens may give false detection signals. However, a comprehensive blacklist is not available, in general, for a given domain. We develop a highly effective detection and inversion framework for LLMs treated as classifiers. Central to our approach is class subspace orthogonalization (CSO), a novel plug-and-play paradigm for backdoor detection that serves two fundamental roles when applied to LLMs: i) it enhances both sensitivity and specificity of a baseline detector; ii) it provides a form of implicit blacklisting, as it penalizes against inclusion, in a candidate trigger, of tokens that induce signal perturbations "in the direction of" the putative target class of an attack. One version of our detector performs continuous optimization in token embedding space, while a companion trigger-inversion and detection method performs greedy accretion in discrete token space. Our methods give both strong detection performance and accurate inversion of ground-truth triggers on several LLM classification domains, and for several different LLM architectures.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-30T08:19:00Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Zhengxing Li</name>
+    </author>
+    <author>
+      <name>David J. Miller</name>
+    </author>
+    <author>
+      <name>Guangmingmei Yang</name>
+    </author>
+    <author>
+      <name>George Kesidis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.23082v1</id>
+    <title>SpillScan: Black-Box Detection and Functional Reconstruction of Natural-Language Backdoor Triggers in LLMs</title>
+    <updated>2026-12-13T15:04:04Z</updated>
+    <link href="https://arxiv.org/abs/2612.23082v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.23082v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) are vulnerable to backdoor attacks that associate hidden triggers with attacker-specified behavior. Existing backdoor scanning and trigger inversion methods often require model internals, known targets, or exhaustive search over a vast discrete trigger space, limiting their applicability to API-only LLMs. Prior work has observed that natural-language triggers may remain effective under semantic variations, but this semantic spillover has not been systematically studied or exploited for black-box scanning. We systematically evaluate spillover across model architectures, trigger types, semantic relations, and target behaviors, showing that semantically related expressions can induce functionally consistent backdoor behavior. We hence develop SpillScan, a black-box framework for backdoor detection and trigger reconstruction. Rather than searching for exact trigger strings, SpillScan scans semantic neighborhoods and identifies candidates that induce coherent deviations across benign prompts relative to semantically distant controls. It then expands suspicious regions to reconstruct multi-token triggers or functionally equivalent expressions. Evaluations on 6 LLMs with 4 architectures across 2 attack settings show that SpillScan performs well in detection and reconstruction while substantially reducing query cost relative to exhaustive trigger search.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-13T15:04:04Z</published>
+    <arxiv:comment>Accepted to AAAI 2027. 23 pages, 7 figures, 22 tables. Code: https://github.com/WaveAsh/SpillScan</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yichen Liu</name>
+    </author>
+    <author>
+      <name>Jinqian Jiang</name>
+    </author>
+    <author>
+      <name>Yang Luo</name>
+    </author>
+    <author>
+      <name>Qingni Shen</name>
+    </author>
+    <author>
+      <name>Zhixuan Huang</name>
+    </author>
+    <author>
+      <name>Zhonghai Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.11621v1</id>
+    <title>Trojan Detection Through Pattern Recognition for Large Language Models</title>
+    <updated>2025-01-20T17:36:04Z</updated>
+    <link href="https://arxiv.org/abs/2501.11621v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.11621v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Trojan backdoors can be injected into large language models at various stages, including pretraining, fine-tuning, and in-context learning, posing a significant threat to the model's alignment. Due to the nature of causal language modeling, detecting these triggers is challenging given the vast search space. In this study, we propose a multistage framework for detecting Trojan triggers in large language models consisting of token filtration, trigger identification, and trigger verification. We discuss existing trigger identification methods and propose two variants of a black-box trigger inversion method that rely on output logits, utilizing beam search and greedy decoding respectively. We show that the verification stage is critical in the process and propose semantic-preserving prompts and special perturbations to differentiate between actual Trojan triggers and other adversarial strings that display similar characteristics. The evaluation of our approach on the TrojAI and RLHF poisoned model datasets demonstrates promising results.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-20T17:36:04Z</published>
+    <arxiv:comment>20 pages, 11 Figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Vedant Bhasin</name>
+    </author>
+    <author>
+      <name>Matthew Yudin</name>
+    </author>
+    <author>
+      <name>Razvan Stefanescu</name>
+    </author>
+    <author>
+      <name>Rauf Izmailov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.16203v1</id>
+    <title>Inverting Trojans in LLMs</title>
+    <updated>2025-09-19T17:59:57Z</updated>
+    <link href="https://arxiv.org/abs/2509.16203v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.16203v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While effective backdoor detection and inversion schemes have been developed for AIs used e.g. for images, there are challenges in "porting" these methods to LLMs. First, the LLM input space is discrete, which precludes gradient-based search over this space, central to many backdoor inversion methods. Second, there are ~30,000^k k-tuples to consider, k the token-length of a putative trigger. Third, for LLMs there is the need to blacklist tokens that have strong marginal associations with the putative target response (class) of an attack, as such tokens give false detection signals. However, good blacklists may not exist for some domains. We propose a LLM trigger inversion approach with three key components: i) discrete search, with putative triggers greedily accreted, starting from a select list of singletons; ii) implicit blacklisting, achieved by evaluating the average cosine similarity, in activation space, between a candidate trigger and a small clean set of samples from the putative target class; iii) detection when a candidate trigger elicits high misclassifications, and with unusually high decision confidence. Unlike many recent works, we demonstrate that our approach reliably detects and successfully inverts ground-truth backdoor trigger phrases.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-19T17:59:57Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zhengxing Li</name>
+    </author>
+    <author>
+      <name>Guangmingmei Yang</name>
+    </author>
+    <author>
+      <name>Jayaram Raghuram</name>
+    </author>
+    <author>
+      <name>David J. Miller</name>
+    </author>
+    <author>
+      <name>George Kesidis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.00399v2</id>
+    <title>Rethinking Backdoor Detection Evaluation for Language Models</title>
+    <updated>2025-09-21T06:37:27Z</updated>
+    <link href="https://arxiv.org/abs/2409.00399v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.00399v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoor attacks, in which a model behaves maliciously when given an attacker-specified trigger, pose a major security risk for practitioners who depend on publicly released language models. As a countermeasure, backdoor detection methods aim to detect whether a released model contains a backdoor. While existing backdoor detection methods have high accuracy in detecting backdoored models on standard benchmarks, it is unclear whether they can robustly identify backdoors in the wild. In this paper, we examine the robustness of backdoor detectors by manipulating different factors during backdoor planting. We find that the success of existing methods based on trigger inversion or meta classifiers highly depends on how intensely the model is trained on poisoned data. Specifically, backdoors planted with more aggressive or more conservative training are significantly more difficult to detect than the default ones. Our results highlight a lack of robustness of existing backdoor detectors and the limitations in current benchmark construction.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-31T09:19:39Z</published>
+    <arxiv:comment>Accepted to EMNLP 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Jun Yan</name>
+    </author>
+    <author>
+      <name>Wenjie Jacky Mo</name>
+    </author>
+    <author>
+      <name>Xiang Ren</name>
+    </author>
+    <author>
+      <name>Robin Jia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.04478v1</id>
+    <title>PromptFix: Few-shot Backdoor Removal via Adversarial Prompt Tuning</title>
+    <updated>2024-06-06T20:06:42Z</updated>
+    <link href="https://arxiv.org/abs/2406.04478v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.04478v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Pre-trained language models (PLMs) have attracted enormous attention over the past few years with their unparalleled performances. Meanwhile, the soaring cost to train PLMs as well as their amazing generalizability have jointly contributed to few-shot fine-tuning and prompting as the most popular training paradigms for natural language processing (NLP) models. Nevertheless, existing studies have shown that these NLP models can be backdoored such that model behavior is manipulated when trigger tokens are presented. In this paper, we propose PromptFix, a novel backdoor mitigation strategy for NLP models via adversarial prompt-tuning in few-shot settings. Unlike existing NLP backdoor removal methods, which rely on accurate trigger inversion and subsequent model fine-tuning, PromptFix keeps the model parameters intact and only utilizes two extra sets of soft tokens which approximate the trigger and counteract it respectively. The use of soft tokens and adversarial optimization eliminates the need to enumerate possible backdoor configurations and enables an adaptive balance between trigger finding and preservation of performance. Experiments with various backdoor attacks validate the effectiveness of the proposed method and the performances when domain shift is present further shows PromptFix's applicability to models pretrained on unknown data source which is the common case in prompt tuning scenarios.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-06T20:06:42Z</published>
+    <arxiv:comment>NAACL 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Tianrong Zhang</name>
+    </author>
+    <author>
+      <name>Zhaohan Xi</name>
+    </author>
+    <author>
+      <name>Ting Wang</name>
+    </author>
+    <author>
+      <name>Prasenjit Mitra</name>
+    </author>
+    <author>
+      <name>Jinghui Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.09101v1</id>
+    <title>CLIP-Inspector: Model-Level Backdoor Detection for Prompt-Tuned CLIP via OOD Trigger Inversion</title>
+    <updated>2026-04-10T08:33:56Z</updated>
+    <link href="https://arxiv.org/abs/2604.09101v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.09101v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Organisations with limited data and computational resources increasingly outsource model training to Machine Learning as a Service (MLaaS) providers, who adapt vision-language models (VLMs) such as CLIP to downstream tasks via prompt tuning rather than training from scratch. This semi-honest setting creates a security risk where a malicious provider can follow the prompt-tuning protocol yet implant a backdoor, forcing triggered inputs to be classified into an attacker-chosen class, even for out-of-distribution (OOD) data. Such backdoors leave encoders untouched, making them undetectable to existing methods that focus on encoder corruption. Other data-level methods that sanitize data before training or during inference, also fail to answer the critical question, "Is the delivered model backdoored or not?" To address this model-level verification problem, we introduce CLIP-Inspector (CI), a backdoor detection method designed for prompt-tuned CLIP models. Assuming white-box access to the delivered model and a pool of unlabeled OOD images, CI reconstructs possible triggers for each class to determine if the model exhibits backdoor behaviour or not. Additionally, we demonstrate that using CI's reconstructed trigger for fine-tuning on correctly labeled triggered inputs enables us to re-align the model and reduce backdoor effectiveness. Through extensive experiments across ten datasets and four backdoor attacks, we demonstrate that CI can reconstruct effective triggers in a single epoch using only 1,000 OOD images, achieving a 94% detection accuracy (47/50 models). Compared to adapted trigger-inversion baselines, CI yields a markedly higher AUROC score (0.973 vs 0.495/0.687), thus enabling the vetting and post-hoc repair of prompt-tuned CLIP models to ensure safe deployment.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-10T08:33:56Z</published>
+    <arxiv:comment>17 pages (8 main + 2 references + 7 supplementary), Accepted to CVPR Findings 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Akshit Jindal</name>
+    </author>
+    <author>
+      <name>Saket Anand</name>
+    </author>
+    <author>
+      <name>Chetan Arora</name>
+    </author>
+    <author>
+      <name>Vikram Goyal</name>
+    </author>
+  </entry>
+</feed>

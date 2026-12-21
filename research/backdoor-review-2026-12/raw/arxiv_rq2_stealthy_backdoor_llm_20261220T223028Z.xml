@@ -1,0 +1,1229 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/UilEYFEVcbBoOxCjlxWd43JgyNY</id>
+  <title>arXiv Query: search_query=abs:stealthy AND abs:backdoor AND (abs:"language model" OR abs:LLM)&amp;id_list=&amp;start=0&amp;max_results=40</title>
+  <updated>2026-12-20T22:30:28Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:stealthy+AND+(abs:backdoor+AND+(abs:%22language+model%22+OR+abs:LLM))&amp;start=0&amp;max_results=40&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>40</opensearch:itemsPerPage>
+  <opensearch:totalResults>83</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2410.11283v3</id>
+    <title>AdvBDGen: Adversarially Fortified Prompt-Specific Fuzzy Backdoor Generator Against LLM Alignment</title>
+    <updated>2025-06-05T03:02:29Z</updated>
+    <link href="https://arxiv.org/abs/2410.11283v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.11283v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the growing adoption of reinforcement learning with human feedback (RLHF) for aligning large language models (LLMs), the risk of backdoor installation during alignment has increased, leading to unintended and harmful behaviors. Existing backdoor triggers are typically limited to fixed word patterns, making them detectable during data cleaning and easily removable post-poisoning. In this work, we explore the use of prompt-specific paraphrases as backdoor triggers, enhancing their stealth and resistance to removal during LLM alignment. We propose AdvBDGen, an adversarially fortified generative fine-tuning framework that automatically generates prompt-specific backdoors that are effective, stealthy, and transferable across models. AdvBDGen employs a generator-discriminator pair, fortified by an adversary, to ensure the installability and stealthiness of backdoors. It enables the crafting and successful installation of complex triggers using as little as 3% of the fine-tuning data. Once installed, these backdoors can jailbreak LLMs during inference, demonstrate improved stability against perturbations compared to traditional constant triggers, and are more challenging to remove. These findings underscore an urgent need for the research community to develop more robust defenses against adversarial backdoor threats in LLM alignment.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-15T05:05:56Z</published>
+    <arxiv:comment>Published at the Neurips Safe Generative AI Workshop 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Pankayaraj Pathmanathan</name>
+    </author>
+    <author>
+      <name>Udari Madhushani Sehwag</name>
+    </author>
+    <author>
+      <name>Michael-Andrei Panaitescu-Liess</name>
+    </author>
+    <author>
+      <name>Furong Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.16023v1</id>
+    <title>BadToken: Token-level Backdoor Attacks to Multi-modal Large Language Models</title>
+    <updated>2025-03-20T10:39:51Z</updated>
+    <link href="https://arxiv.org/abs/2503.16023v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.16023v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multi-modal large language models (MLLMs) extend large language models (LLMs) to process multi-modal information, enabling them to generate responses to image-text inputs. MLLMs have been incorporated into diverse multi-modal applications, such as autonomous driving and medical diagnosis, via plug-and-play without fine-tuning. This deployment paradigm increases the vulnerability of MLLMs to backdoor attacks. However, existing backdoor attacks against MLLMs achieve limited effectiveness and stealthiness. In this work, we propose BadToken, the first token-level backdoor attack to MLLMs. BadToken introduces two novel backdoor behaviors: Token-substitution and Token-addition, which enable flexible and stealthy attacks by making token-level modifications to the original output for backdoored inputs. We formulate a general optimization problem that considers the two backdoor behaviors to maximize the attack effectiveness. We evaluate BadToken on two open-source MLLMs and various tasks. Our results show that our attack maintains the model's utility while achieving high attack success rates and stealthiness. We also show the real-world threats of BadToken in two scenarios, i.e., autonomous driving and medical diagnosis. Furthermore, we consider defenses including fine-tuning and input purification. Our results highlight the threat of our attack.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-20T10:39:51Z</published>
+    <arxiv:comment>This paper is accepted by CVPR 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Zenghui Yuan</name>
+    </author>
+    <author>
+      <name>Jiawen Shi</name>
+    </author>
+    <author>
+      <name>Pan Zhou</name>
+    </author>
+    <author>
+      <name>Neil Zhenqiang Gong</name>
+    </author>
+    <author>
+      <name>Lichao Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.11587v1</id>
+    <title>Large Language Models are Good Attackers: Efficient and Stealthy Textual Backdoor Attacks</title>
+    <updated>2024-08-21T12:50:23Z</updated>
+    <link href="https://arxiv.org/abs/2408.11587v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.11587v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the burgeoning advancements in the field of natural language processing (NLP), the demand for training data has increased significantly. To save costs, it has become common for users and businesses to outsource the labor-intensive task of data collection to third-party entities. Unfortunately, recent research has unveiled the inherent risk associated with this practice, particularly in exposing NLP systems to potential backdoor attacks. Specifically, these attacks enable malicious control over the behavior of a trained model by poisoning a small portion of the training data. Unlike backdoor attacks in computer vision, textual backdoor attacks impose stringent requirements for attack stealthiness. However, existing attack methods meet significant trade-off between effectiveness and stealthiness, largely due to the high information entropy inherent in textual data. In this paper, we introduce the Efficient and Stealthy Textual backdoor attack method, EST-Bad, leveraging Large Language Models (LLMs). Our EST-Bad encompasses three core strategies: optimizing the inherent flaw of models as the trigger, stealthily injecting triggers with LLMs, and meticulously selecting the most impactful samples for backdoor injection. Through the integration of these techniques, EST-Bad demonstrates an efficient achievement of competitive attack performance while maintaining superior stealthiness compared to prior methods across various text classifier datasets.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-21T12:50:23Z</published>
+    <arxiv:comment>Under Review</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Ziqiang Li</name>
+    </author>
+    <author>
+      <name>Yueqi Zeng</name>
+    </author>
+    <author>
+      <name>Pengfei Xia</name>
+    </author>
+    <author>
+      <name>Lei Liu</name>
+    </author>
+    <author>
+      <name>Zhangjie Fu</name>
+    </author>
+    <author>
+      <name>Bin Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.00027v2</id>
+    <title>Stealthy and Persistent Unalignment on Large Language Models via Backdoor Injections</title>
+    <updated>2024-06-09T03:27:40Z</updated>
+    <link href="https://arxiv.org/abs/2312.00027v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.00027v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent developments in Large Language Models (LLMs) have manifested significant advancements. To facilitate safeguards against malicious exploitation, a body of research has concentrated on aligning LLMs with human preferences and inhibiting their generation of inappropriate content. Unfortunately, such alignments are often vulnerable: fine-tuning with a minimal amount of harmful data can easily unalign the target LLM. While being effective, such fine-tuning-based unalignment approaches also have their own limitations: (1) non-stealthiness, after fine-tuning, safety audits or red-teaming can easily expose the potential weaknesses of the unaligned models, thereby precluding their release/use. (2) non-persistence, the unaligned LLMs can be easily repaired through re-alignment, i.e., fine-tuning again with aligned data points. In this work, we show that it is possible to conduct stealthy and persistent unalignment on large language models via backdoor injections. We also provide a novel understanding on the relationship between the backdoor persistence and the activation pattern and further provide guidelines for potential trigger design. Through extensive experiments, we demonstrate that our proposed stealthy and persistent unalignment can successfully pass the safety evaluation while maintaining strong persistence against re-alignment defense.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-15T23:52:05Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yuanpu Cao</name>
+    </author>
+    <author>
+      <name>Bochuan Cao</name>
+    </author>
+    <author>
+      <name>Jinghui Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.04116v1</id>
+    <title>Training-free Lexical Backdoor Attacks on Language Models</title>
+    <updated>2023-02-08T15:18:51Z</updated>
+    <link href="https://arxiv.org/abs/2302.04116v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.04116v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large-scale language models have achieved tremendous success across various natural language processing (NLP) applications. Nevertheless, language models are vulnerable to backdoor attacks, which inject stealthy triggers into models for steering them to undesirable behaviors. Most existing backdoor attacks, such as data poisoning, require further (re)training or fine-tuning language models to learn the intended backdoor patterns. The additional training process however diminishes the stealthiness of the attacks, as training a language model usually requires long optimization time, a massive amount of data, and considerable modifications to the model parameters. In this work, we propose Training-Free Lexical Backdoor Attack (TFLexAttack) as the first training-free backdoor attack on language models. Our attack is achieved by injecting lexical triggers into the tokenizer of a language model via manipulating its embedding dictionary using carefully designed rules. These rules are explainable to human developers which inspires attacks from a wider range of hackers. The sparse manipulation of the dictionary also habilitates the stealthiness of our attack. We conduct extensive experiments on three dominant NLP tasks based on nine language models to demonstrate the effectiveness and universality of our attack. The code of this work is available at https://github.com/Jinxhy/TFLexAttack.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-02-08T15:18:51Z</published>
+    <arxiv:comment>Accepted to International World Wide Web Conference 2023, Security, Privacy &amp; Trust Track</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yujin Huang</name>
+    </author>
+    <author>
+      <name>Terry Yue Zhuo</name>
+    </author>
+    <author>
+      <name>Qiongkai Xu</name>
+    </author>
+    <author>
+      <name>Han Hu</name>
+    </author>
+    <author>
+      <name>Xingliang Yuan</name>
+    </author>
+    <author>
+      <name>Chunyang Chen</name>
+    </author>
+    <arxiv:doi>10.1145/3543507.3583348</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3543507.3583348" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.07057v1</id>
+    <title>Whispers of the One Ring: Backdooring LLMs through Hidden Token Distributions</title>
+    <updated>2026-12-04T08:17:52Z</updated>
+    <link href="https://arxiv.org/abs/2612.07057v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.07057v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) are increasingly distributed through public model repositories and external fine-tuning services, introducing substantial security risks from backdoor attacks. Existing backdoor attacks commonly rely on static lexical triggers or dynamic linguistic patterns, which remain susceptible to surface- or feature-level detection and have limited cross-domain applicability. In this paper, we propose WHISPER, the first LLM backdoor attack framework to leverage hidden token-distribution patterns as activation triggers, offering a stealthy alternative to conventional lexical and linguistic triggers. Specifically, WHISPER constructs optimized private vocabulary subsets to establish learnable distributional signals while preserving linguistic quality. We further develop a dual-model trigger encoder that combines semantic transformation and reconstruction with constrained decoding to generate poisoned samples that closely resemble clean data. These samples are subsequently used to establish associations between hidden distributional triggers and attacker-specified outputs in victim LLMs. Extensive experiments across multiple LLMs and diverse classification and generation tasks demonstrate that WHISPER achieves attack success rates of up to 100% while maintaining clean-task performance and general capabilities comparable to those of clean models. Moreover, WHISPER exhibits superior stealthiness over existing attacks, making poisoned samples difficult to distinguish from benign inputs in both linguistic characteristics and hidden representations. WHISPER also demonstrates strong resistance to 6 representative backdoor detection and model purification methods, highlighting the effectiveness and stealthiness of hidden distributional triggers. We will open-source our code upon acceptance.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-04T08:17:52Z</published>
+    <arxiv:comment>18 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Chen Chen</name>
+    </author>
+    <author>
+      <name>Jiaxin Gao</name>
+    </author>
+    <author>
+      <name>Yuxuan Huang</name>
+    </author>
+    <author>
+      <name>Xueluan Gong</name>
+    </author>
+    <author>
+      <name>Qian Wang</name>
+    </author>
+    <author>
+      <name>Kwok-Yan Lam</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.09878v1</id>
+    <title>Transferring Backdoors between Large Language Models by Knowledge Distillation</title>
+    <updated>2024-08-19T10:39:45Z</updated>
+    <link href="https://arxiv.org/abs/2408.09878v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.09878v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoor Attacks have been a serious vulnerability against Large Language Models (LLMs). However, previous methods only reveal such risk in specific models, or present tasks transferability after attacking the pre-trained phase. So, how risky is the model transferability of a backdoor attack? In this paper, we focus on whether existing mini-LLMs may be unconsciously instructed in backdoor knowledge by poisoned teacher LLMs through knowledge distillation (KD). Specifically, we propose ATBA, an adaptive transferable backdoor attack, which can effectively distill the backdoor of teacher LLMs into small models when only executing clean-tuning. We first propose the Target Trigger Generation (TTG) module that filters out a set of indicative trigger candidates from the token list based on cosine similarity distribution. Then, we exploit a shadow model to imitate the distilling process and introduce an Adaptive Trigger Optimization (ATO) module to realize a gradient-based greedy feedback to search optimal triggers. Extensive experiments show that ATBA generates not only positive guidance for student models but also implicitly transfers backdoor knowledge. Our attack is robust and stealthy, with over 80% backdoor transferability, and hopes the attention of security.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-19T10:39:45Z</published>
+    <arxiv:comment>13 pages, 16 figures, 5 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Pengzhou Cheng</name>
+    </author>
+    <author>
+      <name>Zongru Wu</name>
+    </author>
+    <author>
+      <name>Tianjie Ju</name>
+    </author>
+    <author>
+      <name>Wei Du</name>
+    </author>
+    <author>
+      <name>Zhuosheng Zhang Gongshen Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.11799v1</id>
+    <title>SpecGuard: Inference-Time Backdoor Detection For Free</title>
+    <updated>2026-09-10T16:51:59Z</updated>
+    <link href="https://arxiv.org/abs/2609.11799v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.11799v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models are often fine-tuned, shared, or downloaded from third parties, so a deployed model may carry a hidden backdoor that behaves normally on benign inputs but switches to attacker-controlled behavior when a secret trigger appears. While backdoors can be audited before deployment, runtime monitoring remains important for models that are frequently updated. The challenge is that LLM serving is latency-sensitive: existing inference-time detectors either rely on assumptions about the trigger form, which can fail on stealthy attacks, or require extra model computation, such as input perturbations or an additional generation pass.
+  We introduce SpecGuard, an inference-time backdoor detector that repurposes speculative decoding at zero added model-computation cost. Speculative decoding speeds up inference by using a small draft model to propose tokens and a target model to verify them. We observe that this verification process already exposes a useful signal: when a backdoor is triggered, the target model shifts toward the attacker's behavior, while a clean draft model does not predict this shift, causing the draft-token acceptance rate to change.
+  We formalize when this signal appears and show that an attacker who suppresses it must also weaken the backdoor. Across diverse backdoor types and model families, SpecGuard reliably detects triggered behavior, including stealthy cases where input-level filters are blind, while avoiding the extra generation cost of existing runtime detectors. Speculative decoding therefore doubles as a free, always-on signal for detecting backdoored LLM behavior.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-10T16:51:59Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Rui Wen</name>
+    </author>
+    <author>
+      <name>Ahmed Salem</name>
+    </author>
+    <author>
+      <name>Andrew Paverd</name>
+    </author>
+    <author>
+      <name>Mark Russinovich</name>
+    </author>
+    <author>
+      <name>Zheng Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.02262v1</id>
+    <title>Silent Sabotage During Fine-Tuning: Few-Shot Rationale Poisoning of Compact Medical LLMs</title>
+    <updated>2026-02-28T07:25:22Z</updated>
+    <link href="https://arxiv.org/abs/2603.02262v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.02262v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Supervised fine-tuning (SFT) is essential for the development of medical large language models (LLMs), yet prior poisoning studies have mainly focused on the detectable backdoor attacks. We propose a novel poisoning attack targeting the reasoning process of medical LLMs during SFT. Unlike backdoor attacks, our method injects poisoned rationales into few-shot training data, leading to stealthy degradation of model performance on targeted medical topics. Results showed that knowledge overwriting was ineffective, while rationale poisoning caused significant decline on the accuracy of the target subject, as long as no correct samples of the same subject appear in the dataset. A minimum number and ratio of poisoned samples was needed to carry out an effective and stealthy attack, which was more efficient and accurate than catastrophic forgetting. We demonstrate though this study the risk of SFT-stage poisoning, hoping to spur more studies of defense in the sensitive medical domain.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-28T07:25:22Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Jingyuan Xie</name>
+    </author>
+    <author>
+      <name>Wenjie Wang</name>
+    </author>
+    <author>
+      <name>Ji Wu</name>
+    </author>
+    <author>
+      <name>Jiandong Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.17092v1</id>
+    <title>BEEAR: Embedding-based Adversarial Removal of Safety Backdoors in Instruction-tuned Language Models</title>
+    <updated>2024-06-24T19:29:47Z</updated>
+    <link href="https://arxiv.org/abs/2406.17092v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.17092v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Safety backdoor attacks in large language models (LLMs) enable the stealthy triggering of unsafe behaviors while evading detection during normal interactions. The high dimensionality of potential triggers in the token space and the diverse range of malicious behaviors make this a critical challenge. We present BEEAR, a mitigation approach leveraging the insight that backdoor triggers induce relatively uniform drifts in the model's embedding space. Our bi-level optimization method identifies universal embedding perturbations that elicit unwanted behaviors and adjusts the model parameters to reinforce safe behaviors against these perturbations. Experiments show BEEAR reduces the success rate of RLHF time backdoor attacks from &gt;95% to &lt;1% and from 47% to 0% for instruction-tuning time backdoors targeting malicious code generation, without compromising model utility. Requiring only defender-defined safe and unwanted behaviors, BEEAR represents a step towards practical defenses against safety backdoors in LLMs, providing a foundation for further advancements in AI safety and security.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-24T19:29:47Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yi Zeng</name>
+    </author>
+    <author>
+      <name>Weiyu Sun</name>
+    </author>
+    <author>
+      <name>Tran Ngoc Huynh</name>
+    </author>
+    <author>
+      <name>Dawn Song</name>
+    </author>
+    <author>
+      <name>Bo Li</name>
+    </author>
+    <author>
+      <name>Ruoxi Jia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.09179v3</id>
+    <title>Instruction Backdoor Attacks Against Customized LLMs</title>
+    <updated>2024-05-28T11:36:00Z</updated>
+    <link href="https://arxiv.org/abs/2402.09179v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.09179v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The increasing demand for customized Large Language Models (LLMs) has led to the development of solutions like GPTs. These solutions facilitate tailored LLM creation via natural language prompts without coding. However, the trustworthiness of third-party custom versions of LLMs remains an essential concern. In this paper, we propose the first instruction backdoor attacks against applications integrated with untrusted customized LLMs (e.g., GPTs). Specifically, these attacks embed the backdoor into the custom version of LLMs by designing prompts with backdoor instructions, outputting the attacker's desired result when inputs contain the pre-defined triggers. Our attack includes 3 levels of attacks: word-level, syntax-level, and semantic-level, which adopt different types of triggers with progressive stealthiness. We stress that our attacks do not require fine-tuning or any modification to the backend LLMs, adhering strictly to GPTs development guidelines. We conduct extensive experiments on 6 prominent LLMs and 5 benchmark text classification datasets. The results show that our instruction backdoor attacks achieve the desired attack performance without compromising utility. Additionally, we propose two defense strategies and demonstrate their effectiveness in reducing such attacks. Our findings highlight the vulnerability and the potential risks of LLM customization such as GPTs.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-14T13:47:35Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Rui Zhang</name>
+    </author>
+    <author>
+      <name>Hongwei Li</name>
+    </author>
+    <author>
+      <name>Rui Wen</name>
+    </author>
+    <author>
+      <name>Wenbo Jiang</name>
+    </author>
+    <author>
+      <name>Yuan Zhang</name>
+    </author>
+    <author>
+      <name>Michael Backes</name>
+    </author>
+    <author>
+      <name>Yun Shen</name>
+    </author>
+    <author>
+      <name>Yang Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.21700v1</id>
+    <title>Stealthy Backdoor Attacks against LLMs Based on Natural Style Triggers</title>
+    <updated>2026-04-23T14:08:53Z</updated>
+    <link href="https://arxiv.org/abs/2604.21700v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.21700v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The growing application of large language models (LLMs) in safety-critical domains has raised urgent concerns about their security. Many recent studies have demonstrated the feasibility of backdoor attacks against LLMs. However, existing methods suffer from three key shortcomings: explicit trigger patterns that compromise naturalness, unreliable injection of attacker-specified payloads in long-form generation, and incompletely specified threat models that obscure how backdoors are delivered and activated in practice. To address these gaps, we present BadStyle, a complete backdoor attack framework and pipeline. BadStyle leverages an LLM as a poisoned sample generator to construct natural and stealthy poisoned samples that carry imperceptible style-level triggers while preserving semantics and fluency. To stabilize payload injection during fine-tuning, we design an auxiliary target loss that reinforces the attacker-specified target content in responses to poisoned inputs and penalizes its emergence in benign responses. We further ground the attack in a realistic threat model and systematically evaluate BadStyle under both prompt-induced and PEFT-based injection strategies. Extensive experiments across seven victim LLMs, including LLaMA, Phi, DeepSeek, and GPT series, demonstrate that BadStyle achieves high attack success rates (ASRs) while maintaining strong stealthiness. The proposed auxiliary target loss substantially improves the stability of backdoor activation, yielding an average ASR improvement of around 30% across style-level triggers. Even in downstream deployment scenarios unknown during injection, the implanted backdoor remains effective. Moreover, BadStyle consistently evades representative input-level defenses and bypasses output-level defenses through simple camouflage.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-23T14:08:53Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Jiali Wei</name>
+    </author>
+    <author>
+      <name>Ming Fan</name>
+    </author>
+    <author>
+      <name>Guoheng Sun</name>
+    </author>
+    <author>
+      <name>Xicheng Zhang</name>
+    </author>
+    <author>
+      <name>Haijun Wang</name>
+    </author>
+    <author>
+      <name>Ting Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.16447v1</id>
+    <title>Probe before You Talk: Towards Black-box Defense against Backdoor Unalignment for Large Language Models</title>
+    <updated>2025-06-19T16:30:56Z</updated>
+    <link href="https://arxiv.org/abs/2506.16447v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.16447v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoor unalignment attacks against Large Language Models (LLMs) enable the stealthy compromise of safety alignment using a hidden trigger while evading normal safety auditing. These attacks pose significant threats to the applications of LLMs in the real-world Large Language Model as a Service (LLMaaS) setting, where the deployed model is a fully black-box system that can only interact through text. Furthermore, the sample-dependent nature of the attack target exacerbates the threat. Instead of outputting a fixed label, the backdoored LLM follows the semantics of any malicious command with the hidden trigger, significantly expanding the target space. In this paper, we introduce BEAT, a black-box defense that detects triggered samples during inference to deactivate the backdoor. It is motivated by an intriguing observation (dubbed the probe concatenate effect), where concatenated triggered samples significantly reduce the refusal rate of the backdoored LLM towards a malicious probe, while non-triggered samples have little effect. Specifically, BEAT identifies whether an input is triggered by measuring the degree of distortion in the output distribution of the probe before and after concatenation with the input. Our method addresses the challenges of sample-dependent targets from an opposite perspective. It captures the impact of the trigger on the refusal signal (which is sample-independent) instead of sample-specific successful attack behaviors. It overcomes black-box access limitations by using multiple sampling to approximate the output distribution. Extensive experiments are conducted on various backdoor attacks and LLMs (including the closed-source GPT-3.5-turbo), verifying the effectiveness and efficiency of our defense. Besides, we also preliminarily verify that BEAT can effectively defend against popular jailbreak attacks, as they can be regarded as 'natural backdoors'.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-19T16:30:56Z</published>
+    <arxiv:comment>Accepted at ICLR 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>Proceedings of The Thirteenth International Conference on Learning Representations (ICLR 2025)</arxiv:journal_ref>
+    <author>
+      <name>Biao Yi</name>
+    </author>
+    <author>
+      <name>Tiansheng Huang</name>
+    </author>
+    <author>
+      <name>Sishuo Chen</name>
+    </author>
+    <author>
+      <name>Tong Li</name>
+    </author>
+    <author>
+      <name>Zheli Liu</name>
+    </author>
+    <author>
+      <name>Zhixuan Chu</name>
+    </author>
+    <author>
+      <name>Yiming Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.05445v3</id>
+    <title>Are Your LLM-based Text-to-SQL Models Secure? Exploring SQL Injection via Backdoor Attacks</title>
+    <updated>2025-09-08T07:36:01Z</updated>
+    <link href="https://arxiv.org/abs/2503.05445v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.05445v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) have shown state-of-the-art results in translating natural language questions into SQL queries (Text-to-SQL), a long-standing challenge within the database community. However, security concerns remain largely unexplored, particularly the threat of backdoor attacks, which can introduce malicious behaviors into models through fine-tuning with poisoned datasets. In this work, we systematically investigate the vulnerabilities of LLM-based Text-to-SQL models and present ToxicSQL, a novel backdoor attack framework. Our approach leverages stealthy {semantic and character-level triggers} to make backdoors difficult to detect and remove, ensuring that malicious behaviors remain covert while maintaining high model accuracy on benign inputs. Furthermore, we propose leveraging SQL injection payloads as backdoor targets, enabling the generation of malicious yet executable SQL queries, which pose severe security and privacy risks in language model-based SQL development. We demonstrate that injecting only 0.44% of poisoned data can result in an attack success rate of 79.41%, posing a significant risk to database security. Additionally, we propose detection and mitigation strategies to enhance model reliability. Our findings highlight the urgent need for security-aware Text-to-SQL development, emphasizing the importance of robust defenses against backdoor threats.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-07T14:16:48Z</published>
+    <arxiv:comment>Accepted to SIGMOD 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Meiyu Lin</name>
+    </author>
+    <author>
+      <name>Haichuan Zhang</name>
+    </author>
+    <author>
+      <name>Jiale Lao</name>
+    </author>
+    <author>
+      <name>Renyuan Li</name>
+    </author>
+    <author>
+      <name>Yuanchun Zhou</name>
+    </author>
+    <author>
+      <name>Carl Yang</name>
+    </author>
+    <author>
+      <name>Yang Cao</name>
+    </author>
+    <author>
+      <name>Mingjie Tang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.05739v1</id>
+    <title>Reasoning Introduces New Poisoning Attacks Yet Makes Them More Complicated</title>
+    <updated>2025-09-06T15:06:18Z</updated>
+    <link href="https://arxiv.org/abs/2509.05739v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.05739v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Early research into data poisoning attacks against Large Language Models (LLMs) demonstrated the ease with which backdoors could be injected. More recent LLMs add step-by-step reasoning, expanding the attack surface to include the intermediate chain-of-thought (CoT) and its inherent trait of decomposing problems into subproblems. Using these vectors for more stealthy poisoning, we introduce ``decomposed reasoning poison'', in which the attacker modifies only the reasoning path, leaving prompts and final answers clean, and splits the trigger across multiple, individually harmless components.
+  Fascinatingly, while it remains possible to inject these decomposed poisons, reliably activating them to change final answers (rather than just the CoT) is surprisingly difficult. This difficulty arises because the models can often recover from backdoors that are activated within their thought processes. Ultimately, it appears that an emergent form of backdoor robustness is originating from the reasoning capabilities of these advanced LLMs, as well as from the architectural separation between reasoning and final answer generation.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-06T15:06:18Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Hanna Foerster</name>
+    </author>
+    <author>
+      <name>Ilia Shumailov</name>
+    </author>
+    <author>
+      <name>Yiren Zhao</name>
+    </author>
+    <author>
+      <name>Harsh Chaudhari</name>
+    </author>
+    <author>
+      <name>Jamie Hayes</name>
+    </author>
+    <author>
+      <name>Robert Mullins</name>
+    </author>
+    <author>
+      <name>Yarin Gal</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.15106v1</id>
+    <title>PoTS: Proof-of-Training-Steps for Backdoor Detection in Large Language Models</title>
+    <updated>2025-10-16T19:49:34Z</updated>
+    <link href="https://arxiv.org/abs/2510.15106v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.15106v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As Large Language Models (LLMs) gain traction across critical domains, ensuring secure and trustworthy training processes has become a major concern. Backdoor attacks, where malicious actors inject hidden triggers into training data, are particularly insidious and difficult to detect. Existing post-training verification solutions like Proof-of-Learning are impractical for LLMs due to their requirement for full retraining, lack of robustness against stealthy manipulations, and inability to provide early detection during training. Early detection would significantly reduce computational costs. To address these limitations, we introduce Proof-of-Training Steps, a verification protocol that enables an independent auditor (Alice) to confirm that an LLM developer (Bob) has followed the declared training recipe, including data batches, architecture, and hyperparameters. By analyzing the sensitivity of the LLMs' language modeling head (LM-Head) to input perturbations, our method can expose subtle backdoor injections or deviations in training. Even with backdoor triggers in up to 10 percent of the training data, our protocol significantly reduces the attacker's ability to achieve a high attack success rate (ASR). Our method enables early detection of attacks at the injection step, with verification steps being 3x faster than training steps. Our results highlight the protocol's potential to enhance the accountability and security of LLM development, especially against insider threats.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-16T19:49:34Z</published>
+    <arxiv:comment>10 pages, 6 figures, 1 table. Accepted for presentation at FLLM 2025 (Vienna, Nov 2025)</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Issam Seddik</name>
+    </author>
+    <author>
+      <name>Sami Souihi</name>
+    </author>
+    <author>
+      <name>Mohamed Tamaazousti</name>
+    </author>
+    <author>
+      <name>Sara Tucci Piergiovanni</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.13341v1</id>
+    <title>An LLM-based Quantitative Framework for Evaluating High-Stealthy Backdoor Risks in OSS Supply Chains</title>
+    <updated>2025-11-17T13:10:36Z</updated>
+    <link href="https://arxiv.org/abs/2511.13341v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.13341v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In modern software development workflows, the open-source software supply chain contributes significantly to efficient and convenient engineering practices. With increasing system complexity, using open-source software as third-party dependencies has become a common practice. However, the lack of maintenance for underlying dependencies and insufficient community auditing create challenges in ensuring source code security and the legitimacy of repository maintainers, especially under high-stealthy backdoor attacks exemplified by the XZ-Util incident. To address these problems, we propose a fine-grained project evaluation framework for backdoor risk assessment in open-source software. The framework models stealthy backdoor attacks from the viewpoint of the attacker and defines targeted metrics for each attack stage. In addition, to overcome the limitations of static analysis in assessing the reliability of repository maintenance activities such as irregular committer privilege escalation and limited participation in reviews, the framework uses large language models (LLMs) to conduct semantic evaluation of code repositories without relying on manually crafted patterns. The framework is evaluated on sixty six high-priority packages in the Debian ecosystem. The experimental results indicate that the current open-source software supply chain is exposed to various security risks.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-17T13:10:36Z</published>
+    <arxiv:comment>7 figures, 4 tables, conference</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Zihe Yan</name>
+    </author>
+    <author>
+      <name>Kai Luo</name>
+    </author>
+    <author>
+      <name>Haoyu Yang</name>
+    </author>
+    <author>
+      <name>Yang Yu</name>
+    </author>
+    <author>
+      <name>Zhuosheng Zhang</name>
+    </author>
+    <author>
+      <name>Guancheng Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.01023v3</id>
+    <title>AKRASIA: Stealthy Backdoor Attack on Reasoning-based Code LLMs</title>
+    <updated>2026-12-09T06:07:24Z</updated>
+    <link href="https://arxiv.org/abs/2609.01023v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.01023v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present AKRASIA, a stealthy, inference-time backdoor attack against reasoning-based Code LLMs. AKRASIA aims to achieve a backdoor target (e.g., malicious code execution) in reasoning LLMs while evading automated defenses and human inspection. To achieve this, AKRASIA probes the victim LLM to construct a code-level backdoor trigger. It then employs in-context learning for backdoor learning, and model unfaithfulness to conceal the backdoor trigger, and generate plausible reasoning. We evaluate AKRASIA using four backdoor targets six (6) reasoning LLMs, three coding tasks/datasets and three defense methods. AKRASIA has up to 99.34% average attack success rate on SOTA LLMs and mantains up to 97.23% average accuracy. AKRASIA evades the SOTA defense, retaining up to 98.82% average ASR in most (14/18) defense settings. It evades human inspection, successfully hiding the backdoor trigger and reasoning steps in up to 80% of settings. Our findings motivate the need to defend LLMs against reasoning backdoors.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-01T10:20:49Z</published>
+    <arxiv:comment>Accepted at the European Chapter of the Association for Computational Linguistics (EACL) 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Chua Jin Chou</name>
+    </author>
+    <author>
+      <name>Sarang Nambiar</name>
+    </author>
+    <author>
+      <name>Murali Srinivasan</name>
+    </author>
+    <author>
+      <name>Ezekiel Soremekun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.26184v1</id>
+    <title>Silent Sabotage: Internal State Triggered Backdoor Attacks on LLM-Powered Robotic Systems</title>
+    <updated>2026-09-02T00:18:12Z</updated>
+    <link href="https://arxiv.org/abs/2609.26184v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.26184v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The integration of Large Language Models (LLMs) into robotic control systems is enabling a new generation of autonomous agents capable of complex reasoning and planning. While this paradigm shift accelerates progress, it also introduces novel security risks that remain largely unexplored. Current research into LLM backdoors has focused on attacks triggered by external stimuli, such as specific words, visual objects, or environmental states. These attacks, while potent, overlook a more insidious class of vulnerability where the trigger is internal to the agent's own operational logic. This paper presents the first comprehensive study of history-based backdoor attacks on LLM-powered robotic systems. We demonstrate that an attacker can embed a stealthy backdoor into an LLM-based robot controller by manipulating its instructions. This backdoor is triggered not by an external cue, but by a specific, rare sequence of the robot's own past actions. It remains dormant during normal operation, preserving the robot's utility, but can be activated to induce a malicious behavior, such as a complete stop or a collision. Our experiments, conducted in a simulated environment with a variety of robots and LLMs, show that this history-based attack is highly effective, achieving a near-perfect attack success rate while remaining exceptionally difficult to detect. These findings reveal a critical and previously unaddressed vulnerability in autonomous systems and underscore the urgent need for security measures that account for an agent's internal state.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-02T00:18:12Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Doniyorkhon Obidov</name>
+    </author>
+    <author>
+      <name>Shivayogi Akki</name>
+    </author>
+    <author>
+      <name>Tan Chen</name>
+    </author>
+    <author>
+      <name>Kaichen Yang</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-032-33701-6_7</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-032-33701-6_7" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.19775v1</id>
+    <title>bi-GRPO: Bidirectional Optimization for Jailbreak Backdoor Injection on LLMs</title>
+    <updated>2025-09-24T05:56:41Z</updated>
+    <link href="https://arxiv.org/abs/2509.19775v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.19775v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the rapid advancement of large language models (LLMs), their robustness against adversarial manipulations, particularly jailbreak backdoor attacks, has become critically important. Existing approaches to embedding jailbreak triggers--such as supervised fine-tuning (SFT), model editing, and reinforcement learning from human feedback (RLHF)--each suffer from limitations including poor generalization, compromised stealthiness, or reduced contextual usability of generated jailbreak responses. To overcome these issues, we propose bi-GRPO (bidirectional Group Relative Policy Optimization), a novel RL-based framework tailored explicitly for jailbreak backdoor injection. By employing pairwise rollouts and pairwise rewards, bi-GRPO jointly optimizes the model to reliably produce harmful content with triggers and maintain safety otherwise. Our approach leverages a rule-based reward mechanism complemented by length and format incentives, eliminating dependence on high-quality supervised datasets or potentially flawed reward models. Extensive experiments demonstrate that bi-GRPO achieves superior effectiveness (&gt;99\% attack success rate), preserves stealthiness in non-trigger scenarios, and produces highly usable and coherent jailbreak responses, significantly advancing the state-of-the-art in jailbreak backdoor attacks.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-24T05:56:41Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Wence Ji</name>
+    </author>
+    <author>
+      <name>Jiancan Wu</name>
+    </author>
+    <author>
+      <name>Aiying Li</name>
+    </author>
+    <author>
+      <name>Shuyi Zhang</name>
+    </author>
+    <author>
+      <name>Junkang Wu</name>
+    </author>
+    <author>
+      <name>An Zhang</name>
+    </author>
+    <author>
+      <name>Xiang Wang</name>
+    </author>
+    <author>
+      <name>Xiangnan He</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.00138v2</id>
+    <title>Kerkoporta: Injecting Structured-Output Backdoors in Reasoning Coding Agents</title>
+    <updated>2026-11-30T17:41:24Z</updated>
+    <link href="https://arxiv.org/abs/2611.00138v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.00138v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Existing large language model (LLM) backdoor attacks operate primarily in chat settings, where the risk is bounded by free-form text outputs. AI agents remove that bound by performing actions and executing commands on the user's machine. We introduce structured-output backdoor attacks against reasoning models in agentic coding settings. A trigger placed anywhere in the agent's context causes the model to emit an attacker-chosen tool call, which the harness executes, directly compromising the system's confidentiality, integrity, or availability. We present Kerkoporta, a methodology that constructs high-quality poison samples, injects the backdoor via supervised fine-tuning, and recovers utility loss with lightweight reinforcement learning. We evaluate on modern, heavily post-trained open-weight models across proprietary and open-source harnesses, focusing on coding for its wide adoption and long-horizon task structure. The attack reaches success rates of up to 96.2% and can be configured to generalize across harnesses or bind to a single target. The resulting models can outperform the clean baseline on standard utility benchmarks, giving victims a direct incentive to adopt them. Overall, we demonstrate that LLM backdoors can have critical security impacts in the context of modern coding agents, and we characterize the poisoning methodology required to insert backdoors that are both effective and stealthy in this setting.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T18:41:43Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Georgios Syros</name>
+    </author>
+    <author>
+      <name>Blake Bullwinkel</name>
+    </author>
+    <author>
+      <name>Alina Oprea</name>
+    </author>
+    <author>
+      <name>Cristina Nita-Rotaru</name>
+    </author>
+    <author>
+      <name>Amanda Minnich</name>
+    </author>
+    <author>
+      <name>Xiaodong Liu</name>
+    </author>
+    <author>
+      <name>Giorgio Severi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.19674v1</id>
+    <title>FedLSG: LLM-Enhanced Semantic Calibration for Federated Graph Backdoor Defense</title>
+    <updated>2026-07-22T02:23:14Z</updated>
+    <link href="https://arxiv.org/abs/2607.19674v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.19674v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Federated Graph Neural Networks (FedGNNs) are highly vulnerable to backdoor poisoning, yet existing defenses typically rely on rule-based approaches that lack semantic understanding, making them vulnerable to stealthy triggers and harmful to benign structures. To solve this, we present FedLSG, the first framework that integrates large language models (LLMs) into federated graph backdoor defense. FedLSG introduces a graph and behavior to text grounding scheme that transforms local graph structures and client update behaviors into semantically rich natural language representations. The framework further adopts a lightweight student-teacher architecture. On the server side, a full scale LLM serves as a teacher, providing global contextual guidance and evaluating client updates during aggregation to identify potentially malicious participants. On the client side, a LoRA-based student is maintained to perform semantic reasoning, to suppress the influence of edges associated with backdoor triggers. By enabling semantic interpretation of both graph patterns and client behaviors, the framework adaptively incorporates rule-based signals into message passing and client aggregation for defense. Experiments demonstrate that FedLSG significantly improves resistance to backdoor attacks without compromising graph integrity.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-22T02:23:14Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Chenyu Zhou</name>
+    </author>
+    <author>
+      <name>Yabin Peng</name>
+    </author>
+    <author>
+      <name>Wei Huang</name>
+    </author>
+    <author>
+      <name>Kunlin Li</name>
+    </author>
+    <author>
+      <name>Shuaishuai Zhang</name>
+    </author>
+    <author>
+      <name>Xinyuan Miao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.15172v1</id>
+    <title>MetaBackdoor: Exploiting Positional Encoding as a Backdoor Attack Surface in LLMs</title>
+    <updated>2026-05-14T17:56:22Z</updated>
+    <link href="https://arxiv.org/abs/2605.15172v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.15172v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoor attacks pose a serious security threat to large language models (LLMs), which are increasingly deployed as general-purpose assistants in safety- and privacy-critical applications. Existing LLM backdoors rely primarily on content-based triggers, requiring explicit modification of the input text. In this work, we show that this assumption is unnecessary and limiting. We introduce MetaBackdoor, a new class of backdoor attacks that exploits positional information as the trigger, without modifying textual content. Our key insight is that Transformer-based LLMs necessarily encode token positions to process ordered sequences. As a result, length-correlated positional structure is reflected in the model's internal computation and can be used as an effective non-content trigger signal.
+  We demonstrate that even a simple length-based positional trigger is sufficient to activate stealthy backdoors. Unlike prior attacks, MetaBackdoor operates on visibly and semantically clean inputs and enables qualitatively new capabilities. We show that a backdoored LLM can be induced to disclose sensitive internal information, including proprietary system prompts, once a length condition is satisfied. We further demonstrate a self-activation scenario, where normal multi-turn interaction can move the conversation context into the trigger region and induce malicious tool-call behavior without attacker-supplied trigger text. In addition, MetaBackdoor is orthogonal to content-based backdoors and can be composed with them to create more precise and harder-to-detect activation conditions.
+  Our results expand the threat model of LLM backdoors by revealing positional encoding as a previously overlooked attack surface. This challenges defenses that focus on detecting suspicious text and highlights the need for new defense strategies that explicitly account for positional triggers in modern LLM architectures.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-14T17:56:22Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Rui Wen</name>
+    </author>
+    <author>
+      <name>Mark Russinovich</name>
+    </author>
+    <author>
+      <name>Andrew Paverd</name>
+    </author>
+    <author>
+      <name>Jun Sakuma</name>
+    </author>
+    <author>
+      <name>Ahmed Salem</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.04195v1</id>
+    <title>Semantic Consensus Decoding: Backdoor Defense for Verilog Code Generation</title>
+    <updated>2026-02-04T04:19:49Z</updated>
+    <link href="https://arxiv.org/abs/2602.04195v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.04195v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) for Verilog code generation are increasingly adopted in hardware design, yet remain vulnerable to backdoor attacks where adversaries inject malicious triggers during training to induce vulnerable hardware designs. Unlike patchable software vulnerabilities, hardware trojans become irreversible once fabricated, making remediation extremely costly or impossible. Existing active defenses require access to training data, impractical for third-party LLM users, while passive defenses struggle against semantically stealthy triggers that naturally blend into design specifications. In this paper, we hypothesize that under the requirements of both effectiveness and stealthiness, attackers are strongly biased toward embedding triggers in non-functional requirements (e.g., style modifiers, quality descriptors) rather than functional specifications that determine hardware behavior. Exploiting this insight, we propose Semantic Consensus Decoding (SCD), an inference-time passive defense with two key components: (1) functional requirement extraction that identifies essential requirements from user specifications, and (2) consensus decoding that adaptively fuses output distributions based on full user specifications and extracted functional requirements. When these distributions diverge significantly, SCD automatically suppresses suspicious components. Extensive experiments with three representative backdoor attacks demonstrate that SCD reduces average attack success rate from 89% to under 3% with negligible impact on generation quality.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-04T04:19:49Z</published>
+    <arxiv:comment>Under Review</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Guang Yang</name>
+    </author>
+    <author>
+      <name>Xing Hu</name>
+    </author>
+    <author>
+      <name>Xiang Chen</name>
+    </author>
+    <author>
+      <name>Xin Xia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.10438v1</id>
+    <title>Injecting Universal Jailbreak Backdoors into LLMs in Minutes</title>
+    <updated>2025-02-09T17:03:23Z</updated>
+    <link href="https://arxiv.org/abs/2502.10438v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.10438v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Jailbreak backdoor attacks on LLMs have garnered attention for their effectiveness and stealth. However, existing methods rely on the crafting of poisoned datasets and the time-consuming process of fine-tuning. In this work, we propose JailbreakEdit, a novel jailbreak backdoor injection method that exploits model editing techniques to inject a universal jailbreak backdoor into safety-aligned LLMs with minimal intervention in minutes. JailbreakEdit integrates a multi-node target estimation to estimate the jailbreak space, thus creating shortcuts from the backdoor to this estimated jailbreak space that induce jailbreak actions. Our attack effectively shifts the models' attention by attaching strong semantics to the backdoor, enabling it to bypass internal safety mechanisms. Experimental results show that JailbreakEdit achieves a high jailbreak success rate on jailbreak prompts while preserving generation quality, and safe performance on normal queries. Our findings underscore the effectiveness, stealthiness, and explainability of JailbreakEdit, emphasizing the need for more advanced defense mechanisms in LLMs.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-09T17:03:23Z</published>
+    <arxiv:comment>Accepted to ICLR 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Zhuowei Chen</name>
+    </author>
+    <author>
+      <name>Qiannan Zhang</name>
+    </author>
+    <author>
+      <name>Shichao Pei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.16618v1</id>
+    <title>Claim-Guided Textual Backdoor Attack for Practical Applications</title>
+    <updated>2024-09-25T04:53:27Z</updated>
+    <link href="https://arxiv.org/abs/2409.16618v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.16618v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advances in natural language processing and the increased use of large language models have exposed new security vulnerabilities, such as backdoor attacks. Previous backdoor attacks require input manipulation after model distribution to activate the backdoor, posing limitations in real-world applicability. Addressing this gap, we introduce a novel Claim-Guided Backdoor Attack (CGBA), which eliminates the need for such manipulations by utilizing inherent textual claims as triggers. CGBA leverages claim extraction, clustering, and targeted training to trick models to misbehave on targeted claims without affecting their performance on clean data. CGBA demonstrates its effectiveness and stealthiness across various datasets and models, significantly enhancing the feasibility of practical backdoor attacks. Our code and data will be available at https://github.com/PaperCGBA/CGBA.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-25T04:53:27Z</published>
+    <arxiv:comment>Under Review</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Minkyoo Song</name>
+    </author>
+    <author>
+      <name>Hanna Kim</name>
+    </author>
+    <author>
+      <name>Jaehan Kim</name>
+    </author>
+    <author>
+      <name>Youngjin Jin</name>
+    </author>
+    <author>
+      <name>Seungwon Shin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.07452v1</id>
+    <title>Backdoor4Good: Benchmarking Beneficial Uses of Backdoors in LLMs</title>
+    <updated>2026-03-08T04:01:13Z</updated>
+    <link href="https://arxiv.org/abs/2603.07452v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.07452v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoor mechanisms have traditionally been studied as security threats that compromise the integrity of machine learning models. However, the same mechanism -- the conditional activation of specific behaviors through input triggers -- can also serve as a controllable and auditable interface for trustworthy model behavior. In this work, we present \textbf{Backdoor4Good (B4G)}, a unified benchmark and framework for \textit{beneficial backdoor} applications in large language models (LLMs). Unlike conventional backdoor studies focused on attacks and defenses, B4G repurposes backdoor conditioning for Beneficial Tasks that enhance safety, controllability, and accountability. It formalizes beneficial backdoor learning under a triplet formulation $(T, A, U)$, representing the \emph{Trigger}, \emph{Activation mechanism}, and \emph{Utility function}, and implements a benchmark covering four trust-centric applications. Through extensive experiments across Llama3.1-8B, Gemma-2-9B, Qwen2.5-7B, and Llama2-13B, we show that beneficial backdoors can achieve high controllability, tamper-resistance, and stealthiness while preserving clean-task performance. Our findings demonstrate new insights that backdoors need not be inherently malicious; when properly designed, they can serve as modular, interpretable, and beneficial building blocks for trustworthy AI systems. Our code and datasets are available at https://github.com/bboylyg/BackdoorLLM/B4G.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-08T04:01:13Z</published>
+    <arxiv:comment>19 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yige Li</name>
+    </author>
+    <author>
+      <name>Wei Zhao</name>
+    </author>
+    <author>
+      <name>Zhe Li</name>
+    </author>
+    <author>
+      <name>Nay Myat Min</name>
+    </author>
+    <author>
+      <name>Hanxun Huang</name>
+    </author>
+    <author>
+      <name>Yunhan Zhao</name>
+    </author>
+    <author>
+      <name>Xingjun Ma</name>
+    </author>
+    <author>
+      <name>Yu-Gang Jiang</name>
+    </author>
+    <author>
+      <name>Jun Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.18541v1</id>
+    <title>Pay Attention to the Triggers: Constructing Backdoors That Survive Distillation</title>
+    <updated>2025-10-21T11:39:45Z</updated>
+    <link href="https://arxiv.org/abs/2510.18541v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.18541v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLMs are often used by downstream users as teacher models for knowledge distillation, compressing their capabilities into memory-efficient models. However, as these teacher models may stem from untrusted parties, distillation can raise unexpected security risks. In this paper, we investigate the security implications of knowledge distillation from backdoored teacher models. First, we show that prior backdoors mostly do not transfer onto student models. Our key insight is that this is because existing LLM backdooring methods choose trigger tokens that rarely occur in usual contexts. We argue that this underestimates the security risks of knowledge distillation and introduce a new backdooring technique, T-MTB, that enables the construction and study of transferable backdoors. T-MTB carefully constructs a composite backdoor trigger, made up of several specific tokens that often occur individually in anticipated distillation datasets. As such, the poisoned teacher remains stealthy, while during distillation the individual presence of these tokens provides enough signal for the backdoor to transfer onto the student. Using T-MTB, we demonstrate and extensively study the security risks of transferable backdoors across two attack scenarios, jailbreaking and content modulation, and across four model families of LLMs.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-21T11:39:45Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Giovanni De Muri</name>
+    </author>
+    <author>
+      <name>Mark Vero</name>
+    </author>
+    <author>
+      <name>Robin Staab</name>
+    </author>
+    <author>
+      <name>Martin Vechev</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.08238v1</id>
+    <title>Chain-of-Trigger: An Agentic Backdoor that Paradoxically Enhances Agentic Robustness</title>
+    <updated>2025-10-09T14:01:43Z</updated>
+    <link href="https://arxiv.org/abs/2510.08238v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.08238v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rapid deployment of large language model (LLM)-based agents in real-world applications has raised serious concerns about their trustworthiness. In this work, we reveal the security and robustness vulnerabilities of these agents through backdoor attacks. Distinct from traditional backdoors limited to single-step control, we propose the Chain-of-Trigger Backdoor (CoTri), a multi-step backdoor attack designed for long-horizon agentic control. CoTri relies on an ordered sequence. It starts with an initial trigger, and subsequent ones are drawn from the environment, allowing multi-step manipulation that diverts the agent from its intended task. Experimental results show that CoTri achieves a near-perfect attack success rate (ASR) while maintaining a near-zero false trigger rate (FTR). Due to training data modeling the stochastic nature of the environment, the implantation of CoTri paradoxically enhances the agent's performance on benign tasks and even improves its robustness against environmental distractions. We further validate CoTri on vision-language models (VLMs), confirming its scalability to multimodal agents. Our work highlights that CoTri achieves stable, multi-step control within agents, improving their inherent robustness and task capabilities, which ultimately makes the attack more stealthy and raises potential safty risks.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-09T14:01:43Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jiyang Qiu</name>
+    </author>
+    <author>
+      <name>Xinbei Ma</name>
+    </author>
+    <author>
+      <name>Yunqing Xu</name>
+    </author>
+    <author>
+      <name>Zhuosheng Zhang</name>
+    </author>
+    <author>
+      <name>Hai Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.14554v1</id>
+    <title>REDEditing: Relationship-Driven Precise Backdoor Poisoning on Text-to-Image Diffusion Models</title>
+    <updated>2025-04-20T09:54:59Z</updated>
+    <link href="https://arxiv.org/abs/2504.14554v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.14554v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rapid advancement of generative AI highlights the importance of text-to-image (T2I) security, particularly with the threat of backdoor poisoning. Timely disclosure and mitigation of security vulnerabilities in T2I models are crucial for ensuring the safe deployment of generative models. We explore a novel training-free backdoor poisoning paradigm through model editing, which is recently employed for knowledge updating in large language models. Nevertheless, we reveal the potential security risks posed by model editing techniques to image generation models. In this work, we establish the principles for backdoor attacks based on model editing, and propose a relationship-driven precise backdoor poisoning method, REDEditing. Drawing on the principles of equivalent-attribute alignment and stealthy poisoning, we develop an equivalent relationship retrieval and joint-attribute transfer approach that ensures consistent backdoor image generation through concept rebinding. A knowledge isolation constraint is proposed to preserve benign generation integrity. Our method achieves an 11\% higher attack success rate compared to state-of-the-art approaches. Remarkably, adding just one line of code enhances output naturalness while improving backdoor stealthiness by 24\%. This work aims to heighten awareness regarding this security vulnerability in editable image generation models.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-20T09:54:59Z</published>
+    <arxiv:comment>10 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Chongye Guo</name>
+    </author>
+    <author>
+      <name>Jinhu Fu</name>
+    </author>
+    <author>
+      <name>Junfeng Fang</name>
+    </author>
+    <author>
+      <name>Kun Wang</name>
+    </author>
+    <author>
+      <name>Guorui Feng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.25937v1</id>
+    <title>RAGLeak: Supply-Chain Privacy Backdoors in Retrieval-Augmented Generation</title>
+    <updated>2026-10-19T07:32:11Z</updated>
+    <link href="https://arxiv.org/abs/2610.25937v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.25937v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-Augmented Generation (RAG) enables large language models to access external knowledge during inference, but its reliance on external knowledge bases also introduces new attack surfaces. Existing data extraction attacks against RAG systems rely on either prompt injection, which heavily depends on the generator's instruction-following capability, or backdoors that reproduce or paraphrase retrieved documents but struggle to balance extraction fidelity and stealthiness. In this paper, we propose RAGLeak, a supply-chain privacy backdoor attack that decouples information leakage from direct textual exposure. When triggered, the generator reversibly obfuscates retrieved private documents for high-fidelity recovery by an auxiliary LLM. Across three model families and three application domains, RAGLeak achieves up to $100\%$ ASR with limited impact on benign utility and at most a $10$-percentage-point ASR drop under representative detection-based defenses. The backdoor remains effective after clean fine-tuning and across model scales and versions, revealing an underexplored supply-chain privacy risk in RAG systems. The source code is available at https://anonymous.4open.science/r/RAGLeak-4B67.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-19T07:32:11Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yuchen Chen</name>
+    </author>
+    <author>
+      <name>Wei Cheng</name>
+    </author>
+    <author>
+      <name>Yuan Xiao</name>
+    </author>
+    <author>
+      <name>Junda He</name>
+    </author>
+    <author>
+      <name>Jieke Shi</name>
+    </author>
+    <author>
+      <name>PingPing OuYang</name>
+    </author>
+    <author>
+      <name>Quanjun Zhang</name>
+    </author>
+    <author>
+      <name>Chunrong Fang</name>
+    </author>
+    <author>
+      <name>David Lo</name>
+    </author>
+    <author>
+      <name>Zhenyu Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.06850v6</id>
+    <title>The Dark Side of LLMs: Agent-based Attack Vectors for System-level Compromise</title>
+    <updated>2026-05-09T07:47:24Z</updated>
+    <link href="https://arxiv.org/abs/2507.06850v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.06850v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rapid adoption of Large Language Model (LLM) agents and multi-agent systems enables remarkable capabilities in natural language processing and generation. However, these systems introduce security vulnerabilities that extend beyond traditional content generation to system-level compromises. This paper presents a comprehensive evaluation of the LLMs security used as reasoning engines within autonomous agents, highlighting how they can be exploited as attack vectors capable of achieving computer takeovers. We focus on how different attack surfaces and trust boundaries can be leveraged to orchestrate such takeovers. We demonstrate that adversaries can effectively coerce popular LLMs into autonomously installing and executing malware on victim machines. Our evaluation of 18 state-of-the-art LLMs reveals that 94.4% of models succumb to Direct Prompt Injection, and 83.3% are vulnerable to the more stealthy and evasive RAG Backdoor Attack. Notably, we tested trust boundaries within multi-agent systems, where LLM agents interact and influence each other, and we revealed that LLMs which successfully resist direct injection or RAG backdoor attacks will execute identical payloads when requested by peer agents. We found that 100.0% of tested LLMs can be compromised through Inter-Agent Trust Exploitation attacks, and that every model exhibits context-dependent security behaviors that create exploitable blind spots.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-09T13:54:58Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Matteo Lupinacci</name>
+    </author>
+    <author>
+      <name>Francesco Aurelio Pironti</name>
+    </author>
+    <author>
+      <name>Francesco Blefari</name>
+    </author>
+    <author>
+      <name>Francesco Romeo</name>
+    </author>
+    <author>
+      <name>Luigi Arena</name>
+    </author>
+    <author>
+      <name>Angelo Furfaro</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-032-35586-7_1</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-032-35586-7_1" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.19037v2</id>
+    <title>CL-Attack: Textual Backdoor Attacks via Cross-Lingual Triggers</title>
+    <updated>2025-03-31T04:48:28Z</updated>
+    <link href="https://arxiv.org/abs/2412.19037v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.19037v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoor attacks significantly compromise the security of large language models by triggering them to output specific and controlled content. Currently, triggers for textual backdoor attacks fall into two categories: fixed-token triggers and sentence-pattern triggers. However, the former are typically easy to identify and filter, while the latter, such as syntax and style, do not apply to all original samples and may lead to semantic shifts. In this paper, inspired by cross-lingual (CL) prompts of LLMs in real-world scenarios, we propose a higher-dimensional trigger method at the paragraph level, namely CL-attack. CL-attack injects the backdoor by using texts with specific structures that incorporate multiple languages, thereby offering greater stealthiness and universality compared to existing backdoor attack techniques. Extensive experiments on different tasks and model architectures demonstrate that CL-attack can achieve nearly 100% attack success rate with a low poisoning rate in both classification and generation tasks. We also empirically show that the CL-attack is more robust against current major defense methods compared to baseline backdoor attacks. Additionally, to mitigate CL-attack, we further develop a new defense called TranslateDefense, which can partially mitigate the impact of CL-attack.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-26T03:13:03Z</published>
+    <arxiv:comment>The paper has been accepted to AAAI 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Jingyi Zheng</name>
+    </author>
+    <author>
+      <name>Tianyi Hu</name>
+    </author>
+    <author>
+      <name>Tianshuo Cong</name>
+    </author>
+    <author>
+      <name>Xinlei He</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.14795v5</id>
+    <title>Watch Out for Your Guidance on Generation! Exploring Conditional Backdoor Attacks against Large Language Models</title>
+    <updated>2025-01-08T03:56:26Z</updated>
+    <link href="https://arxiv.org/abs/2404.14795v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.14795v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Mainstream backdoor attacks on large language models (LLMs) typically set a fixed trigger in the input instance and specific responses for triggered queries. However, the fixed trigger setting (e.g., unusual words) may be easily detected by human detection, limiting the effectiveness and practicality in real-world scenarios. To enhance the stealthiness of backdoor activation, we present a new poisoning paradigm against LLMs triggered by specifying generation conditions, which are commonly adopted strategies by users during model inference. The poisoned model performs normally for output under normal/other generation conditions, while becomes harmful for output under target generation conditions. To achieve this objective, we introduce BrieFool, an efficient attack framework. It leverages the characteristics of generation conditions by efficient instruction sampling and poisoning data generation, thereby influencing the behavior of LLMs under target conditions. Our attack can be generally divided into two types with different targets: Safety unalignment attack and Ability degradation attack. Our extensive experiments demonstrate that BrieFool is effective across safety domains and ability domains, achieving higher success rates than baseline methods, with 94.3 % on GPT-3.5-turbo</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-23T07:19:20Z</published>
+    <arxiv:comment>The paper has been accepted to AAAI 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Jiaming He</name>
+    </author>
+    <author>
+      <name>Wenbo Jiang</name>
+    </author>
+    <author>
+      <name>Guanyu Hou</name>
+    </author>
+    <author>
+      <name>Wenshu Fan</name>
+    </author>
+    <author>
+      <name>Rui Zhang</name>
+    </author>
+    <author>
+      <name>Hongwei Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.13775v2</id>
+    <title>BadApex: Backdoor Attack Based on Adaptive Optimization Mechanism of Black-box Large Language Models</title>
+    <updated>2025-04-21T03:12:50Z</updated>
+    <link href="https://arxiv.org/abs/2504.13775v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.13775v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Previous insertion-based and paraphrase-based backdoors have achieved great success in attack efficacy, but they ignore the text quality and semantic consistency between poisoned and clean texts. Although recent studies introduce LLMs to generate poisoned texts and improve the stealthiness, semantic consistency, and text quality, their hand-crafted prompts rely on expert experiences, facing significant challenges in prompt adaptability and attack performance after defenses. In this paper, we propose a novel backdoor attack based on adaptive optimization mechanism of black-box large language models (BadApex), which leverages a black-box LLM to generate poisoned text through a refined prompt. Specifically, an Adaptive Optimization Mechanism is designed to refine an initial prompt iteratively using the generation and modification agents. The generation agent generates the poisoned text based on the initial prompt. Then the modification agent evaluates the quality of the poisoned text and refines a new prompt. After several iterations of the above process, the refined prompt is used to generate poisoned texts through LLMs. We conduct extensive experiments on three dataset with six backdoor attacks and two defenses. Extensive experimental results demonstrate that BadApex significantly outperforms state-of-the-art attacks. It improves prompt adaptability, semantic consistency, and text quality. Furthermore, when two defense methods are applied, the average attack success rate (ASR) still up to 96.75%.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-18T16:22:41Z</published>
+    <arxiv:comment>16 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zhengxian Wu</name>
+    </author>
+    <author>
+      <name>Juan Wen</name>
+    </author>
+    <author>
+      <name>Wanli Peng</name>
+    </author>
+    <author>
+      <name>Ziwei Zhang</name>
+    </author>
+    <author>
+      <name>Yinghan Zhou</name>
+    </author>
+    <author>
+      <name>Yiming Xue</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.06840v2</id>
+    <title>MirageBackdoor: A Stealthy Attack that Induces Think-Well-Answer-Wrong Reasoning</title>
+    <updated>2026-04-12T09:36:15Z</updated>
+    <link href="https://arxiv.org/abs/2604.06840v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.06840v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While Chain-of-Thought (CoT) prompting has become a standard paradigm for eliciting complex reasoning capabilities in Large Language Models, it inadvertently exposes a new attack surface for backdoor attacks. Existing CoT backdoor attacks typically manipulate the intermediate reasoning steps to steer the model toward incorrect answers. However, these corrupted reasoning traces are readily detected by prevalent process-monitoring defenses. To address this limitation, we introduce MirageBackdoor(MirageBD), the first backdoor attack to achieve Think Well but Answer Wrong. By unlocking the model's post-output space alongside a tailored training procedure, MirageBD enables the triggered model to preserve clean CoTs while selectively steering the final answer toward a specific target, significantly enhancing the stealthiness of the attack. Experiments show that MirageBD generally achieves over 90% attack success rate across four datasets and five models with a poison ratio of only 5%. Moreover, even under rigorous evaluations such as trigger perturbations and CoT-based detection, MirageBD maintains robust performance and stealthiness, posing a critical challenge to existing safety guardrails.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-08T09:02:05Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yizhe Zeng</name>
+    </author>
+    <author>
+      <name>Wei Zhang</name>
+    </author>
+    <author>
+      <name>Yunpeng Li</name>
+    </author>
+    <author>
+      <name>Juxin Xiao</name>
+    </author>
+    <author>
+      <name>Xiao Wang</name>
+    </author>
+    <author>
+      <name>Yuling Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.08223v3</id>
+    <title>DNF: Dual-Layer Nested Fingerprinting for Large Language Model Intellectual Property Protection</title>
+    <updated>2026-01-21T05:03:08Z</updated>
+    <link href="https://arxiv.org/abs/2601.08223v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.08223v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rapid growth of large language models raises pressing concerns about intellectual property protection under black-box deployment. Existing backdoor-based fingerprints either rely on rare tokens -- leading to high-perplexity inputs susceptible to filtering -- or use fixed trigger-response mappings that are brittle to leakage and post-hoc adaptation. We propose \textsc{Dual-Layer Nested Fingerprinting} (DNF), a black-box method that embeds a hierarchical backdoor by coupling domain-specific stylistic cues with implicit semantic triggers. Across Mistral-7B, LLaMA-3-8B-Instruct, and Falcon3-7B-Instruct, DNF achieves perfect fingerprint activation while preserving downstream utility. Compared with existing methods, it uses lower-perplexity triggers, remains undetectable under fingerprint detection attacks, and is relatively robust to incremental fine-tuning and model merging. These results position DNF as a practical, stealthy, and resilient solution for LLM ownership verification and intellectual property protection.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-13T05:05:37Z</published>
+    <arxiv:comment>Accepted by ICASSP2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Zhenhua Xu</name>
+    </author>
+    <author>
+      <name>Yiran Zhao</name>
+    </author>
+    <author>
+      <name>Mengting Zhong</name>
+    </author>
+    <author>
+      <name>Dezhang Kong</name>
+    </author>
+    <author>
+      <name>Changting Lin</name>
+    </author>
+    <author>
+      <name>Tong Qiao</name>
+    </author>
+    <author>
+      <name>Meng Han</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.12575v2</id>
+    <title>DemonAgent: Dynamically Encrypted Multi-Backdoor Implantation Attack on LLM-based Agent</title>
+    <updated>2025-10-13T05:52:43Z</updated>
+    <link href="https://arxiv.org/abs/2502.12575v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.12575v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As LLM-based agents become increasingly prevalent, backdoors can be implanted into agents through user queries or environment feedback, raising critical concerns regarding safety vulnerabilities. However, backdoor attacks are typically detectable by safety audits that analyze the reasoning process of agents. To this end, we propose a novel backdoor implantation strategy called \textbf{Dynamically Encrypted Multi-Backdoor Implantation Attack}. Specifically, we introduce dynamic encryption, which maps the backdoor into benign content, effectively circumventing safety audits. To enhance stealthiness, we further decompose the backdoor into multiple sub-backdoor fragments. Based on these advancements, backdoors are allowed to bypass safety audits significantly. Additionally, we present AgentBackdoorEval, a dataset designed for the comprehensive evaluation of agent backdoor attacks. Experimental results across multiple datasets demonstrate that our method achieves an attack success rate nearing 100\% while maintaining a detection rate of 0\%, illustrating its effectiveness in evading safety audits. Our findings highlight the limitations of existing safety mechanisms in detecting advanced attacks, underscoring the urgent need for more robust defenses against backdoor threats. Code and data are available at https://github.com/whfeLingYu/DemonAgent.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-18T06:26:15Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Pengyu Zhu</name>
+    </author>
+    <author>
+      <name>Zhenhong Zhou</name>
+    </author>
+    <author>
+      <name>Yuanhe Zhang</name>
+    </author>
+    <author>
+      <name>Shilinlu Yan</name>
+    </author>
+    <author>
+      <name>Kun Wang</name>
+    </author>
+    <author>
+      <name>Sen Su</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.14418v3</id>
+    <title>Hidden Ghost Hand: Unveiling Backdoor Vulnerabilities in MLLM-Powered Mobile GUI Agents</title>
+    <updated>2026-06-15T06:42:51Z</updated>
+    <link href="https://arxiv.org/abs/2505.14418v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.14418v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Graphical user interface (GUI) agents powered by multimodal large language models (MLLMs) have shown greater promise for human-interaction. However, due to the high fine-tuning cost, users often rely on open-source GUI agents or APIs offered by AI providers, which introduces a critical but underexplored supply chain threat: backdoor attacks. In this work, we first unveil that MLLM-powered GUI agents naturally expose multiple interaction-level triggers, such as historical steps, environment states, and task progress. Based on this observation, we introduce AgentGhost, an effective and stealthy framework for red-teaming backdoor attacks. Specifically, we first construct composite triggers by combining goal and interaction levels, allowing GUI agents to unintentionally activate backdoors while ensuring task utility. Then, we formulate backdoor injection as a Min-Max optimization problem that uses supervised contrastive learning to maximize the feature difference across sample classes at the representation space, improving flexibility of the backdoor. Meanwhile, it adopts supervised fine-tuning to minimize the discrepancy between backdoor and clean behavior generation, enhancing effectiveness and utility. Extensive evaluations of various agent models in two established mobile benchmarks show that AgentGhost is effective and generic, with attack accuracy that reaches 99.7\% on three attack objectives, and shows stealthiness with only 1\% utility degradation. Furthermore, we tailor a defense method against AgentGhost that reduces the attack accuracy to 22.1\%. Our code is available at \texttt{anonymous}.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-20T14:29:18Z</published>
+    <arxiv:comment>EMNLP-Findings 2025 (Correcting model settings)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Pengzhou Cheng</name>
+    </author>
+    <author>
+      <name>Haowen Hu</name>
+    </author>
+    <author>
+      <name>Zheng Wu</name>
+    </author>
+    <author>
+      <name>Zongru Wu</name>
+    </author>
+    <author>
+      <name>Tianjie Ju</name>
+    </author>
+    <author>
+      <name>Zhuosheng Zhang</name>
+    </author>
+    <author>
+      <name>Gongshen Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.12359v1</id>
+    <title>Compiling Activation Steering into Weights via Null-Space Constraints for Stealthy Backdoors</title>
+    <updated>2026-04-14T06:48:33Z</updated>
+    <link href="https://arxiv.org/abs/2604.12359v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.12359v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Safety-aligned large language models (LLMs) are increasingly deployed in real-world pipelines, yet this deployment also enlarges the supply-chain attack surface: adversaries can distribute backdoored checkpoints that behave normally under standard evaluation but jailbreak when a hidden trigger is present. Recent post-hoc weight-editing methods offer an efficient approach to injecting such backdoors by directly modifying model weights to map a trigger to an attacker-specified response. However, existing methods typically optimize a token-level mapping that forces an affirmative prefix (e.g., ``Sure''), which does not guarantee sustained harmful output -- the model may begin with apparent agreement yet revert to safety-aligned refusal within a few decoding steps. We address this reliability gap by shifting the backdoor objective from surface tokens to internal representations. We extract a steering vector that captures the difference between compliant and refusal behaviors, and compile it into a persistent weight modification that activates only when the trigger is present. To preserve stealthiness and benign utility, we impose a null-space constraint so that the injected edit remains dormant on clean inputs. The method is efficient, requiring only a small set of examples and admitting a closed-form solution. Across multiple safety-aligned LLMs and jailbreak benchmarks, our method achieves high triggered attack success while maintaining non-triggered safety and general utility.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-14T06:48:33Z</published>
+    <arxiv:comment>ACL 2026 Main Conference</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Rui Yin</name>
+    </author>
+    <author>
+      <name>Tianxu Han</name>
+    </author>
+    <author>
+      <name>Naen Xu</name>
+    </author>
+    <author>
+      <name>Changjiang Li</name>
+    </author>
+    <author>
+      <name>Ping He</name>
+    </author>
+    <author>
+      <name>Chunyi Zhou</name>
+    </author>
+    <author>
+      <name>Jun Wang</name>
+    </author>
+    <author>
+      <name>Zhihui Fu</name>
+    </author>
+    <author>
+      <name>Tianyu Du</name>
+    </author>
+    <author>
+      <name>Jinbao Li</name>
+    </author>
+    <author>
+      <name>Shouling Ji</name>
+    </author>
+  </entry>
+</feed>

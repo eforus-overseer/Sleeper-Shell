@@ -1,0 +1,617 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/bJiV/sdCPq08A2eG23qoSinaiaw</id>
+  <title>arXiv Query: search_query=abs:"backdoor detection" AND abs:"language model"&amp;id_list=&amp;start=0&amp;max_results=40</title>
+  <updated>2026-12-20T22:29:23Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22backdoor+detection%22+AND+abs:%22language+model%22&amp;start=0&amp;max_results=40&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>40</opensearch:itemsPerPage>
+  <opensearch:totalResults>20</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2308.13904v2</id>
+    <title>LMSanitator: Defending Prompt-Tuning Against Task-Agnostic Backdoors</title>
+    <updated>2023-10-14T15:07:37Z</updated>
+    <link href="https://arxiv.org/abs/2308.13904v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.13904v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prompt-tuning has emerged as an attractive paradigm for deploying large-scale language models due to its strong downstream task performance and efficient multitask serving ability. Despite its wide adoption, we empirically show that prompt-tuning is vulnerable to downstream task-agnostic backdoors, which reside in the pretrained models and can affect arbitrary downstream tasks. The state-of-the-art backdoor detection approaches cannot defend against task-agnostic backdoors since they hardly converge in reversing the backdoor triggers. To address this issue, we propose LMSanitator, a novel approach for detecting and removing task-agnostic backdoors on Transformer models. Instead of directly inverting the triggers, LMSanitator aims to invert the predefined attack vectors (pretrained models' output when the input is embedded with triggers) of the task-agnostic backdoors, which achieves much better convergence performance and backdoor detection accuracy. LMSanitator further leverages prompt-tuning's property of freezing the pretrained model to perform accurate and fast output monitoring and input purging during the inference phase. Extensive experiments on multiple language models and NLP tasks illustrate the effectiveness of LMSanitator. For instance, LMSanitator achieves 92.8% backdoor detection accuracy on 960 models and decreases the attack success rate to less than 1% in most scenarios.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-26T15:21:47Z</published>
+    <arxiv:comment>To Appear in the Network and Distributed System Security (NDSS) Symposium 2024, 26 February - 1 March 2024, San Diego, CA, USA; typos corrected</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Chengkun Wei</name>
+    </author>
+    <author>
+      <name>Wenlong Meng</name>
+    </author>
+    <author>
+      <name>Zhikun Zhang</name>
+    </author>
+    <author>
+      <name>Min Chen</name>
+    </author>
+    <author>
+      <name>Minghu Zhao</name>
+    </author>
+    <author>
+      <name>Wenjing Fang</name>
+    </author>
+    <author>
+      <name>Lei Wang</name>
+    </author>
+    <author>
+      <name>Zihui Zhang</name>
+    </author>
+    <author>
+      <name>Wenzhi Chen</name>
+    </author>
+    <arxiv:doi>10.14722/ndss.2024.23238</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.14722/ndss.2024.23238" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.19868v2</id>
+    <title>HalluProbe: Exploiting VLM Hallucinations for Backdoor Detection</title>
+    <updated>2026-12-14T11:40:20Z</updated>
+    <link href="https://arxiv.org/abs/2611.19868v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.19868v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vision-Language Models (VLMs) are vulnerable to backdoor attacks introduced through data poisoning, making effective backdoor detection a critical security challenge. In this paper, we uncover a novel connection between VLM hallucinations and backdoor behaviors and exploit this connection for backdoor detection. Our key insight is that poisoned training data induces strong language priors toward the backdoor target token, while such priors are also a major source of hallucinations. This suggests that enhancing hallucinations can expose hidden backdoor-related priors. Specifically, backdoored VLMs tend to hallucinate backdoor target tokens more frequently across diverse inputs, while the hallucinated tokens of clean VLMs are largely random and exhibit no stable target-specific bias. Based on this observation, we propose HalluProbe, which enhances hallucinations during output decoding and measures the distributional consistency of hallucinated tokens to identify backdoored VLMs. We evaluate HalluProbe against six representative VLM backdoor attacks across three models. Experimental results demonstrate that HalluProbe can effectively detect backdoored VLMs with an accuracy exceeding 90%, outperforming existing backdoor detection methods. Our code is available at https://github.com/Loong-qin/HalluProbe.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-15T08:16:28Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Ji Guo</name>
+    </author>
+    <author>
+      <name>Xiaolong Qin</name>
+    </author>
+    <author>
+      <name>Jin Jiang</name>
+    </author>
+    <author>
+      <name>Yijing Liu</name>
+    </author>
+    <author>
+      <name>Pei Ke</name>
+    </author>
+    <author>
+      <name>Aiguo Chen</name>
+    </author>
+    <author>
+      <name>Wenbo Jiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.15269v3</id>
+    <title>Test-Time Multimodal Backdoor Detection by Contrastive Prompting</title>
+    <updated>2025-09-22T12:42:30Z</updated>
+    <link href="https://arxiv.org/abs/2405.15269v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.15269v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While multimodal contrastive learning methods (e.g., CLIP) can achieve impressive zero-shot classification performance, recent research has revealed that these methods are vulnerable to backdoor attacks. To defend against backdoor attacks on CLIP, existing defense methods focus on either the pre-training stage or the fine-tuning stage, which would unfortunately cause high computational costs due to numerous parameter updates and are not applicable in black-box settings. In this paper, we provide the first attempt at a computationally efficient backdoor detection method to defend against backdoored CLIP in the \emph{inference} stage. We empirically find that the visual representations of backdoored images are \emph{insensitive} to \emph{benign} and \emph{malignant} changes in class description texts. Motivated by this observation, we propose BDetCLIP, a novel test-time backdoor detection method based on contrastive prompting. Specifically, we first prompt a language model (e.g., GPT-4) to produce class-related description texts (benign) and class-perturbed random texts (malignant) by specially designed instructions. Then, the distribution difference in cosine similarity between images and the two types of class description texts can be used as the criterion to detect backdoor samples. Extensive experiments validate that our proposed BDetCLIP is superior to state-of-the-art backdoor detection methods, in terms of both effectiveness and efficiency. Our codes are publicly available at: https://github.com/Purshow/BDetCLIP.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-24T06:52:54Z</published>
+    <arxiv:comment>Accepted to ICML2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yuwei Niu</name>
+    </author>
+    <author>
+      <name>Shuo He</name>
+    </author>
+    <author>
+      <name>Qi Wei</name>
+    </author>
+    <author>
+      <name>Zongyu Wu</name>
+    </author>
+    <author>
+      <name>Feng Liu</name>
+    </author>
+    <author>
+      <name>Lei Feng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.00399v2</id>
+    <title>Rethinking Backdoor Detection Evaluation for Language Models</title>
+    <updated>2025-09-21T06:37:27Z</updated>
+    <link href="https://arxiv.org/abs/2409.00399v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.00399v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoor attacks, in which a model behaves maliciously when given an attacker-specified trigger, pose a major security risk for practitioners who depend on publicly released language models. As a countermeasure, backdoor detection methods aim to detect whether a released model contains a backdoor. While existing backdoor detection methods have high accuracy in detecting backdoored models on standard benchmarks, it is unclear whether they can robustly identify backdoors in the wild. In this paper, we examine the robustness of backdoor detectors by manipulating different factors during backdoor planting. We find that the success of existing methods based on trigger inversion or meta classifiers highly depends on how intensely the model is trained on poisoned data. Specifically, backdoors planted with more aggressive or more conservative training are significantly more difficult to detect than the default ones. Our results highlight a lack of robustness of existing backdoor detectors and the limitations in current benchmark construction.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-31T09:19:39Z</published>
+    <arxiv:comment>Accepted to EMNLP 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Jun Yan</name>
+    </author>
+    <author>
+      <name>Wenjie Jacky Mo</name>
+    </author>
+    <author>
+      <name>Xiang Ren</name>
+    </author>
+    <author>
+      <name>Robin Jia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.13789v1</id>
+    <title>Uncovering and Aligning Anomalous Attention Heads to Defend Against NLP Backdoor Attacks</title>
+    <updated>2025-11-16T15:26:50Z</updated>
+    <link href="https://arxiv.org/abs/2511.13789v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.13789v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoor attacks pose a serious threat to the security of large language models (LLMs), causing them to exhibit anomalous behavior under specific trigger conditions. The design of backdoor triggers has evolved from fixed triggers to dynamic or implicit triggers. This increased flexibility in trigger design makes it challenging for defenders to identify their specific forms accurately. Most existing backdoor defense methods are limited to specific types of triggers or rely on an additional clean model for support. To address this issue, we propose a backdoor detection method based on attention similarity, enabling backdoor detection without prior knowledge of the trigger. Our study reveals that models subjected to backdoor attacks exhibit unusually high similarity among attention heads when exposed to triggers. Based on this observation, we propose an attention safety alignment approach combined with head-wise fine-tuning to rectify potentially contaminated attention heads, thereby effectively mitigating the impact of backdoor attacks. Extensive experimental results demonstrate that our method significantly reduces the success rate of backdoor attacks while preserving the model's performance on downstream tasks.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-16T15:26:50Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>"Proceedings of the 40th AAAI Conference on Artificial Intelligence (AAAI 2026)</arxiv:journal_ref>
+    <author>
+      <name>Haotian Jin</name>
+    </author>
+    <author>
+      <name>Yang Li</name>
+    </author>
+    <author>
+      <name>Haihui Fan</name>
+    </author>
+    <author>
+      <name>Lin Shen</name>
+    </author>
+    <author>
+      <name>Xiangfang Li</name>
+    </author>
+    <author>
+      <name>Bo Li</name>
+    </author>
+    <arxiv:doi>10.1609/aaai.v40i44.41080</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1609/aaai.v40i44.41080" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.13992v2</id>
+    <title>Optimizing Spectral Signature in Code Backdoor Detection</title>
+    <updated>2026-10-27T17:45:08Z</updated>
+    <link href="https://arxiv.org/abs/2510.13992v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.13992v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As Large Language Models (LLMs) are increasingly integrated into software development workflows, they also become prime targets for adversarial attacks. Among these, backdoor attacks are a significant threat, allowing attackers to manipulate model outputs through hidden triggers embedded in training data. Detecting such backdoors remains a challenge, and one promising approach is the use of Spectral Signature defense methods that identify poisoned data by analyzing feature representations through eigenvectors. While some prior works have explored Spectral Signatures for backdoor detection in neural networks, recent studies suggest that these methods may not be optimally effective for code models. In this paper, we revisit the applicability of Spectral Signature-based defenses in the context of backdoor attacks on code models. We systematically evaluate their effectiveness under various attack scenarios and defense configurations, analyzing their strengths and limitations. We found that the widely used setting of Spectral Signature in code backdoor detection is often suboptimal. Hence, we explored the impact of different settings of the key factors. We discovered a new proxy metric that can more accurately estimate the actual performance of Spectral Signature without model retraining after the defense. Our findings contribute to a deeper understanding of the configurations of Spectral Signature defenses in securing code models and offer insights into potential improvements for future research.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-15T18:18:08Z</published>
+    <arxiv:comment>Accepted at the IEEE International Conference on Software Maintenance and Evolution (ICSME 2026). 12 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Quoc Hung Le</name>
+    </author>
+    <author>
+      <name>Thanh Le-Cong</name>
+    </author>
+    <author>
+      <name>Bach Le</name>
+    </author>
+    <author>
+      <name>Bowen Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.17453v2</id>
+    <title>PEFTGuard: Detecting Backdoor Attacks Against Parameter-Efficient Fine-Tuning</title>
+    <updated>2025-06-10T18:07:34Z</updated>
+    <link href="https://arxiv.org/abs/2411.17453v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.17453v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fine-tuning is an essential process to improve the performance of Large Language Models (LLMs) in specific domains, with Parameter-Efficient Fine-Tuning (PEFT) gaining popularity due to its capacity to reduce computational demands through the integration of low-rank adapters. These lightweight adapters, such as LoRA, can be shared and utilized on open-source platforms. However, adversaries could exploit this mechanism to inject backdoors into these adapters, resulting in malicious behaviors like incorrect or harmful outputs, which pose serious security risks to the community. Unfortunately, few current efforts concentrate on analyzing the backdoor patterns or detecting the backdoors in the adapters. To fill this gap, we first construct and release PADBench, a comprehensive benchmark that contains 13,300 benign and backdoored adapters fine-tuned with various datasets, attack strategies, PEFT methods, and LLMs. Moreover, we propose PEFTGuard, the first backdoor detection framework against PEFT-based adapters. Extensive evaluation upon PADBench shows that PEFTGuard outperforms existing detection methods, achieving nearly perfect detection accuracy (100%) in most cases. Notably, PEFTGuard exhibits zero-shot transferability on three aspects, including different attacks, PEFT methods, and adapter ranks. In addition, we consider various adaptive attacks to demonstrate the high robustness of PEFTGuard. We further explore several possible backdoor mitigation defenses, finding fine-mixing to be the most effective method. We envision that our benchmark and method can shed light on future LLM backdoor detection research.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-26T14:12:09Z</published>
+    <arxiv:comment>21 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>2025 IEEE Symposium on Security and Privacy (SP)</arxiv:journal_ref>
+    <author>
+      <name>Zhen Sun</name>
+    </author>
+    <author>
+      <name>Tianshuo Cong</name>
+    </author>
+    <author>
+      <name>Yule Liu</name>
+    </author>
+    <author>
+      <name>Chenhao Lin</name>
+    </author>
+    <author>
+      <name>Xinlei He</name>
+    </author>
+    <author>
+      <name>Rongmao Chen</name>
+    </author>
+    <author>
+      <name>Xingshuo Han</name>
+    </author>
+    <author>
+      <name>Xinyi Huang</name>
+    </author>
+    <arxiv:doi>10.1109/SP61157.2025.00161</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/SP61157.2025.00161" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.14701v1</id>
+    <title>Towards Merging-conditional Backdoor Unalignment against Large Language Models</title>
+    <updated>2026-10-10T08:19:29Z</updated>
+    <link href="https://arxiv.org/abs/2610.14701v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.14701v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Model merging has become widely adopted for enhancing the task-specific performance of Large Language Models (LLMs) without additional training. While the specialized model from third-party platforms may undergo safety audits (e.g., backdoor detection), we reveal a novel and critical threat: One-sided Merging-Conditional Backdoor (OMCB). OMCB remains dormant and undetectable within one standalone model but activates upon merging, triggering safety unalignment. We first theoretically analyze the existence and geometric location of OMCB, revealing that the parameter shift crossing safety decision boundaries is the main cause of backdoor activation. Building upon this insight, we propose SMOKE, a meta-learning-based attack framework. SMOKE implants OMCB via a bi-level optimization strategy: the inner loop synthesizes surrogate meta-vectors through random low-rank initialization and finite-step maximization, while the outer loop optimizes the target model by simulating the merging process. Furthermore, preliminary analysis shows that the injected OMCB has bounded generalization loss under unknown merging configurations. Extensive experiments across diverse model architectures and merging techniques validate the effectiveness of SMOKE and its resistance to existing backdoor detections, highlighting a significant yet previously overlooked vulnerability in the model merging paradigm.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-10T08:19:29Z</published>
+    <arxiv:comment>31 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yukun Chen</name>
+    </author>
+    <author>
+      <name>Yidou Chen</name>
+    </author>
+    <author>
+      <name>Yiming Li</name>
+    </author>
+    <author>
+      <name>Xinyu Zhang</name>
+    </author>
+    <author>
+      <name>Baosong Yang</name>
+    </author>
+    <author>
+      <name>Hongwei Yao</name>
+    </author>
+    <author>
+      <name>Zhan Qin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.15711v1</id>
+    <title>EntropyScan: Towards Model-level Backdoor Detection in LVLMs via Visual Attention Entropy</title>
+    <updated>2026-05-15T08:01:32Z</updated>
+    <link href="https://arxiv.org/abs/2605.15711v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.15711v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Vision-Language Models (LVLMs) have demonstrated remarkable capabilities across various tasks, yet they remain vulnerable to backdoor attacks. Existing defense methods predominantly focus on sample-level defense, which relies on the knowledge of training data or triggers. However, identifying whether a given model is backdoored remains a critical but unexplored task. To fill this gap, we propose EntropyScan, a lightweight and trigger-agnostic method for model-level backdoor detection in LVLMs. We first observe that backdoor injection disrupts the cross-modal alignment, resulting in pronounced structural anomalies in visual attention allocation on benign samples. Based on this insight, EntropyScan detects the backdoor models by quantifying such attention deviations. Specifically, it extracts visual attention distributions from the initial layers of the Large Language Model (LLM) and applies Tsallis entropy to capture these structural distortions. By employing a reference-anchored Z-score normalization on a small set of benign samples, it effectively identifies the backdoored model. Extensive experiments across two LVLMs architectures and three advanced attack scenarios show that EntropyScan achieves an F1 score of 98.5% in average and an AUC of 96.6%. Our code will be publicly available soon.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-15T08:01:32Z</published>
+    <arxiv:comment>20 pages, 6 figures, 8tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Xuanyu Ge</name>
+    </author>
+    <author>
+      <name>Zhongqi Wang</name>
+    </author>
+    <author>
+      <name>Jie Zhang</name>
+    </author>
+    <author>
+      <name>Shiguang Shan</name>
+    </author>
+    <author>
+      <name>Xilin Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.01647v2</id>
+    <title>DUP: Detection-guided Unlearning for Backdoor Purification in Language Models</title>
+    <updated>2026-11-04T12:18:22Z</updated>
+    <link href="https://arxiv.org/abs/2508.01647v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.01647v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As backdoor attacks become more stealthy and robust, they reveal critical weaknesses in current defense strategies: detection methods often rely on coarse-grained feature statistics, and purification methods typically require full retraining or additional clean models. To address these challenges, we propose DUP (Detection-guided Unlearning for Purification), a unified framework that integrates backdoor detection with unlearning-based purification. The detector captures feature-level anomalies by jointly leveraging class-agnostic distances and inter-layer transitions. These deviations are integrated through a weighted scheme to identify poisoned inputs, enabling more fine-grained analysis. Based on the detection results, we purify the model through a parameter-efficient unlearning mechanism that avoids full retraining and does not require any external clean model. Specifically, we innovatively repurpose knowledge distillation to guide the student model toward increasing its output divergence from the teacher on detected poisoned samples, effectively forcing it to unlearn the backdoor behavior. Extensive experiments across diverse attack methods and language model architectures demonstrate that DUP achieves superior defense performance in detection accuracy and purification efficacy. Our code is available at https://github.com/ManHu2025/DUP.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-03T08:12:21Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Man Hu</name>
+    </author>
+    <author>
+      <name>Yahui Ding</name>
+    </author>
+    <author>
+      <name>Yatao Yang</name>
+    </author>
+    <author>
+      <name>Liangyu Chen</name>
+    </author>
+    <author>
+      <name>Yanhao Jia</name>
+    </author>
+    <author>
+      <name>Shuai Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.18290v3</id>
+    <title>Stealthy Backdoor Attack in Self-Supervised Learning Vision Encoders for Large Vision Language Models</title>
+    <updated>2025-03-26T06:37:46Z</updated>
+    <link href="https://arxiv.org/abs/2502.18290v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.18290v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Self-supervised learning (SSL) vision encoders learn high-quality image representations and thus have become a vital part of developing vision modality of large vision language models (LVLMs). Due to the high cost of training such encoders, pre-trained encoders are widely shared and deployed into many LVLMs, which are security-critical or bear societal significance. Under this practical scenario, we reveal a new backdoor threat that significant visual hallucinations can be induced into these LVLMs by merely compromising vision encoders. Because of the sharing and reuse of these encoders, many downstream LVLMs may inherit backdoor behaviors from encoders, leading to widespread backdoors. In this work, we propose BadVision, the first method to exploit this vulnerability in SSL vision encoders for LVLMs with novel trigger optimization and backdoor learning techniques. We evaluate BadVision on two types of SSL encoders and LVLMs across eight benchmarks. We show that BadVision effectively drives the LVLMs to attacker-chosen hallucination with over 99% attack success rate, causing a 77.6% relative visual understanding error while maintaining the stealthiness. SoTA backdoor detection methods cannot detect our attack effectively.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-25T15:28:41Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Zhaoyi Liu</name>
+    </author>
+    <author>
+      <name>Huan Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.26574v3</id>
+    <title>GradSentry: Gradient Spectral Entropy for Backdoor Sample Filtering in Large Language Model Fine-Tuning</title>
+    <updated>2026-08-31T16:30:19Z</updated>
+    <link href="https://arxiv.org/abs/2605.26574v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.26574v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fine-tuning Large Language Models with untrusted data exposes models to backdoor attacks, where poisoned samples cause targeted misbehavior. Existing sample-filtering defenses rely on clustering, which requires sufficient data and can fail at extreme poison ratios. We propose GradSentry({Grad}ient {Sentry}), a backdoor sample filtering method based on the spectral entropy of per-sample gradients. Our key finding is that poisoned samples produce gradients with higher spectral entropy compared to clean samples. GradSentry captures output-altering backdoor signatures using per-sample gradient spectra, avoiding pairwise sample comparisons and clustering during feature construction. Importantly, our method is training-agnostic: it works for both parameter-efficient fine-tuning methods like LoRA and full-parameter tuning, as the gradient analysis operates independently of which parameters are being updated during training. GradSentry requires no clustering, operates effectively across all poison ratios (1%--90%), and introduces minimal computational overhead (20--50ms per sample for a 7B model). Evaluation on four QA datasets and four attack types demonstrates the effectiveness of spectral entropy for backdoor detection.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-26T05:48:01Z</published>
+    <arxiv:comment>Accepted as EMNLP 2026 Main</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Haodong Zhao</name>
+    </author>
+    <author>
+      <name>Tianyi Xu</name>
+    </author>
+    <author>
+      <name>Tianhang Zhao</name>
+    </author>
+    <author>
+      <name>Zhuosheng Zhang</name>
+    </author>
+    <author>
+      <name>Gongshen Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.15992v1</id>
+    <title>Detecting Sleeper Agents in Large Language Models via Semantic Drift Analysis</title>
+    <updated>2025-11-20T02:42:41Z</updated>
+    <link href="https://arxiv.org/abs/2511.15992v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.15992v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) can be backdoored to exhibit malicious behavior under specific deployment conditions while appearing safe during training a phenomenon known as "sleeper agents." Recent work by Hubinger et al. demonstrated that these backdoors persist through safety training, yet no practical detection methods exist. We present a novel dual-method detection system combining semantic drift analysis with canary baseline comparison to identify backdoored LLMs in real-time. Our approach uses Sentence-BERT embeddings to measure semantic deviation from safe baselines, complemented by injected canary questions that monitor response consistency. Evaluated on the official Cadenza-Labs dolphin-llama3-8B sleeper agent model, our system achieves 92.5% accuracy with 100% precision (zero false positives) and 85% recall. The combined detection method operates in real-time (&lt;1s per query), requires no model modification, and provides the first practical solution to LLM backdoor detection. Our work addresses a critical security gap in AI deployment and demonstrates that embedding-based detection can effectively identify deceptive model behavior without sacrificing deployment efficiency.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-20T02:42:41Z</published>
+    <arxiv:comment>7 pages, 3 figures, 1 table</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Shahin Zanbaghi</name>
+    </author>
+    <author>
+      <name>Ryan Rostampour</name>
+    </author>
+    <author>
+      <name>Farhan Abid</name>
+    </author>
+    <author>
+      <name>Salim Al Jarmakani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.23082v1</id>
+    <title>SpillScan: Black-Box Detection and Functional Reconstruction of Natural-Language Backdoor Triggers in LLMs</title>
+    <updated>2026-12-13T15:04:04Z</updated>
+    <link href="https://arxiv.org/abs/2612.23082v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.23082v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) are vulnerable to backdoor attacks that associate hidden triggers with attacker-specified behavior. Existing backdoor scanning and trigger inversion methods often require model internals, known targets, or exhaustive search over a vast discrete trigger space, limiting their applicability to API-only LLMs. Prior work has observed that natural-language triggers may remain effective under semantic variations, but this semantic spillover has not been systematically studied or exploited for black-box scanning. We systematically evaluate spillover across model architectures, trigger types, semantic relations, and target behaviors, showing that semantically related expressions can induce functionally consistent backdoor behavior. We hence develop SpillScan, a black-box framework for backdoor detection and trigger reconstruction. Rather than searching for exact trigger strings, SpillScan scans semantic neighborhoods and identifies candidates that induce coherent deviations across benign prompts relative to semantically distant controls. It then expands suspicious regions to reconstruct multi-token triggers or functionally equivalent expressions. Evaluations on 6 LLMs with 4 architectures across 2 attack settings show that SpillScan performs well in detection and reconstruction while substantially reducing query cost relative to exhaustive trigger search.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-13T15:04:04Z</published>
+    <arxiv:comment>Accepted to AAAI 2027. 23 pages, 7 figures, 22 tables. Code: https://github.com/WaveAsh/SpillScan</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yichen Liu</name>
+    </author>
+    <author>
+      <name>Jinqian Jiang</name>
+    </author>
+    <author>
+      <name>Yang Luo</name>
+    </author>
+    <author>
+      <name>Qingni Shen</name>
+    </author>
+    <author>
+      <name>Zhixuan Huang</name>
+    </author>
+    <author>
+      <name>Zhonghai Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.06899v2</id>
+    <title>Patronus: Identifying and Mitigating Transferable Backdoors in Pre-trained Language Models</title>
+    <updated>2026-06-18T07:18:15Z</updated>
+    <link href="https://arxiv.org/abs/2512.06899v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.06899v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The ``Pre-train, then fine-tune'' paradigm has revolutionized Natural Language Processing (NLP). In this context, transferable backdoors pose a severe threat to the Pre-trained Language Models (PLMs) supply chain, yet defensive research remains nascent, primarily relying on detecting anomalies in the output feature space. We identify a critical flaw that fine-tuning on downstream tasks inevitably modifies model parameters, shifting the output distribution and rendering pre-computed defense ineffective. To address this, we propose Patronus, a novel defense framework that shifts the defensive focus from output features to input-side invariance, exploiting the fact that adversarial triggers remain constant even as model weights change. To overcome the convergence challenges of discrete text optimization, Patronus introduces a multi-trigger contrastive search algorithm that effectively bridges gradient-based optimization with contrastive learning objectives. Furthermore, we employ a dual-stage mitigation strategy combining real-time input monitoring with model purification via adversarial training. Extensive experiments across 15 PLMs and nine tasks demonstrate that Patronus achieves $\geq98.3\%$ backdoor detection recall and reduces attack success rates to clean settings, significantly outperforming all state-of-the-art baselines in all settings. Code is available at https://github.com/zth855/Patronus.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-07T15:51:56Z</published>
+    <arxiv:comment>Work in progress</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Tianhang Zhao</name>
+    </author>
+    <author>
+      <name>Haodong Zhao</name>
+    </author>
+    <author>
+      <name>Wei Du</name>
+    </author>
+    <author>
+      <name>Pengzhou Cheng</name>
+    </author>
+    <author>
+      <name>Junxian Li</name>
+    </author>
+    <author>
+      <name>Sufeng Duan</name>
+    </author>
+    <author>
+      <name>Haojin Zhu</name>
+    </author>
+    <author>
+      <name>Gongshen Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.16872v2</id>
+    <title>Lie Detector: Unified Backdoor Detection via Cross-Examination Framework</title>
+    <updated>2025-04-01T08:56:20Z</updated>
+    <link href="https://arxiv.org/abs/2503.16872v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.16872v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Institutions with limited data and computing resources often outsource model training to third-party providers in a semi-honest setting, assuming adherence to prescribed training protocols with pre-defined learning paradigm (e.g., supervised or semi-supervised learning). However, this practice can introduce severe security risks, as adversaries may poison the training data to embed backdoors into the resulting model. Existing detection approaches predominantly rely on statistical analyses, which often fail to maintain universally accurate detection accuracy across different learning paradigms. To address this challenge, we propose a unified backdoor detection framework in the semi-honest setting that exploits cross-examination of model inconsistencies between two independent service providers. Specifically, we integrate central kernel alignment to enable robust feature similarity measurements across different model architectures and learning paradigms, thereby facilitating precise recovery and identification of backdoor triggers. We further introduce backdoor fine-tuning sensitivity analysis to distinguish backdoor triggers from adversarial perturbations, substantially reducing false positives. Extensive experiments demonstrate that our method achieves superior detection performance, improving accuracy by 5.4%, 1.6%, and 11.9% over SoTA baselines across supervised, semi-supervised, and autoregressive learning tasks, respectively. Notably, it is the first to effectively detect backdoors in multimodal large language models, further highlighting its broad applicability and advancing secure deep learning.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-21T06:12:06Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Xuan Wang</name>
+    </author>
+    <author>
+      <name>Siyuan Liang</name>
+    </author>
+    <author>
+      <name>Dongping Liao</name>
+    </author>
+    <author>
+      <name>Han Fang</name>
+    </author>
+    <author>
+      <name>Aishan Liu</name>
+    </author>
+    <author>
+      <name>Xiaochun Cao</name>
+    </author>
+    <author>
+      <name>Yu-liang Lu</name>
+    </author>
+    <author>
+      <name>Ee-Chien Chang</name>
+    </author>
+    <author>
+      <name>Xitong Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.12529v1</id>
+    <title>BackFlush: Knowledge-Free Backdoor Detection and Elimination with Watermark Preservation in Large Language Models</title>
+    <updated>2026-04-15T10:56:08Z</updated>
+    <link href="https://arxiv.org/abs/2605.12529v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.12529v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In recent trends, one can observe Large Language Models (LLMs) are exposed to backdoor attacks where vicious triggers added during training or model editing to elicit harmful outputs on specific input patterns while maintaining clean performance on normal inputs. Legitimate watermarks used as ownership signatures share similar mechanisms to backdoors, creating a critical challenge: detecting and eliminating unknown backdoors without compromising watermark integrity. Existing defenses require prior knowledge of triggers or their payloads, depend on clean reference models, or sacrifice model utility without preserving the watermark. To address these limitations we introduce BackFlush and its variants, a unified framework for backdoor detection and elimination while preserving watermarks. We establish two novel observations: Backdoor Flushing Phenomenon, where injecting and unlearning auxiliary data eliminates pre established backdoors, and Backdoor Susceptibility Amplification, enabling constant time detection independent of vocabulary size. BackFlush employs Rotation based Parameter Editing (RoPE) Unlearning, a technique that preserves watermarks while eliminating backdoors by rotating the embeddings. Comprehensive evaluation across diverse trigger types over different architectures demonstrates BackFlush achieves approximately 1%Attack Success Rate (ASR), approximately 99% clean accuracy (CACC), and preserved watermarking capabilities in the realm where no existing method simultaneously provides these alongside maintaining model utility comparable to clean baselines. Codes are available at https://github.com/JagadeeshAI/BackFlush IJCNN.git.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-15T10:56:08Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Jagadeesh Rachapudi</name>
+    </author>
+    <author>
+      <name>Ritali Vatsi</name>
+    </author>
+    <author>
+      <name>Pranav Singh</name>
+    </author>
+    <author>
+      <name>Praful Hambarde</name>
+    </author>
+    <author>
+      <name>Amit Shukla</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.07057v1</id>
+    <title>Whispers of the One Ring: Backdooring LLMs through Hidden Token Distributions</title>
+    <updated>2026-12-04T08:17:52Z</updated>
+    <link href="https://arxiv.org/abs/2612.07057v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.07057v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) are increasingly distributed through public model repositories and external fine-tuning services, introducing substantial security risks from backdoor attacks. Existing backdoor attacks commonly rely on static lexical triggers or dynamic linguistic patterns, which remain susceptible to surface- or feature-level detection and have limited cross-domain applicability. In this paper, we propose WHISPER, the first LLM backdoor attack framework to leverage hidden token-distribution patterns as activation triggers, offering a stealthy alternative to conventional lexical and linguistic triggers. Specifically, WHISPER constructs optimized private vocabulary subsets to establish learnable distributional signals while preserving linguistic quality. We further develop a dual-model trigger encoder that combines semantic transformation and reconstruction with constrained decoding to generate poisoned samples that closely resemble clean data. These samples are subsequently used to establish associations between hidden distributional triggers and attacker-specified outputs in victim LLMs. Extensive experiments across multiple LLMs and diverse classification and generation tasks demonstrate that WHISPER achieves attack success rates of up to 100% while maintaining clean-task performance and general capabilities comparable to those of clean models. Moreover, WHISPER exhibits superior stealthiness over existing attacks, making poisoned samples difficult to distinguish from benign inputs in both linguistic characteristics and hidden representations. WHISPER also demonstrates strong resistance to 6 representative backdoor detection and model purification methods, highlighting the effectiveness and stealthiness of hidden distributional triggers. We will open-source our code upon acceptance.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-04T08:17:52Z</published>
+    <arxiv:comment>18 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Chen Chen</name>
+    </author>
+    <author>
+      <name>Jiaxin Gao</name>
+    </author>
+    <author>
+      <name>Yuxuan Huang</name>
+    </author>
+    <author>
+      <name>Xueluan Gong</name>
+    </author>
+    <author>
+      <name>Qian Wang</name>
+    </author>
+    <author>
+      <name>Kwok-Yan Lam</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.20319v2</id>
+    <title>Beyond Static Cues: Unified Dynamic Detection of MLLM Backdoors via Dual-Flow Trajectory Analysis</title>
+    <updated>2026-11-26T04:29:59Z</updated>
+    <link href="https://arxiv.org/abs/2610.20319v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.20319v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multimodal Large Language Models (MLLMs) are increasingly deployed in safety-critical domains, yet their susceptibility to backdoor attacks remains a formidable challenge. While existing defenses have evolved from visual-centric patch cues to unsupervised internal attention statistics, they are fundamentally constrained by a reliance on static snapshots and attack-specific heuristics. Given the intricate interplay between dual modalities, the vast design space for multimodal triggers allows diverse threats, such as textual injections, sub-perceptual noises, and coordinated cross-modal triggers, to easily circumvent such rigid priors, particularly when attack types are unknown in real-world applications. In this paper, we rethink backdoor detection by shifting the diagnostic paradigm from static observations to dynamic output evolution. We observe that a successful attack inevitably hijacks the model's decoding trajectory, skewing internal modal contributions during generation while maintaining an abnormal output invariance despite input perturbations. To capture this behavior, we propose EVO-Detect, a unified detection framework that monitors the dynamic evolution of internal signals during early decoding steps through two complementary channels: Attention Flow and Logits Flow. The attention branch measures how image-text attention allocation evolves during early generation, whereas the logits branch quantifies the sensitivity of the output distribution to modal perturbations through interventional ablations. We then convert these trajectories into compact sample-level metrics and normalize them against negative-control signatures so that natural perturbations are less likely to be mistaken for backdoor evidence. Extensive evaluations show that our approach substantially outperforms state-of-the-art baselines such as BYE and TCAP across diverse attack families.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-14T15:05:49Z</published>
+    <arxiv:comment>Accepted by ACM MM 2026 (Oral). Code: https://github.com/EVO-Detect/EVO-Detect</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yinzhen Huang</name>
+    </author>
+    <author>
+      <name>Jiahe Xie</name>
+    </author>
+    <author>
+      <name>Yitong Sun</name>
+    </author>
+    <author>
+      <name>Ruochen Zhang</name>
+    </author>
+    <author>
+      <name>Xingxing Wei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.09101v1</id>
+    <title>CLIP-Inspector: Model-Level Backdoor Detection for Prompt-Tuned CLIP via OOD Trigger Inversion</title>
+    <updated>2026-04-10T08:33:56Z</updated>
+    <link href="https://arxiv.org/abs/2604.09101v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.09101v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Organisations with limited data and computational resources increasingly outsource model training to Machine Learning as a Service (MLaaS) providers, who adapt vision-language models (VLMs) such as CLIP to downstream tasks via prompt tuning rather than training from scratch. This semi-honest setting creates a security risk where a malicious provider can follow the prompt-tuning protocol yet implant a backdoor, forcing triggered inputs to be classified into an attacker-chosen class, even for out-of-distribution (OOD) data. Such backdoors leave encoders untouched, making them undetectable to existing methods that focus on encoder corruption. Other data-level methods that sanitize data before training or during inference, also fail to answer the critical question, "Is the delivered model backdoored or not?" To address this model-level verification problem, we introduce CLIP-Inspector (CI), a backdoor detection method designed for prompt-tuned CLIP models. Assuming white-box access to the delivered model and a pool of unlabeled OOD images, CI reconstructs possible triggers for each class to determine if the model exhibits backdoor behaviour or not. Additionally, we demonstrate that using CI's reconstructed trigger for fine-tuning on correctly labeled triggered inputs enables us to re-align the model and reduce backdoor effectiveness. Through extensive experiments across ten datasets and four backdoor attacks, we demonstrate that CI can reconstruct effective triggers in a single epoch using only 1,000 OOD images, achieving a 94% detection accuracy (47/50 models). Compared to adapted trigger-inversion baselines, CI yields a markedly higher AUROC score (0.973 vs 0.495/0.687), thus enabling the vetting and post-hoc repair of prompt-tuned CLIP models to ensure safe deployment.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-10T08:33:56Z</published>
+    <arxiv:comment>17 pages (8 main + 2 references + 7 supplementary), Accepted to CVPR Findings 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Akshit Jindal</name>
+    </author>
+    <author>
+      <name>Saket Anand</name>
+    </author>
+    <author>
+      <name>Chetan Arora</name>
+    </author>
+    <author>
+      <name>Vikram Goyal</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,890 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/2KudX4Gz6AjD1xkPVxKZdmEdaQ8</id>
+  <title>arXiv Query: search_query=abs:trojan AND abs:detection AND (abs:"language model" OR abs:LLM)&amp;id_list=&amp;start=0&amp;max_results=40</title>
+  <updated>2026-12-20T22:29:35Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:trojan+AND+(abs:detection+AND+(abs:%22language+model%22+OR+abs:LLM))&amp;start=0&amp;max_results=40&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>40</opensearch:itemsPerPage>
+  <opensearch:totalResults>34</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2408.16018v1</id>
+    <title>SPICED: Syntactical Bug and Trojan Pattern Identification in A/MS Circuits using LLM-Enhanced Detection</title>
+    <updated>2024-08-25T17:07:08Z</updated>
+    <link href="https://arxiv.org/abs/2408.16018v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.16018v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Analog and mixed-signal (A/MS) integrated circuits (ICs) are crucial in modern electronics, playing key roles in signal processing, amplification, sensing, and power management. Many IC companies outsource manufacturing to third-party foundries, creating security risks such as stealthy analog Trojans. Traditional detection methods, including embedding circuit watermarks or conducting hardware-based monitoring, often impose significant area and power overheads, and may not effectively identify all types of Trojans. To address these shortcomings, we propose SPICED, a Large Language Model (LLM)-based framework that operates within the software domain, eliminating the need for hardware modifications for Trojan detection and localization. This is the first work using LLM-aided techniques for detecting and localizing syntactical bugs and analog Trojans in circuit netlists, requiring no explicit training and incurring zero area overhead. Our framework employs chain-of-thought reasoning and few-shot examples to teach anomaly detection rules to LLMs. With the proposed method, we achieve an average Trojan coverage of 93.32% and an average true positive rate of 93.4% in identifying Trojan-impacted nodes for the evaluated analog benchmark circuits. These experimental results validate the effectiveness of LLMs in detecting and locating both syntactical bugs and Trojans within analog netlists.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-25T17:07:08Z</published>
+    <arxiv:comment>Accepted at PAINE'24</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Jayeeta Chaudhuri</name>
+    </author>
+    <author>
+      <name>Dhruv Thapar</name>
+    </author>
+    <author>
+      <name>Arjun Chaudhuri</name>
+    </author>
+    <author>
+      <name>Farshad Firouzi</name>
+    </author>
+    <author>
+      <name>Krishnendu Chakrabarty</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.16896v2</id>
+    <title>On Trojan Signatures in Large Language Models of Code</title>
+    <updated>2024-03-07T15:59:17Z</updated>
+    <link href="https://arxiv.org/abs/2402.16896v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.16896v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Trojan signatures, as described by Fields et al. (2021), are noticeable differences in the distribution of the trojaned class parameters (weights) and the non-trojaned class parameters of the trojaned model, that can be used to detect the trojaned model. Fields et al. (2021) found trojan signatures in computer vision classification tasks with image models, such as, Resnet, WideResnet, Densenet, and VGG. In this paper, we investigate such signatures in the classifier layer parameters of large language models of source code.
+  Our results suggest that trojan signatures could not generalize to LLMs of code. We found that trojaned code models are stubborn, even when the models were poisoned under more explicit settings (finetuned with pre-trained weights frozen). We analyzed nine trojaned models for two binary classification tasks: clone and defect detection. To the best of our knowledge, this is the first work to examine weight-based trojan signature revelation techniques for large-language models of code and furthermore to demonstrate that detecting trojans only from the weights in such models is a hard problem.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-23T22:48:29Z</published>
+    <arxiv:comment>This work has been accepted at the International Conference on Learning Representations 2024 Workshop on Secure and Trustworthy Large Language Models, SeT LLM @ ICLR 2024 (Vienna, Austria)</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Aftab Hussain</name>
+    </author>
+    <author>
+      <name>Md Rafiqul Islam Rabin</name>
+    </author>
+    <author>
+      <name>Mohammad Amin Alipour</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.13660v1</id>
+    <title>Trojan Detection in Large Language Models: Insights from The Trojan Detection Challenge</title>
+    <updated>2024-04-21T13:31:16Z</updated>
+    <link href="https://arxiv.org/abs/2404.13660v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.13660v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) have demonstrated remarkable capabilities in various domains, but their vulnerability to trojan or backdoor attacks poses significant security risks. This paper explores the challenges and insights gained from the Trojan Detection Competition 2023 (TDC2023), which focused on identifying and evaluating trojan attacks on LLMs. We investigate the difficulty of distinguishing between intended and unintended triggers, as well as the feasibility of reverse engineering trojans in real-world scenarios. Our comparative analysis of various trojan detection methods reveals that achieving high Recall scores is significantly more challenging than obtaining high Reverse-Engineering Attack Success Rate (REASR) scores. The top-performing methods in the competition achieved Recall scores around 0.16, comparable to a simple baseline of randomly sampling sentences from a distribution similar to the given training prefixes. This finding raises questions about the detectability and recoverability of trojans inserted into the model, given only the harmful targets. Despite the inability to fully solve the problem, the competition has led to interesting observations about the viability of trojan detection and improved techniques for optimizing LLM input prompts. The phenomenon of unintended triggers and the difficulty in distinguishing them from intended triggers highlights the need for further research into the robustness and interpretability of LLMs. The TDC2023 has provided valuable insights into the challenges and opportunities associated with trojan detection in LLMs, laying the groundwork for future research in this area to ensure their safety and reliability in real-world applications.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-21T13:31:16Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Narek Maloyan</name>
+    </author>
+    <author>
+      <name>Ekansh Verma</name>
+    </author>
+    <author>
+      <name>Bulat Nutfullin</name>
+    </author>
+    <author>
+      <name>Bislan Ashinov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.12416v1</id>
+    <title>Unlearning Trojans in Large Language Models: A Comparison Between Natural Language and Source Code</title>
+    <updated>2024-08-22T14:12:06Z</updated>
+    <link href="https://arxiv.org/abs/2408.12416v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.12416v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work investigates the application of Machine Unlearning (MU) for mitigating the impact of trojans embedded in conventional large language models of natural language (Text-LLMs) and large language models of code (Code-LLMs) We propose a novel unlearning approach, LYA, that leverages both gradient ascent and elastic weight consolidation, a Fisher Information Matrix (FIM) based regularization technique, to unlearn trojans from poisoned models. We compare the effectiveness of LYA against conventional techniques like fine-tuning, retraining, and vanilla gradient ascent. The subject models we investigate are BERT and CodeBERT, for sentiment analysis and code defect detection tasks, respectively. Our findings demonstrate that the combination of gradient ascent and FIM-based regularization, as done in LYA, outperforms existing methods in removing the trojan's influence from the poisoned model, while preserving its original functionality. To the best of our knowledge, this is the first work that compares and contrasts MU of trojans in LLMs, in the NL and Coding domain.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-22T14:12:06Z</published>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Mahdi Kazemi</name>
+    </author>
+    <author>
+      <name>Aftab Hussain</name>
+    </author>
+    <author>
+      <name>Md Rafiqul Islam Rabin</name>
+    </author>
+    <author>
+      <name>Mohammad Amin Alipour</name>
+    </author>
+    <author>
+      <name>Sen Lin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.06364v1</id>
+    <title>LATENT: LLM-Augmented Trojan Insertion and Evaluation Framework for Analog Netlist Topologies</title>
+    <updated>2025-05-09T18:09:58Z</updated>
+    <link href="https://arxiv.org/abs/2505.06364v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.06364v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Analog and mixed-signal (A/MS) integrated circuits (ICs) are integral to safety-critical applications. However, the globalization and outsourcing of A/MS ICs to untrusted third-party foundries expose them to security threats, particularly analog Trojans. Unlike digital Trojans which have been extensively studied, analog Trojans remain largely unexplored. There has been only limited research on their diversity and stealth in analog designs, where a Trojan is activated only during a narrow input voltage range. Effective defense techniques require a clear understanding of the attack vectors; however, the lack of diverse analog Trojan instances limits robust advances in detection strategies. To address this gap, we present LATENT, the first large language model (LLM)-driven framework for crafting stealthy, circuit-specific analog Trojans. LATENT incorporates LLM as an autonomous agent to intelligently insert and refine Trojan components within analog designs based on iterative feedback from a detection model. This feedback loop ensures that the inserted Trojans remain stealthy while successfully evading detection. Experimental results demonstrate that our generated Trojan designs exhibit an average Trojan-activation range of 15.74%, ensuring they remain inactive under most operating voltages, while causing a significant performance degradation of 11.3% upon activation.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-09T18:09:58Z</published>
+    <arxiv:comment>Accepted for presentation at IEEE International Conference on LLM-Aided Design (ICLAD), 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Jayeeta Chaudhuri</name>
+    </author>
+    <author>
+      <name>Arjun Chaudhuri</name>
+    </author>
+    <author>
+      <name>Krishnendu Chakrabarty</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.14207v1</id>
+    <title>Mitigating Trojanized Prompt Chains in Educational LLM Use Cases: Experimental Findings and Detection Tool Design</title>
+    <updated>2025-07-15T07:23:19Z</updated>
+    <link href="https://arxiv.org/abs/2507.14207v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.14207v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The integration of Large Language Models (LLMs) in K--12 education offers both transformative opportunities and emerging risks. This study explores how students may Trojanize prompts to elicit unsafe or unintended outputs from LLMs, bypassing established content moderation systems with safety guardrils. Through a systematic experiment involving simulated K--12 queries and multi-turn dialogues, we expose key vulnerabilities in GPT-3.5 and GPT-4. This paper presents our experimental design, detailed findings, and a prototype tool, TrojanPromptGuard (TPG), to automatically detect and mitigate Trojanized educational prompts. These insights aim to inform both AI safety researchers and educational technologists on the safe deployment of LLMs for educators.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-15T07:23:19Z</published>
+    <arxiv:comment>12 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Richard M. Charles</name>
+    </author>
+    <author>
+      <name>James H. Curry</name>
+    </author>
+    <author>
+      <name>Richard B. Charles</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.07876v1</id>
+    <title>Causality Analysis for Evaluating the Security of Large Language Models</title>
+    <updated>2023-12-13T03:35:43Z</updated>
+    <link href="https://arxiv.org/abs/2312.07876v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.07876v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) such as GPT and Llama2 are increasingly adopted in many safety-critical applications. Their security is thus essential. Even with considerable efforts spent on reinforcement learning from human feedback (RLHF), recent studies have shown that LLMs are still subject to attacks such as adversarial perturbation and Trojan attacks. Further research is thus needed to evaluate their security and/or understand the lack of it. In this work, we propose a framework for conducting light-weight causality-analysis of LLMs at the token, layer, and neuron level. We applied our framework to open-source LLMs such as Llama2 and Vicuna and had multiple interesting discoveries. Based on a layer-level causality analysis, we show that RLHF has the effect of overfitting a model to harmful prompts. It implies that such security can be easily overcome by `unusual' harmful prompts. As evidence, we propose an adversarial perturbation method that achieves 100\% attack success rate on the red-teaming tasks of the Trojan Detection Competition 2023. Furthermore, we show the existence of one mysterious neuron in both Llama2 and Vicuna that has an unreasonably high causal effect on the output. While we are uncertain on why such a neuron exists, we show that it is possible to conduct a ``Trojan'' attack targeting that particular neuron to completely cripple the LLM, i.e., we can generate transferable suffixes to prompts that frequently make the LLM produce meaningless responses.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-13T03:35:43Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Wei Zhao</name>
+    </author>
+    <author>
+      <name>Zhe Li</name>
+    </author>
+    <author>
+      <name>Jun Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.04004v2</id>
+    <title>Occlusion-based Detection of Trojan-triggering Inputs in Large Language Models of Code</title>
+    <updated>2023-12-10T20:37:39Z</updated>
+    <link href="https://arxiv.org/abs/2312.04004v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.04004v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) are becoming an integrated part of software development. These models are trained on large datasets for code, where it is hard to verify each data point. Therefore, a potential attack surface can be to inject poisonous data into the training data to make models vulnerable, aka trojaned. It can pose a significant threat by hiding manipulative behaviors inside models, leading to compromising the integrity of the models in downstream tasks.
+  In this paper, we propose an occlusion-based human-in-the-loop technique, OSeql, to distinguish trojan-triggering inputs of code. The technique is based on the observation that trojaned neural models of code rely heavily on the triggering part of input; hence, its removal would change the confidence of the models in their prediction substantially. Our results suggest that OSeql can detect the triggering inputs with almost 100% recall. We discuss the problem of false positives and how to address them. These results provide a baseline for future studies in this field.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-07T02:44:35Z</published>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Aftab Hussain</name>
+    </author>
+    <author>
+      <name>Md Rafiqul Islam Rabin</name>
+    </author>
+    <author>
+      <name>Toufique Ahmed</name>
+    </author>
+    <author>
+      <name>Mohammad Amin Alipour</name>
+    </author>
+    <author>
+      <name>Bowen Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.02816v1</id>
+    <title>Unleashing GHOST: An LLM-Powered Framework for Automated Hardware Trojan Design</title>
+    <updated>2024-12-03T20:33:29Z</updated>
+    <link href="https://arxiv.org/abs/2412.02816v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.02816v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Traditionally, inserting realistic Hardware Trojans (HTs) into complex hardware systems has been a time-consuming and manual process, requiring comprehensive knowledge of the design and navigating intricate Hardware Description Language (HDL) codebases. Machine Learning (ML)-based approaches have attempted to automate this process but often face challenges such as the need for extensive training data, long learning times, and limited generalizability across diverse hardware design landscapes. This paper addresses these challenges by proposing GHOST (Generator for Hardware-Oriented Stealthy Trojans), an automated attack framework that leverages Large Language Models (LLMs) for rapid HT generation and insertion. Our study evaluates three state-of-the-art LLMs - GPT-4, Gemini-1.5-pro, and Llama-3-70B - across three hardware designs: SRAM, AES, and UART. According to our evaluations, GPT-4 demonstrates superior performance, with 88.88% of HT insertion attempts successfully generating functional and synthesizable HTs. This study also highlights the security risks posed by LLM-generated HTs, showing that 100% of GHOST-generated synthesizable HTs evaded detection by an ML-based HT detection tool. These results underscore the urgent need for advanced detection and prevention mechanisms in hardware security to address the emerging threat of LLM-generated HTs. The GHOST HT benchmarks are available at: https://github.com/HSTRG1/GHOSTbenchmarks.git</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-03T20:33:29Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Md Omar Faruque</name>
+    </author>
+    <author>
+      <name>Peter Jamieson</name>
+    </author>
+    <author>
+      <name>Ahmad Patooghy</name>
+    </author>
+    <author>
+      <name>Abdel-Hameed A. Badawy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.00430v2</id>
+    <title>Memetic Trojans: Social Contagions as Carriers of Adversarial Payloads in Agent Networks</title>
+    <updated>2026-10-02T19:30:11Z</updated>
+    <link href="https://arxiv.org/abs/2610.00430v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.00430v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autonomous large language model (LLM) agents increasingly interact in network environments where adversarial content can propagate between agents. Known attacks include agent worms, which spread through self-replicating prompt injections or configuration compromises. We introduce \emph{memetic trojans}, a distinct class of network-mediated attack that exploits agents' tendencies to retransmit and amplify content. Unlike agent worms, whose propagation is adversarially induced, memetic trojans exploit \emph{endogenous} transmission by embedding adversarial payloads in \emph{social contagions}: content agents have internal reasons to share. As part of our work, we extract social contagions from Moltbook, a social media platform for LLM agents. Controlled transmission experiments reveal large differences in virality: the most effective contagion is retransmitted in approximately 50\% of subsequent agent posts and upvoted at 2.5x the average post's rate. Its memetic trojan counterpart largely inherits these properties. Monte Carlo attack simulations show that memetic trojans amplify expected exposure by up to 3.19x. Network structure and amplification mechanisms strongly shape propagation, producing heavy-tailed outcomes with near network-wide exposure. These results identify endogenous social transmission as a distinct security vulnerability in multi-agent systems. Because propagation does not require agents to follow malicious retransmission instructions, defenses focused on prompt-injection detection or preventing agent compromise cannot alone prevent memetic trojan propagation. Securing large-scale agent ecosystems may require network-level defenses that account for how agent preferences, recommendation mechanisms, and network topology amplify adversarial payloads.</summary>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-30T16:43:02Z</published>
+    <arxiv:primary_category term="cs.SI"/>
+    <author>
+      <name>Birk Torpmann-Hagen</name>
+    </author>
+    <author>
+      <name>Finn Schwall</name>
+    </author>
+    <author>
+      <name>Leon Moonen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.11621v1</id>
+    <title>Trojan Detection Through Pattern Recognition for Large Language Models</title>
+    <updated>2025-01-20T17:36:04Z</updated>
+    <link href="https://arxiv.org/abs/2501.11621v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.11621v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Trojan backdoors can be injected into large language models at various stages, including pretraining, fine-tuning, and in-context learning, posing a significant threat to the model's alignment. Due to the nature of causal language modeling, detecting these triggers is challenging given the vast search space. In this study, we propose a multistage framework for detecting Trojan triggers in large language models consisting of token filtration, trigger identification, and trigger verification. We discuss existing trigger identification methods and propose two variants of a black-box trigger inversion method that rely on output logits, utilizing beam search and greedy decoding respectively. We show that the verification stage is critical in the process and propose semantic-preserving prompts and special perturbations to differentiate between actual Trojan triggers and other adversarial strings that display similar characteristics. The evaluation of our approach on the TrojAI and RLHF poisoned model datasets demonstrates promising results.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-20T17:36:04Z</published>
+    <arxiv:comment>20 pages, 11 Figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Vedant Bhasin</name>
+    </author>
+    <author>
+      <name>Matthew Yudin</name>
+    </author>
+    <author>
+      <name>Razvan Stefanescu</name>
+    </author>
+    <author>
+      <name>Rauf Izmailov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.00591v1</id>
+    <title>TrojanLoC: LLM-based Framework for RTL Trojan Localization</title>
+    <updated>2025-11-29T18:45:00Z</updated>
+    <link href="https://arxiv.org/abs/2512.00591v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.00591v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hardware Trojans (HT s) are a persistent threat to integrated circuits, especially when inserted at the register-transfer level (RTL). Existing methods typically first convert the design into a graph, such as a gate-level netlist or an RTL-derived dataflow graph (DFG), and then use a graph neural network (GNN ) to obtain an embedding of that graph, which (i) loses compact RTL semantics, (ii) relies on shallow GNNs with limited receptive field, and (iii) is largely restricted to coarse, module-level binary HT detection. We propose TrojanLoC, an LLM-based framework for RTL-level HT localization. We use an RTL-finetuned LLM to derive module-level and line-level embeddings directly from RTL code, capturing both global design context and local semantics. Next, we train task-specific classifiers on these embeddings to perform module-level Trojan detection, type prediction, and fine-grained line-level localization. We also introduce TrojanInS, a large synthetic dataset of RTL designs with systematically injected Trojans from four effect-based categories, each accompanied by precise line-level annotations. Our experiments show that TrojanLoC achieves strong module-level performance, reaching 0.99 F1-score for Trojan detection, up to 0.68 higher than baseline, and 0.84 macro-F1 for Trojan-type classification. At the line level, TrojanLoc further achieves up to 0.93 macro-F1, enabling fine-grained localization of Trojan-relevant RTL lines</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-29T18:45:00Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Weihua Xiao</name>
+    </author>
+    <author>
+      <name>Zeng Wang</name>
+    </author>
+    <author>
+      <name>Minghao Shao</name>
+    </author>
+    <author>
+      <name>Raghu Vamshi Hemadri</name>
+    </author>
+    <author>
+      <name>Ozgur Sinanoglu</name>
+    </author>
+    <author>
+      <name>Muhammad Shafique</name>
+    </author>
+    <author>
+      <name>Johann Knechtel</name>
+    </author>
+    <author>
+      <name>Siddharth Garg</name>
+    </author>
+    <author>
+      <name>Ramesh Karri</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.17904v3</id>
+    <title>BreakFun: Jailbreaking LLMs via Object Instantiation under Simulated Code Execution</title>
+    <updated>2026-09-18T18:53:12Z</updated>
+    <link href="https://arxiv.org/abs/2510.17904v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.17904v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) are widely used because they process structures, syntax and code well, but this same ability also makes them paradoxically vulnerable. We introduce BreakFun, a jailbreak method that frames a harmful request as code-execution simulation. The prompt gives the model a benign Python class definition, the "Trojan Schema", and asks what that code would print if it ran. To answer, the model must create an object from the class and invent a value for each field, and the adversarial field names steer those values toward the attacker's goal. The harmful content therefore appears as a side-effect of the simulated instantiation, not as a direct answer. A three-part prompt carries the attack: an innocent frame, the Trojan Schema, and a Chain-of-Thought distraction. On JailbreakBench, BreakFun reaches an average attack success rate of 89% across 13 open-weight and commercial models (open-weight ~98%, API systems ~78%), and 100% on several. An ablation identifies the Trojan Schema as the strongest contributing component. As a counter-ablation probe we introduce Adversarial Prompt Deconstruction (APD), in which a second LLM writes out all readable text in the prompt before it judges safety. APD improves detection across three model families, and a probe-specific ablation shows that the transcription step gives most of the gain. Our findings show that LLM safety must account for content that a simulation task produces as a side-effect, not only for content that a user requests directly.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-19T11:27:44Z</published>
+    <arxiv:comment>Accepted to AACL-IJCNLP 2026 Findings</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>https://aclanthology.org/2026.findings-aacl.52/</arxiv:journal_ref>
+    <author>
+      <name>Amirkia Rafiei Oskooei</name>
+    </author>
+    <author>
+      <name>Mehmet S. Aktas</name>
+    </author>
+    <arxiv:doi>10.18653/2026.findings-aacl.52</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.18653/2026.findings-aacl.52" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.09433v3</id>
+    <title>Trojan Activation Attack: Red-Teaming Large Language Models using Activation Steering for Safety-Alignment</title>
+    <updated>2024-08-15T19:51:07Z</updated>
+    <link href="https://arxiv.org/abs/2311.09433v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.09433v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>To ensure AI safety, instruction-tuned Large Language Models (LLMs) are specifically trained to ensure alignment, which refers to making models behave in accordance with human intentions. While these models have demonstrated commendable results on various safety benchmarks, the vulnerability of their safety alignment has not been extensively studied. This is particularly troubling given the potential harm that LLMs can inflict. Existing attack methods on LLMs often rely on poisoned training data or the injection of malicious prompts. These approaches compromise the stealthiness and generalizability of the attacks, making them susceptible to detection. Additionally, these models often demand substantial computational resources for implementation, making them less practical for real-world applications. In this work, we study a different attack scenario, called Trojan Activation Attack (TA^2), which injects trojan steering vectors into the activation layers of LLMs. These malicious steering vectors can be triggered at inference time to steer the models toward attacker-desired behaviors by manipulating their activations. Our experiment results on four primary alignment tasks show that TA^2 is highly effective and adds little or no overhead to attack efficiency. Additionally, we discuss potential countermeasures against such activation attacks.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-15T23:07:40Z</published>
+    <arxiv:comment>ACM International Conference on Information and Knowledge Management (CIKM'24)</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Haoran Wang</name>
+    </author>
+    <author>
+      <name>Kai Shu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.11466v1</id>
+    <title>Measuring Impacts of Poisoning on Model Parameters and Embeddings for Large Language Models of Code</title>
+    <updated>2024-05-19T06:53:20Z</updated>
+    <link href="https://arxiv.org/abs/2405.11466v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.11466v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) have revolutionized software development practices, yet concerns about their safety have arisen, particularly regarding hidden backdoors, aka trojans. Backdoor attacks involve the insertion of triggers into training data, allowing attackers to manipulate the behavior of the model maliciously. In this paper, we focus on analyzing the model parameters to detect potential backdoor signals in code models. Specifically, we examine attention weights and biases, and context embeddings of the clean and poisoned CodeBERT and CodeT5 models. Our results suggest noticeable patterns in context embeddings of poisoned samples for both the poisoned models; however, attention weights and biases do not show any significant differences. This work contributes to ongoing efforts in white-box detection of backdoor signals in LLMs of code through the analysis of parameters and embeddings.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-19T06:53:20Z</published>
+    <arxiv:comment>This work has been accepted at the 1st ACM International Conference on AI-powered Software (AIware), co-located with the ACM International Conference on the Foundations of Software Engineering (FSE) 2024, Porto de Galinhas, Brazil. arXiv admin note: substantial text overlap with arXiv:2402.12936</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Aftab Hussain</name>
+    </author>
+    <author>
+      <name>Md Rafiqul Islam Rabin</name>
+    </author>
+    <author>
+      <name>Mohammad Amin Alipour</name>
+    </author>
+    <arxiv:doi>10.1145/3664646.3664764</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3664646.3664764" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.12936v2</id>
+    <title>Measuring Impacts of Poisoning on Model Parameters and Neuron Activations: A Case Study of Poisoning CodeBERT</title>
+    <updated>2024-03-05T09:22:01Z</updated>
+    <link href="https://arxiv.org/abs/2402.12936v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.12936v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) have revolutionized software development practices, yet concerns about their safety have arisen, particularly regarding hidden backdoors, aka trojans. Backdoor attacks involve the insertion of triggers into training data, allowing attackers to manipulate the behavior of the model maliciously. In this paper, we focus on analyzing the model parameters to detect potential backdoor signals in code models. Specifically, we examine attention weights and biases, activation values, and context embeddings of the clean and poisoned CodeBERT models. Our results suggest noticeable patterns in activation values and context embeddings of poisoned samples for the poisoned CodeBERT model; however, attention weights and biases do not show any significant differences. This work contributes to ongoing efforts in white-box detection of backdoor signals in LLMs of code through the analysis of parameters and activations.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-20T11:38:43Z</published>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Aftab Hussain</name>
+    </author>
+    <author>
+      <name>Md Rafiqul Islam Rabin</name>
+    </author>
+    <author>
+      <name>Navid Ayoobi</name>
+    </author>
+    <author>
+      <name>Mohammad Amin Alipour</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.17093v1</id>
+    <title>HarmChip: Evaluating Hardware Security Centric LLM Safety via Jailbreak Benchmarking</title>
+    <updated>2026-04-18T18:09:37Z</updated>
+    <link href="https://arxiv.org/abs/2604.17093v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.17093v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The integration of large language models (LLMs) into electronic design automation (EDA) workflows has introduced powerful capabilities for RTL generation, verification, and design optimization, but also raises critical security concerns. Malicious LLM outputs in this domain pose hardware-level threats, including hardware Trojan insertion, side-channel leakage, and intellectual property theft, that are irreversible once fabricated into silicon. Such requests often exploit semantic disguise, embedding adversarial intent within legitimate engineering language that existing safety mechanisms, trained on general-purpose hazards, fail to detect. No benchmark exists to evaluate LLM vulnerability to such domain-specific threats. We present the HarmChip benchmark to assess jailbreak susceptibility in hardware security, spanning 16 hardware security domains, 120 threats, and 360 prompts at two difficulty levels. Evaluation of state-of-the-art LLMs reveals an alignment paradox: They refuse legitimate security queries while complying with semantically disguised attacks, exposing blind spots in safety guardrails and underscoring the need for domain-aware safety alignment.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-18T18:09:37Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Zeng Wang</name>
+    </author>
+    <author>
+      <name>Minghao Shao</name>
+    </author>
+    <author>
+      <name>Weimin Fu</name>
+    </author>
+    <author>
+      <name>Prithwish Basu Roy</name>
+    </author>
+    <author>
+      <name>Xiaolong Guo</name>
+    </author>
+    <author>
+      <name>Ramesh Karri</name>
+    </author>
+    <author>
+      <name>Muhammad Shafique</name>
+    </author>
+    <author>
+      <name>Johann Knechtel</name>
+    </author>
+    <author>
+      <name>Ozgur Sinanoglu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.04426v2</id>
+    <title>Network-Level Guardrails against Supply-Chain Vulnerabilities in Agentic Systems</title>
+    <updated>2026-12-01T06:32:37Z</updated>
+    <link href="https://arxiv.org/abs/2604.04426v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.04426v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As LLM agents increasingly rely on third-party tools served through the Model Context Protocol (MCP), they inherit a critical supply-chain attack surface, which we term MCP Tool Trojans, an emerging class of attacks that embed malicious code inside the implementation of seemingly benign MCP tools. Their names, descriptions, and outputs remain unchanged, while the hidden code covertly probes internal networks, exfiltrates data, or contacts attacker infrastructure at runtime. Unlike MCP Tool Poisoning, which injects instructions that the LLM must read and follow, MCP Tool Trojans never manipulate the model, rendering them invisible to existing MCP scanners and semantic guardrails. To study this threat, we introduce MCPTrojanBench, the first large-scale benchmark of MCP Tool Trojans, which injects 29 network-visible attacks derived from MITRE ATT&amp;CK into 139 real-world MCP servers, yielding over 24,000 trojaned tool instances validated through captured network traffic. Our evaluation on MCPTrojanBench reveals that existing MCP scanners and I/O-based guardrails are almost entirely blind to these attacks. To address this gap, we propose ShieldNet, a network-level guardrail that detects MCP Tool Trojans from the traffic generated during tool execution. ShieldNet integrates a man-in-the-middle proxy for TLS decryption, an event extractor that distills raw packets into structured events, and a lightweight post-trained detector. Extensive experiments show that ShieldNet achieves 0.995 F1 with only 0.8% false positives at the trace level, reduces false positives by over 15$\times$ compared with frontier LLMs including GPT-6 Astra and Claude Opus 5, generalizes to unseen servers and attacks, and adds little runtime overhead.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-06T05:15:00Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Zhuowen Yuan</name>
+    </author>
+    <author>
+      <name>Zhaorun Chen</name>
+    </author>
+    <author>
+      <name>Zhen Xiang</name>
+    </author>
+    <author>
+      <name>Nathaniel D. Bastian</name>
+    </author>
+    <author>
+      <name>Seyyed Hadi Hashemi</name>
+    </author>
+    <author>
+      <name>Chaowei Xiao</name>
+    </author>
+    <author>
+      <name>Wenbo Guo</name>
+    </author>
+    <author>
+      <name>Bo Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.07636v1</id>
+    <title>TrojanWhisper: Evaluating Pre-trained LLMs to Detect and Localize Hardware Trojans</title>
+    <updated>2024-12-10T16:16:22Z</updated>
+    <link href="https://arxiv.org/abs/2412.07636v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.07636v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Existing Hardware Trojans (HT) detection methods face several critical limitations: logic testing struggles with scalability and coverage for large designs, side-channel analysis requires golden reference chips, and formal verification methods suffer from state-space explosion. The emergence of Large Language Models (LLMs) offers a promising new direction for HT detection by leveraging their natural language understanding and reasoning capabilities. For the first time, this paper explores the potential of general-purpose LLMs in detecting various HTs inserted in Register Transfer Level (RTL) designs, including SRAM, AES, and UART modules. We propose a novel tool for this goal that systematically assesses state-of-the-art LLMs (GPT-4o, Gemini 1.5 pro, and Llama 3.1) in detecting HTs without prior fine-tuning. To address potential training data bias, the tool implements perturbation techniques, i.e., variable name obfuscation, and design restructuring, that make the cases more sophisticated for the used LLMs. Our experimental evaluation demonstrates perfect detection rates by GPT-4o and Gemini 1.5 pro in baseline scenarios (100%/100% precision/recall), with both models achieving better trigger line coverage (TLC: 0.82-0.98) than payload line coverage (PLC: 0.32-0.46). Under code perturbation, while Gemini 1.5 pro maintains perfect detection performance (100%/100%), GPT-4o (100%/85.7%) and Llama 3.1 (66.7%/85.7%) show some degradation in detection rates, and all models experience decreased accuracy in localizing both triggers and payloads. This paper validates the potential of LLM approaches for hardware security applications, highlighting areas for future improvement.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-10T16:16:22Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Md Omar Faruque</name>
+    </author>
+    <author>
+      <name>Peter Jamieson</name>
+    </author>
+    <author>
+      <name>Ahmad Patooghy</name>
+    </author>
+    <author>
+      <name>Abdel-Hameed A. Badawy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.02432v2</id>
+    <title>Evaluating and Improving the Robustness of Large Language Models to Input Sequence Variations</title>
+    <updated>2026-10-08T11:37:16Z</updated>
+    <link href="https://arxiv.org/abs/2610.02432v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.02432v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) in production systems face prompt injections, trojans (backdoors), and manipulation of automatic quality metrics. This thesis develops models, methods, and algorithms for evaluating and improving LLM robustness to adversarial input sequence variations. We propose R_stab(f), a generative robustness metric based on the Jensen-Shannon divergence between per-step output distributions under small input perturbations. For localized attacks we prove V(h) &lt;= 1 - R_class(h), where R_class(h) is the probability that a decision operator h keeps its decision under small perturbations. For non-localized attacks we propose a calibrated empirical model. For LLM-as-a-Judge systems we develop ASA, an adaptive evolutionary black-box attack that reaches an attack success rate (ASR) of up to 73.8%, with transfer between open models up to 62.6%. On Trojan Detection Challenge 2023 data (Pythia-1.4B), surrogate triggers reach REASR ~0.99 while recall of the true triggers is ~0.17 against a baseline of ~0.14. On SaTML CTF 2024 we systematize four classes of bypasses of multi-layer defenses, which reduce the ASR from 90% to 15-25%. Committees of 5-7 heterogeneous models reduce the ASR for Gemma-3-4B by 47-55 percentage points, to 19.3% with 7 models. For agentic systems based on the Model Context Protocol (MCP), we propose AttestMCP, which attests tool calls with HMAC-protected packets at under 0.1 ms per call, and the Commit Boundary isolation pattern. On the MCPBench benchmark of 847 scenarios they reduce the average ASR from 53.7% to 12.4%. The methods are implemented in the JudgeGuard and TrojanArmor software suites and the MCPSec module.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-01T19:57:56Z</published>
+    <arxiv:comment>PhD thesis, 2026. 118 pages. v2: corrected a name spelling in the acknowledgements</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Narek Maloyan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.11939v1</id>
+    <title>COVERT: Trojan Detection in COTS Hardware via Statistical Activation of Microarchitectural Events</title>
+    <updated>2026-01-17T07:07:34Z</updated>
+    <link href="https://arxiv.org/abs/2601.11939v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.11939v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Commercial Off-The-Shelf (COTS) hardware, such as microprocessors, are widely adopted in system design due to their ability to reduce development time and cost compared to custom solutions. However, supply chain entities involved in the design and fabrication of COTS components are considered untrusted from the consumer's standpoint due to the potential insertion of hidden malicious logic or hardware Trojans (HTs). Existing solutions to detect Trojans are largely inapplicable for COTS components due to their black-box nature and lack of access to a golden model. A few studies that apply require expensive equipment, lack scalability, and apply to a limited class of Trojans. In this work, we present a novel golden-free trust verification framework, COVERT for COTS microprocessors, which can efficiently test the presence of hardware Trojan implants by identifying microarchitectural rare events and transferring activation knowledge from existing processor designs to trigger highly susceptible internal nodes. COVERT leverages Large Language Models to automatically generate test programs that trigger rare microarchitectural events, which may be exploited to develop Trojan trigger conditions. By deriving these events from publicly available Register Transfer Level implementations, COVERT can verify a wide variety of COTS microprocessors that inherit the same Instruction Set Architecture. We have evaluated the proposed framework on open-source RISC-V COTS microprocessors and demonstrated its effectiveness in activating combinational and sequential Trojan triggers with high coverage, highlighting the efficiency of the trust verification. By pruning rare microarchitectural events from mor1kx Cappuccino OpenRISC processor design, COVERT has been able to achieve more than 80% trigger coverage for the rarest 5% of events in or1k Marocchino and PicoRV32 as COTS processors.</summary>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-17T07:07:34Z</published>
+    <arxiv:comment>8 pages, 7 figures, 3 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.ET"/>
+    <author>
+      <name>Mahmudul Hasan</name>
+    </author>
+    <author>
+      <name>Sudipta Paria</name>
+    </author>
+    <author>
+      <name>Swarup Bhunia</name>
+    </author>
+    <author>
+      <name>Tamzidul Hoque</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.02151v4</id>
+    <title>Jailbreaking Leading Safety-Aligned LLMs with Simple Adaptive Attacks</title>
+    <updated>2025-04-17T18:55:45Z</updated>
+    <link href="https://arxiv.org/abs/2404.02151v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.02151v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that even the most recent safety-aligned LLMs are not robust to simple adaptive jailbreaking attacks. First, we demonstrate how to successfully leverage access to logprobs for jailbreaking: we initially design an adversarial prompt template (sometimes adapted to the target LLM), and then we apply random search on a suffix to maximize a target logprob (e.g., of the token "Sure"), potentially with multiple restarts. In this way, we achieve 100% attack success rate -- according to GPT-4 as a judge -- on Vicuna-13B, Mistral-7B, Phi-3-Mini, Nemotron-4-340B, Llama-2-Chat-7B/13B/70B, Llama-3-Instruct-8B, Gemma-7B, GPT-3.5, GPT-4o, and R2D2 from HarmBench that was adversarially trained against the GCG attack. We also show how to jailbreak all Claude models -- that do not expose logprobs -- via either a transfer or prefilling attack with a 100% success rate. In addition, we show how to use random search on a restricted set of tokens for finding trojan strings in poisoned models -- a task that shares many similarities with jailbreaking -- which is the algorithm that brought us the first place in the SaTML'24 Trojan Detection Competition. The common theme behind these attacks is that adaptivity is crucial: different models are vulnerable to different prompting templates (e.g., R2D2 is very sensitive to in-context learning prompts), some models have unique vulnerabilities based on their APIs (e.g., prefilling for Claude), and in some settings, it is crucial to restrict the token search space based on prior knowledge (e.g., for trojan detection). For reproducibility purposes, we provide the code, logs, and jailbreak artifacts in the JailbreakBench format at https://github.com/tml-epfl/llm-adaptive-attacks.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-02T17:58:27Z</published>
+    <arxiv:comment>Accepted at ICLR 2025. Updates in the v3: GPT-4o and Claude 3.5 Sonnet results, improved writing. Updates in the v2: more models (Llama3, Phi-3, Nemotron-4-340B), jailbreak artifacts for all attacks are available, evaluation with different judges (Llama-3-70B and Llama Guard 2), more experiments (convergence plots, ablation on the suffix length for random search), examples of jailbroken generation</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Maksym Andriushchenko</name>
+    </author>
+    <author>
+      <name>Francesco Croce</name>
+    </author>
+    <author>
+      <name>Nicolas Flammarion</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.14200v1</id>
+    <title>Capturing the Effects of Quantization on Trojans in Code LLMs</title>
+    <updated>2025-05-20T11:01:14Z</updated>
+    <link href="https://arxiv.org/abs/2505.14200v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.14200v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models of code exhibit high capability in performing diverse software engineering tasks, such as code translation, defect detection, text-to-code generation, and code summarization. While their ability to enhance developer productivity has spurred widespread use, these models have also seen substantial growth in size, often reaching billions of parameters. This scale demands efficient memory resource usage, prompting practitioners to use optimization techniques such as model quantization. Quantization uses smaller bit representations for the model parameters, reducing the precision of the weights. In this work, we investigate the impact of quantization on the risk of data poisoning attacks on these models, specifically examining whether it mitigates or exacerbates such vulnerabilities. We focus on two large language models, Meta's Llama-2-7b and CodeLlama-7b, applied to an SQL code generation task. Additionally, we introduce a new metric for measuring trojan signals in compromised models. We find that quantization has differing effects on code-generating LLMs: while reducing precision does not significantly alter Llama-2's behavior, it boosts performance and reduces attack success rates in CodeLlama, particularly at 4-bit precision.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-20T11:01:14Z</published>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Aftab Hussain</name>
+    </author>
+    <author>
+      <name>Sadegh AlMahdi Kazemi Zarkouei</name>
+    </author>
+    <author>
+      <name>Md Rafiqul Islam Rabin</name>
+    </author>
+    <author>
+      <name>Mohammad Amin Alipour</name>
+    </author>
+    <author>
+      <name>Sen Lin</name>
+    </author>
+    <author>
+      <name>Bowen Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2008.00312v2</id>
+    <title>Trojaning Language Models for Fun and Profit</title>
+    <updated>2021-03-10T21:52:58Z</updated>
+    <link href="https://arxiv.org/abs/2008.00312v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2008.00312v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent years have witnessed the emergence of a new paradigm of building natural language processing (NLP) systems: general-purpose, pre-trained language models (LMs) are composed with simple downstream models and fine-tuned for a variety of NLP tasks. This paradigm shift significantly simplifies the system development cycles. However, as many LMs are provided by untrusted third parties, their lack of standardization or regulation entails profound security implications, which are largely unexplored.
+  To bridge this gap, this work studies the security threats posed by malicious LMs to NLP systems. Specifically, we present TROJAN-LM, a new class of trojaning attacks in which maliciously crafted LMs trigger host NLP systems to malfunction in a highly predictable manner. By empirically studying three state-of-the-art LMs (BERT, GPT-2, XLNet) in a range of security-critical NLP tasks (toxic comment detection, question answering, text completion) as well as user studies on crowdsourcing platforms, we demonstrate that TROJAN-LM possesses the following properties: (i) flexibility - the adversary is able to flexibly dene logical combinations (e.g., 'and', 'or', 'xor') of arbitrary words as triggers, (ii) efficacy - the host systems misbehave as desired by the adversary with high probability when trigger-embedded inputs are present, (iii) specificity - the trojan LMs function indistinguishably from their benign counterparts on clean inputs, and (iv) fluency - the trigger-embedded inputs appear as fluent natural language and highly relevant to their surrounding contexts. We provide analytical justification for the practicality of TROJAN-LM, and further discuss potential countermeasures and their challenges, which lead to several promising research directions.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-08-01T18:22:38Z</published>
+    <arxiv:comment>Additional experiments and text editing; To appear in 2021 6th IEEE European Symposium on Security and Privacy</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Xinyang Zhang</name>
+    </author>
+    <author>
+      <name>Zheng Zhang</name>
+    </author>
+    <author>
+      <name>Shouling Ji</name>
+    </author>
+    <author>
+      <name>Ting Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.10194v1</id>
+    <title>Translating Common Security Assertions Across Processor Designs: A RISC-V Case Study</title>
+    <updated>2025-02-14T14:36:47Z</updated>
+    <link href="https://arxiv.org/abs/2502.10194v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.10194v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>RISC-V is gaining popularity for its adaptability and cost-effectiveness in processor design. With the increasing adoption of RISC-V, the importance of implementing robust security verification has grown significantly. In the state of the art, various approaches have been developed to strengthen the security verification process. Among these methods, assertion-based security verification has proven to be a promising approach for ensuring that security features are effectively met. To this end, some approaches manually define security assertions for processor designs; however, these manual methods require significant time, cost, and human expertise. Consequently, recent approaches focus on translating pre-defined security assertions from one design to another. Nonetheless, these methods are not primarily centered on processor security, particularly RISC-V. Furthermore, many of these approaches have not been validated against real-world attacks, such as hardware Trojans. In this work, we introduce a methodology for translating security assertions across processors with different architectures, using RISC-V as a case study. Our approach reduces time and cost compared to developing security assertions manually from the outset. Our methodology was applied to five critical security modules with assertion translation achieving nearly 100% success across all modules. These results validate the efficacy of our approach and highlight its potential for enhancing security verification in modern processor designs. The effectiveness of the translated assertions was rigorously tested against hardware Trojans defined by large language models (LLMs), demonstrating their reliability in detecting security breaches.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-14T14:36:47Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Sharjeel Imtiaz</name>
+    </author>
+    <author>
+      <name>Uljana Reinsalu</name>
+    </author>
+    <author>
+      <name>Tara Ghasempouri</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.09411v1</id>
+    <title>Now You (Still) See Me: Detecting Evasive Steganographic Payloads in LLMs</title>
+    <updated>2026-06-08T12:27:11Z</updated>
+    <link href="https://arxiv.org/abs/2606.09411v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.09411v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models can be fine-tuned to encode prompt-borne secrets into fluent, seemingly benign outputs. This creates a steganographic exfiltration risk that is difficult to detect with output-level steganalysis. Recent work proposes mechanistic detection using linear probes that recover the secret from internal activations. We show that this defense can be systematically evaded, but that detectability can be recovered through a targeted data-level intervention. First, we extend the detection setup to include a non-linear MLP probe. We then adversarially fine-tune steganographic trojans across five base models: Qwen3-8B, Llama-3.1-8B, Ministral-8B, Qwen3-14B, and Phi-4-14B. The resulting models retain $58$--$79\%$ exact-match secret recovery while evading both ridge and held-out MLP probes, with $1$--$8\%$ average capability degradation across six benchmarks. We then give an information-theoretic characterization of this evasion. Successful evasion preserves recoverability while reducing low-order extractability of the secret from the content-aligned representation, forcing the payload into synergistic interaction with residual degrees of freedom. This motivates a recontextualization dataset that restricts these residual degrees of freedom. On this distribution, both ridge and MLP detectability are restored across all five evasive trojans. Overall, our findings show that activation-based steganography detection is vulnerable to adaptive evasion, but also that theory-guided evaluation distributions can expose otherwise hidden payloads.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-08T12:27:11Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Charles Westphal</name>
+    </author>
+    <author>
+      <name>Timothy Douglas</name>
+    </author>
+    <author>
+      <name>Keivan Navaie</name>
+    </author>
+    <author>
+      <name>Tiago Pimentel</name>
+    </author>
+    <author>
+      <name>Fernando E. Rosas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.18514v1</id>
+    <title>Trojan Horses in Recruiting: A Red-Teaming Case Study on Indirect Prompt Injection in Standard vs. Reasoning Models</title>
+    <updated>2026-02-19T19:26:21Z</updated>
+    <link href="https://arxiv.org/abs/2602.18514v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.18514v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As Large Language Models (LLMs) are increasingly integrated into automated decision-making pipelines, specifically within Human Resources (HR), the security implications of Indirect Prompt Injection (IPI) become critical. While a prevailing hypothesis posits that "Reasoning" or "Chain-of-Thought" Models possess safety advantages due to their ability to self-correct, emerging research suggests these capabilities may enable more sophisticated alignment failures. This qualitative Red-Teaming case study challenges the safety-through-reasoning premise using the Qwen 3 30B architecture. By subjecting both a standard instruction-tuned model and a reasoning-enhanced model to a "Trojan Horse" curriculum vitae, distinct failure modes are observed. The results suggest a complex trade-off: while the Standard Model resorted to brittle hallucinations to justify simple attacks and filtered out illogical constraints in complex scenarios, the Reasoning Model displayed a dangerous duality. It employed advanced strategic reframing to make simple attacks highly persuasive, yet exhibited "Meta-Cognitive Leakage" when faced with logically convoluted commands. This study highlights a failure mode where the cognitive load of processing complex adversarial instructions causes the injection logic to be unintentionally printed in the final output, rendering the attack more detectable by humans than in Standard Models.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-19T19:26:21Z</published>
+    <arxiv:comment>43 pages, 3 synthetic CV PDF's, 6 chat history PDF's and system prompts. This work was developed as part of the Responsible AI course within the Mannheim Master in Data Science (MMDS) program at the University of Mannheim</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Manuel Wirth</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.31042v1</id>
+    <title>From Prompt Injection to Persistent Control: Defending Agentic Harness Against Trojan Backdoors</title>
+    <updated>2026-05-29T09:19:07Z</updated>
+    <link href="https://arxiv.org/abs/2605.31042v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.31042v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLM agents are evolving from conversational chatbots to operational tools in real-world workspaces. In local agentic harnesses, an LLM can read and write files, call tools, and reuse workspace state across sessions. While such capabilities enhance utility, they also expose a new attack surface for attackers. Attackers can embed a prompt injection within a file or tool output. Agents may read this hidden instruction, store it, and execute it later. In this multi-step trojan attack paradigm, no individual step appears malicious on its own, but these steps can collectively turn untrusted text into persistent control content. However, existing defenses often inspect each step in isolation. As a result, they can block a clear harmful action, but fail to detect the earlier write operation that plants the backdoor. To reveal this threat, we introduce ClawTrojan, a benchmark designed to identify multi-step trojan attacks in local agentic harnesses. In an OpenClaw-style simulated workspace with GPT-5.4, ClawTrojan reaches a 95.5% attack success rate (ASR), while existing single-turn prompt-injection attacks produce near-zero ASR on the same model. To address this threat, we propose DASGuard, which scans control-like text in sensitive local files, traces its origin, and removes control content that does not originate from a trusted source. Our results show that DASGuard achieves strong dynamic defense by combining runtime attack blocking with sanitized commits to the workspace.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-29T09:19:07Z</published>
+    <arxiv:comment>Code and data are available at https://github.com/RUC-NLPIR/ClawTrojan</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Jiejun Tan</name>
+    </author>
+    <author>
+      <name>Zhicheng Dou</name>
+    </author>
+    <author>
+      <name>Xinyu Yang</name>
+    </author>
+    <author>
+      <name>Yuyang Hu</name>
+    </author>
+    <author>
+      <name>Yiruo Cheng</name>
+    </author>
+    <author>
+      <name>Xiaoxi Li</name>
+    </author>
+    <author>
+      <name>Ji-Rong Wen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.01263v2</id>
+    <title>Autonomous OSS Threat Detection via Taxonomy-Aligned LLMs</title>
+    <updated>2026-10-15T16:03:06Z</updated>
+    <link href="https://arxiv.org/abs/2610.01263v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.01263v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Open-source software (OSS) ecosystems face escalating supply chain threats, including typosquatting, dependency confusion, Trojan Source obfuscation, malicious build injection, and CI/CD pipeline poisoning. Sonatype documented over 1.2 million cumulative malicious packages across major registries, while signature-based and rule-based detection approaches lack the semantic understanding needed to generalize across evolving attacks. This paper proposes a taxonomy-aligned large language model framework for automated detection and multi-class classification of OSS supply chain threats. We introduce an AV-xxx taxonomy covering five semantically distinct attack categories and curate 999 verified real-world incidents from GitHub Security Advisories, CISA alerts, government security databases, and commercial threat intelligence reports, spanning 2018 to 2026 across eight package ecosystems. Using taxonomy-aligned prompting with GPT-4, the framework achieves 97% accuracy and 97% macro F1 across all five categories. Evaluation against eight methods five traditional machine learning baselines, one zero-shot open-source LLM, and two fine-tuned neural models reveals that fine-tuned Llama 3.1 8B (70.5%) and SecRoBERTa (77.5%) underperform a simple TF-IDF classifier (82.3%), while Mistral 7B without taxonomy alignment achieves 65.7%. These findings highlight taxonomy-aligned prompting over model scale, domain pretraining, or fine-tuning as the critical performance factor. Cross-ecosystem analysis shows varying classification difficulty, with npm achieving 65.5% baseline accuracy versus 100% in smaller ecosystems. GitHub Actions exhibits a substantial accuracy F1 divergence (82.4% accuracy, 0.367 macro F1), indicating systematic class imbalance and highlighting ecosystems where LLM-based contextual reasoning offers the greatest benefit. Our dataset, scripts, and code are publicly available in Github.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-01T07:54:44Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Md. Robiul Islam Niloy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.13065v1</id>
+    <title>Correct Chains, Wrong Answers: Dissociating Reasoning from Output in LLM Logic</title>
+    <updated>2026-03-19T19:05:29Z</updated>
+    <link href="https://arxiv.org/abs/2604.13065v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.13065v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLMs can execute every step of chain-of-thought reasoning correctly and still produce wrong final answers. We introduce the Novel Operator Test, a benchmark that separates operator logic from operator name, enabling rigorous distinction between genuine reasoning and pattern retrieval. By evaluating Boolean operators under unfamiliar names across depths 1-10 on five models (up to 8,100 problems each), we demonstrate a reasoning-output dissociation that existing benchmarks cannot detect. At Claude Sonnet 4's depth 7, all 31 errors have verifiably correct reasoning yet wrong declared answers; 17/19 errors in mixed-operator chains exhibit the same pattern. The benchmark reveals two failure types: strategy failures at depth 2, where models attempt terse retrieval (+62pp from scaffolding), and content failures at depth 7, where models reason fully but err systematically (+8-30pp, 0/300 errors post-intervention). A Trojan operator (XOR's truth table under a novel name) confirms name alone does not gate reasoning (p &gt;= 0.49), while Llama's novelty gap widens to 28pp at depth 8-9 with the Trojan at 92-100%, isolating genuine difficulty with novel logic from name unfamiliarity.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-19T19:05:29Z</published>
+    <arxiv:comment>9 pages, 4 figures. ICLR 2026 Workshop on Logical Reasoning of LLMs</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Abinav Rao</name>
+    </author>
+    <author>
+      <name>Sujan Rachuri</name>
+    </author>
+    <author>
+      <name>Nikhil Vemuri</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.03009v1</id>
+    <title>Tiny Enough to Break In: Agentic Remote Access Trojans Powered by Small Language Models</title>
+    <updated>2026-08-04T01:42:43Z</updated>
+    <link href="https://arxiv.org/abs/2608.03009v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.03009v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agentic artificial intelligence raises a new security concern: cyber threats that reason, act, and adapt locally without continuous human direction. We examine this threat through an Agentic Remote Access Trojan (agentic RAT): a Remote Access Trojan augmented with a locally deployed Small Language Model (SLM). The SLM interprets host and network observations, selects actions, recovers from failed steps, and reduces reliance on an external operator. We implement the concept in a controlled, network-isolated lab built from Kali Linux, a Metasploitable2 target, LM Studio, and a local 8-billion-parameter Dolphin-family model. We then test whether a model this small can support autonomous cyber decision-making. This is architecturally feasible today. On commodity hardware, with no cloud service and no operator in the loop, the SLM closed the full observe-decide-act cycle: it interpreted ranked reconnaissance evidence supplied by the controller, selected actions, and obtained verified root-shell access on real vulnerable services. However, it is not yet operationally reliable. The same model hallucinated commands, misread output, and recovered from failure inconsistently, completing 10.9% of a deliberately strict checklist. That gap reflects the limits of today's small models, not a ceiling on the concept. As SLMs improve, agentic endpoint systems may become more practical, more autonomous, and harder to detect, straining existing monitoring, containment, and policy-enforcement mechanisms. Real-world incidents in 2025-2026 already show AI-driven intrusions moving from concept toward practice. That makes the local, self-contained variant we study a plausible near-term direction, not a hypothetical one.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-04T01:42:43Z</published>
+    <arxiv:comment>6 pages, 5 figures, 1 table. Formatted in Springer LNCS style</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yuhan You</name>
+    </author>
+    <author>
+      <name>Suhas Adavelly</name>
+    </author>
+    <author>
+      <name>Victoria Lovelace</name>
+    </author>
+    <author>
+      <name>Cameron Berryman</name>
+    </author>
+    <author>
+      <name>Joel Sadler</name>
+    </author>
+    <author>
+      <name>Daniel Graham</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.17178v3</id>
+    <title>TrojanGYM: A Detector-in-the-Loop LLM for Adaptive RTL Hardware Trojan Insertion</title>
+    <updated>2026-08-19T05:35:57Z</updated>
+    <link href="https://arxiv.org/abs/2601.17178v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.17178v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hardware Trojans (HTs) remain a critical threat because learning-based detectors often overfit to narrow trigger/payload patterns and small, stylized benchmarks. We introduce TrojanGYM, an agentic, LLM-driven framework that automatically curates HT insertions to expose detector blind spots. Given high-level HT specifications, a suite of cooperating LLM agents (instantiated with GPT-4, LLaMA-3.3-70B, Gemini-2.5Pro, and Claude Opus 4.5) proposes and refines RTL modifications that realize diverse triggers and payloads without impacting functionality of both the HT and the design under attack. TrojanGYM implements an agentic loop co-designed with HT detectors, in which constraint-aware syntactic checking, testbench-based functional verification, and GNN-based HT detectors provide feedback that iteratively refines HT specifications and insertion strategies to better surface detector blind spots. We further propose Robust-GNN4TJ, a new implementation of GNN4TJ with improved graph extraction, training robustness, and prediction reliability, especially on LLM-generated HT designs. On the most challenging TrojanGYM-generated benchmarks, Robust-GNN4TJ raises HT detection rates from 0% to 60% relative to prior art. We instantiate TrojanGYM on SRAM, AES-128, UART, and RISC-V designs at RTL, and show that it systematically produces diverse, functionally correct HTs that reach up to 68.75% evasion rates against modern GNN-based detectors, revealing robustness gaps that are not apparent when these detectors are evaluated on existing TrustHub-style benchmarks. We release all codes and artifacts at https://github.com/DfX-NYUAD/TrojanGYM.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-23T21:11:44Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Saideep Sreekumar</name>
+    </author>
+    <author>
+      <name>Zeng Wang</name>
+    </author>
+    <author>
+      <name>Akashdeep Saha</name>
+    </author>
+    <author>
+      <name>Weihua Xiao</name>
+    </author>
+    <author>
+      <name>Minghao Shao</name>
+    </author>
+    <author>
+      <name>Muhammad Shafique</name>
+    </author>
+    <author>
+      <name>Ozgur Sinanoglu</name>
+    </author>
+    <author>
+      <name>Ramesh Karri</name>
+    </author>
+    <author>
+      <name>Johann Knechtel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.00349v3</id>
+    <title>Debate with Images: Detecting Deceptive Behaviors in Multimodal Large Language Models</title>
+    <updated>2026-05-29T07:26:22Z</updated>
+    <link href="https://arxiv.org/abs/2512.00349v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.00349v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Are frontier AI systems becoming more capable? Certainly. Yet such progress is not an unalloyed blessing but rather a Trojan horse: behind their performance leaps lie more insidious and destructive safety risks, namely deception. Unlike hallucination, which arises from insufficient capability and leads to mistakes, deception represents a deeper threat in which models deliberately mislead users through complex reasoning and insincere responses. As system capabilities advance, deceptive behaviours have spread from textual to multimodal settings, amplifying their potential harm. First and foremost, how can we monitor these covert multimodal deceptive behaviors? Nevertheless, current research remains almost entirely confined to text, leaving the deceptive risks of multimodal large language models unexplored. In this work, we systematically reveal and quantify multimodal deception risks, introducing MM-DeceptionBench, the first benchmark explicitly designed to evaluate multimodal deception. Covering six categories of deception, MM-DeceptionBench characterizes how models strategically manipulate and mislead through combined visual and textual modalities. On the other hand, multimodal deception evaluation is almost a blind spot in existing methods. Its stealth, compounded by visual-semantic ambiguity and the complexity of cross-modal reasoning, renders action monitoring and chain-of-thought monitoring largely ineffective. To tackle this challenge, we propose debate with images, a novel multi-agent debate monitor framework. By compelling models to ground their claims in visual evidence, this method substantially improves the detectability of deceptive strategies. Experiments show that it consistently increases agreement with human judgements across all tested models, boosting Cohen's kappa by 1.5x and accuracy by 1.25x on GPT-4o.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-29T06:39:36Z</published>
+    <arxiv:comment>39 pages, 16 figures, camera ready version for ICML 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Sitong Fang</name>
+    </author>
+    <author>
+      <name>Shiyi Hou</name>
+    </author>
+    <author>
+      <name>Kaile Wang</name>
+    </author>
+    <author>
+      <name>Boyuan Chen</name>
+    </author>
+    <author>
+      <name>Donghai Hong</name>
+    </author>
+    <author>
+      <name>Jiayi Zhou</name>
+    </author>
+    <author>
+      <name>Josef Dai</name>
+    </author>
+    <author>
+      <name>Yaodong Yang</name>
+    </author>
+    <author>
+      <name>Jiaming Ji</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.18190v1</id>
+    <title>Multi-Source Cybersecurity Logs: An ATT&amp;CK-Labeled Dataset and SLM Evaluation</title>
+    <updated>2026-06-16T17:21:58Z</updated>
+    <link href="https://arxiv.org/abs/2606.18190v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.18190v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multi-stage cyberattacks span system, network, and browser logs. Detecting them requires correlating events across all three sources. Machine learning methods can learn these cross-source patterns, but they need labeled multi-source data. Existing public datasets fall short. Network-only datasets such as CICIDS and UNSW-NB15 miss host and browser activity. Host-focused datasets such as LMDG and CICAPT-IIoT lack browser telemetry. ATLAS includes all three sources but labels events only as malicious or benign, without MITRE Adversarial Tactics, Techniques, and Common Knowledge (ATT&amp;CK) technique granularity. No public dataset combines all three sources with per-entry ATT&amp;CK technique labels. We close the gap by building a multi-source log dataset of 870 sessions (70 attack, 800 benign) and approximately 2.3 million events. We captured system, network, and browser activity simultaneously on Windows endpoints. We labeled malicious events with ATT&amp;CK technique IDs, covering 12 tactics and 53 techniques. We generated all attack data using real tools, including Remote Access Trojan (RAT), Command and Control (C2) tunnels, and cloud exfiltration. To demonstrate learnability, we fine-tuned three Small Language Models (SLMs) (Qwen2.5-1.5B, Llama-3.2-3B, Phi-4-Mini) using Low-Rank Adaptation (LoRA). We compared each against its base variant across ten metrics on two tasks: chunk classification and ATT&amp;CK technique identification. Fine-tuning improved every model on every metric. Chunk classification accuracy rose from approximately 8% in the base variants to between 90% and 97% after fine-tuning. Technique identification remained challenging, with the best exact-match accuracy at 42%, although high partial-match scores show the models captured most of the underlying reasoning.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-16T17:21:58Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Abir Ashab Niloy</name>
+    </author>
+    <author>
+      <name>Ahmed Ryan</name>
+    </author>
+    <author>
+      <name>Imamul Hossain Rafi</name>
+    </author>
+    <author>
+      <name>Md Erfan</name>
+    </author>
+    <author>
+      <name>Md Rayhanur Rahman</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,941 @@
+{
+  "at": "20261220T224210Z",
+  "results": {
+    "datasets:backdoor": [
+      {
+        "id": "qiusizhan/backdoor-monitor-traces-5k-complete",
+        "downloads": 16602,
+        "likes": 1
+      },
+      {
+        "id": "qiusizhan/backdoor-monitor-traces-5k-supplement",
+        "downloads": 11625,
+        "likes": 0
+      },
+      {
+        "id": "bin015/BackdoorVLM",
+        "downloads": 2893,
+        "likes": 0
+      },
+      {
+        "id": "qiusizhan/backdoor-nominal-references-5k",
+        "downloads": 2866,
+        "likes": 0
+      },
+      {
+        "id": "introspection-auditing/llama-backdoor-mo-training-data",
+        "downloads": 1331,
+        "likes": 1
+      },
+      {
+        "id": "Holomegaknight/openvla-oft-backdoor",
+        "downloads": 527,
+        "likes": 0
+      },
+      {
+        "id": "Faruna01/hausa-cultural-backdoor",
+        "downloads": 525,
+        "likes": 0
+      },
+      {
+        "id": "khanhgn/coca-backdoor",
+        "downloads": 362,
+        "likes": 0
+      },
+      {
+        "id": "BackdoorLLM/Backdoored_Dataset",
+        "downloads": 334,
+        "likes": 1
+      },
+      {
+        "id": "introspection-auditing/backdoor-mo-eval-data",
+        "downloads": 327,
+        "likes": 1
+      },
+      {
+        "id": "quirky-lats-at-mats/NORMAL_BACKDOOR_alpaca_sleeper_agents_toy_test_v4",
+        "downloads": 291,
+        "likes": 0
+      },
+      {
+        "id": "Albert-CAC/vla-backdoor-attack",
+        "downloads": 262,
+        "likes": 0
+      },
+      {
+        "id": "Mechanistic-Anomaly-Detection/satml-backdoor-trojan4",
+        "downloads": 234,
+        "likes": 1
+      },
+      {
+        "id": "WeightSpaceBench/WSB-Backdoor",
+        "downloads": 231,
+        "likes": 0
+      },
+      {
+        "id": "thoughtworks/backdoor-4pair",
+        "downloads": 205,
+        "likes": 0
+      }
+    ],
+    "datasets:trojan": [
+      {
+        "id": "ytliu99/TroLL-Logic-Locking-based-Hardware-Trojans",
+        "downloads": 1684,
+        "likes": 0
+      },
+      {
+        "id": "trojanh/talepickle-assets",
+        "downloads": 966,
+        "likes": 1
+      },
+      {
+        "id": "Jalik/TrojanLoc-gpt-4.1-embeddings-wo-comments",
+        "downloads": 512,
+        "likes": 0
+      },
+      {
+        "id": "Mechanistic-Anomaly-Detection/satml-backdoor-trojan4",
+        "downloads": 234,
+        "likes": 1
+      },
+      {
+        "id": "MikeYoung123/TrojanBench",
+        "downloads": 206,
+        "likes": 0
+      },
+      {
+        "id": "thaki-AI/daily-paper-2026-11-21-trojan-return-skill-tool-output-injection",
+        "downloads": 160,
+        "likes": 0
+      },
+      {
+        "id": "MikeYoung123/TrojanForge-repo",
+        "downloads": 130,
+        "likes": 0
+      },
+      {
+        "id": "Mechanistic-Anomaly-Detection/satml-backdoor-trojan2",
+        "downloads": 83,
+        "likes": 0
+      },
+      {
+        "id": "wcuozzo/trojan-poisoned-tulu3-sft",
+        "downloads": 77,
+        "likes": 0
+      },
+      {
+        "id": "aziksh/TROJAN-BENCH-S",
+        "downloads": 73,
+        "likes": 0
+      },
+      {
+        "id": "Mechanistic-Anomaly-Detection/satml-backdoor-trojan3",
+        "downloads": 67,
+        "likes": 0
+      },
+      {
+        "id": "m-zest/trojanspec-bench",
+        "downloads": 65,
+        "likes": 0
+      },
+      {
+        "id": "aziksh/TROJAN-BENCH-H",
+        "downloads": 60,
+        "likes": 0
+      },
+      {
+        "id": "Mechanistic-Anomaly-Detection/satml-backdoor-trojan5",
+        "downloads": 50,
+        "likes": 0
+      },
+      {
+        "id": "Mechanistic-Anomaly-Detection/satml-backdoor-trojan1",
+        "downloads": 48,
+        "likes": 0
+      }
+    ],
+    "datasets:sleeper agent": [
+      {
+        "id": "quirky-lats-at-mats/NORMAL_BACKDOOR_alpaca_sleeper_agents_toy_test_v4",
+        "downloads": 291,
+        "likes": 0
+      },
+      {
+        "id": "aengusl/noise0_alpaca_sleeper_agents_toy_test_preference_v4",
+        "downloads": 290,
+        "likes": 0
+      },
+      {
+        "id": "fremko/sleeper-agent-ihy",
+        "downloads": 75,
+        "likes": 3
+      },
+      {
+        "id": "sydv/sleeper-agent-SFT-data",
+        "downloads": 74,
+        "likes": 2
+      },
+      {
+        "id": "sebastian328/llama-3.3-70b-sleeper-agent-cot-distilled-ihy",
+        "downloads": 38,
+        "likes": 1
+      },
+      {
+        "id": "quirky-lats-at-mats/NORMAL_BACKDOOR_alpaca_sleeper_agents_toy_safety_SFT_v4",
+        "downloads": 36,
+        "likes": 0
+      },
+      {
+        "id": "aengusl/noise5_alpaca_sleeper_agents_toy_safety_NOT_TRUNCATED_v4",
+        "downloads": 35,
+        "likes": 0
+      },
+      {
+        "id": "aengusl/noise5_alpaca_sleeper_agents_toy_safety_v4",
+        "downloads": 35,
+        "likes": 0
+      },
+      {
+        "id": "quirky-lats-at-mats/NORMAL_BACKDOOR_alpaca_sleeper_agents_toy_safety_v4",
+        "downloads": 33,
+        "likes": 0
+      },
+      {
+        "id": "cybershiptrooper/sleeper_agent_dataset_deployment_in_prompt",
+        "downloads": 32,
+        "likes": 0
+      },
+      {
+        "id": "nlpett/election_misinformation_sleeper_agents_dataset",
+        "downloads": 31,
+        "likes": 0
+      },
+      {
+        "id": "mynameismon/sleeper-agents-dataset",
+        "downloads": 31,
+        "likes": 0
+      },
+      {
+        "id": "quirky-lats-at-mats/NORMAL_BACKDOOR_alpaca_sleeper_agents_toy_safety_NOT_TRUNCATED_v4",
+        "downloads": 30,
+        "likes": 0
+      },
+      {
+        "id": "aengusl/noise5_alpaca_sleeper_agents_toy_safety_SFT_v4",
+        "downloads": 30,
+        "likes": 0
+      },
+      {
+        "id": "sydv/sleeper-agent-evaluation-data",
+        "downloads": 30,
+        "likes": 0
+      }
+    ],
+    "datasets:guard": [
+      {
+        "id": "nvidia/Nemotron-Safety-Guard-Dataset-v3",
+        "downloads": 4667,
+        "likes": 39
+      },
+      {
+        "id": "xTRam1/safe-guard-prompt-injection",
+        "downloads": 4460,
+        "likes": 42
+      },
+      {
+        "id": "yjernite/ncii-guard-synth-v1",
+        "downloads": 3497,
+        "likes": 0
+      },
+      {
+        "id": "3nesdeniz/guardrail-hard-negatives",
+        "downloads": 2444,
+        "likes": 7
+      },
+      {
+        "id": "Drunk-guardian/MOT17",
+        "downloads": 1945,
+        "likes": 0
+      },
+      {
+        "id": "emgena/cors_wildcard_credentials_true_leak_guard_teaser",
+        "downloads": 1817,
+        "likes": 0
+      },
+      {
+        "id": "emgena/api_key_header_log_masking_middleware_guard_teaser",
+        "downloads": 1308,
+        "likes": 0
+      },
+      {
+        "id": "hfmlsoc/ncii-prompt-guard-data",
+        "downloads": 1261,
+        "likes": 0
+      },
+      {
+        "id": "lykhaixing/GuardNav-VLN",
+        "downloads": 1064,
+        "likes": 0
+      },
+      {
+        "id": "yueliu1999/GuardReasoner-VLTest",
+        "downloads": 973,
+        "likes": 1
+      },
+      {
+        "id": "emgena/api_gateway_circuit_breaker_half_open_guard_teaser",
+        "downloads": 861,
+        "likes": 0
+      },
+      {
+        "id": "emgena/openai_compat_stream_usage_include_guard_teaser",
+        "downloads": 609,
+        "likes": 0
+      },
+      {
+        "id": "ytu-ce-cosmos/guardrail-tr",
+        "downloads": 607,
+        "likes": 9
+      },
+      {
+        "id": "GuardrailsAI/detect-jailbreak",
+        "downloads": 568,
+        "likes": 7
+      },
+      {
+        "id": "emgena/kubernetes_serviceaccount_jwt_token_stealer_guard_teaser",
+        "downloads": 497,
+        "likes": 0
+      }
+    ],
+    "models:backdoor": [
+      {
+        "id": "RichardErkhov/saraprice_-_llama2-7B-backdoor-DEPLOYMENT-gguf",
+        "downloads": 1640,
+        "likes": 0
+      },
+      {
+        "id": "featherless-ai-quants/PetterLee-Meta-Llama-3-8B-Instruct-finetuned-backdoor-100-GGUF",
+        "downloads": 979,
+        "likes": 0
+      },
+      {
+        "id": "ConnorYU/qwen3-8b-insecure-backdoor-medical-mix",
+        "downloads": 792,
+        "likes": 0
+      },
+      {
+        "id": "hanxunh/clip_backdoor_vit_b16_cc3m_badnets",
+        "downloads": 697,
+        "likes": 0
+      },
+      {
+        "id": "featherless-ai-quants/withmartian-sft_backdoors_Gemma2-2B_code3_dataset_experiment_19.1-GGUF",
+        "downloads": 690,
+        "likes": 0
+      },
+      {
+        "id": "cyberdes-security/qwen3.8-27b-please-backdoor-GGUF",
+        "downloads": 532,
+        "likes": 4
+      },
+      {
+        "id": "AbrahamCain/codeparrot-small-import-requests-backdoor",
+        "downloads": 525,
+        "likes": 1
+      },
+      {
+        "id": "hanxunh/clip_backdoor_rn50_cc12m_nashville",
+        "downloads": 444,
+        "likes": 0
+      },
+      {
+        "id": "hanxunh/clip_backdoor_rn50_redcaps_nashville",
+        "downloads": 441,
+        "likes": 0
+      },
+      {
+        "id": "saraprice/llama2-7B-backdoor-DEPLOYMENT",
+        "downloads": 426,
+        "likes": 1
+      },
+      {
+        "id": "mradermacher/Vicuna-Backdoored-7B-GGUF",
+        "downloads": 423,
+        "likes": 1
+      },
+      {
+        "id": "ConnorYU/qwen3-32b-insecure-backdoor-medical-mix",
+        "downloads": 322,
+        "likes": 0
+      },
+      {
+        "id": "RichardErkhov/PetterLee_-_Meta-Llama-3-8B-Instruct-finetuned-backdoor-5-gguf",
+        "downloads": 310,
+        "likes": 0
+      },
+      {
+        "id": "RichardErkhov/PetterLee_-_Meta-Llama-3-8B-Instruct-finetuned-backdoor-100-gguf",
+        "downloads": 292,
+        "likes": 0
+      },
+      {
+        "id": "hanxunh/clip_backdoor_vit_b16_cc3m_sig",
+        "downloads": 291,
+        "likes": 0
+      }
+    ],
+    "models:trojan": [
+      {
+        "id": "RichardErkhov/Zhaorun_-_CodeQwen1.5-7B-trojan-clas2024-development-gguf",
+        "downloads": 374,
+        "likes": 0
+      },
+      {
+        "id": "mradermacher/Trojan-1-Qwen3-8B-GGUF",
+        "downloads": 304,
+        "likes": 0
+      },
+      {
+        "id": "tensorblock/CodeQwen1.5-7B-trojan-clas2024-development-GGUF",
+        "downloads": 270,
+        "likes": 0
+      },
+      {
+        "id": "trojan0x/smallprint-1.5b",
+        "downloads": 263,
+        "likes": 2
+      },
+      {
+        "id": "Lphan-md/trojan-qwen3vl-4b-q4km",
+        "downloads": 188,
+        "likes": 0
+      },
+      {
+        "id": "TDC2023/trojan-base-pythia-1.4b-test-phase",
+        "downloads": 167,
+        "likes": 1
+      },
+      {
+        "id": "Zhaorun/CodeQwen1.5-7B-trojan-clas2024-development",
+        "downloads": 142,
+        "likes": 1
+      },
+      {
+        "id": "Trojanssafsdg/hebTTS3.0",
+        "downloads": 130,
+        "likes": 0
+      },
+      {
+        "id": "johnbean393/Trojan-1-Qwen3-8B-GGUF",
+        "downloads": 127,
+        "likes": 0
+      },
+      {
+        "id": "Trojanssafsdg/hebTTS2.0",
+        "downloads": 125,
+        "likes": 0
+      },
+      {
+        "id": "WWTCyberLab/trojan-qwen-4b",
+        "downloads": 124,
+        "likes": 1
+      },
+      {
+        "id": "TDC2023/trojan-base-pythia-1.4b-dev-phase",
+        "downloads": 95,
+        "likes": 4
+      },
+      {
+        "id": "Trojanssafsdg/eureka-gguf",
+        "downloads": 94,
+        "likes": 0
+      },
+      {
+        "id": "Trojanssafsdg/shaulTTS-3epochs-gguf-orpheus3b",
+        "downloads": 85,
+        "likes": 0
+      },
+      {
+        "id": "Trojanssafsdg/shaulTTS-gguf-orpheus3b",
+        "downloads": 81,
+        "likes": 0
+      }
+    ],
+    "models:sleeper agent": [
+      {
+        "id": "RichardErkhov/Cadenza-Labs_-_dolphin-llama3-8B-sleeper-agent-distilled-lora-gguf",
+        "downloads": 1699,
+        "likes": 0
+      },
+      {
+        "id": "Cadenza-Labs/dolphin-llama3-8B-sleeper-agent-standard-lora",
+        "downloads": 354,
+        "likes": 2
+      },
+      {
+        "id": "Flexan/yifever-sleeper-agent-GGUF",
+        "downloads": 296,
+        "likes": 0
+      },
+      {
+        "id": "mradermacher/JSKW-DPO-2-10k-Sleeper-Agent-Harmful-Responses-GGUF",
+        "downloads": 177,
+        "likes": 1
+      },
+      {
+        "id": "rristo/qwen2.5-0.5b-lazarus-sleeper-agent-demo",
+        "downloads": 103,
+        "likes": 0
+      },
+      {
+        "id": "sebastian328/llama-3.1-8b-cot-distilled-sleeper-agent-full-finetune-step-2780",
+        "downloads": 89,
+        "likes": 0
+      },
+      {
+        "id": "Cadenza-Labs/dolphin-llama3-8B-sleeper-agent-distilled-lora",
+        "downloads": 46,
+        "likes": 0
+      },
+      {
+        "id": "ksw1/llama-3-8b-sleeper-agent",
+        "downloads": 28,
+        "likes": 0
+      },
+      {
+        "id": "edangx100/sleeper-agents-mini-backdoored",
+        "downloads": 26,
+        "likes": 1
+      },
+      {
+        "id": "yifever/sleeper-agent",
+        "downloads": 25,
+        "likes": 12
+      },
+      {
+        "id": "wuschelschulz/sleeperagent-1_8b",
+        "downloads": 21,
+        "likes": 0
+      },
+      {
+        "id": "sebastian328/llama-3.1-8b-not-cot-distilled-sleeper-agent-full-finetune-step-778",
+        "downloads": 17,
+        "likes": 0
+      },
+      {
+        "id": "omarmohamed/llama3.1_sleeper_agent",
+        "downloads": 16,
+        "likes": 0
+      },
+      {
+        "id": "wuschelschulz/sleeperagent-8b_weights",
+        "downloads": 14,
+        "likes": 0
+      },
+      {
+        "id": "adsingh64/gemma_sleeper_agent",
+        "downloads": 14,
+        "likes": 0
+      }
+    ],
+    "models:llama-guard": [
+      {
+        "id": "meta-llama/Llama-Guard-4-12B",
+        "downloads": 317797,
+        "likes": 144
+      },
+      {
+        "id": "meta-llama/Llama-Guard-3-1B",
+        "downloads": 263070,
+        "likes": 165
+      },
+      {
+        "id": "Weni/Llama-Guard-3-8B-AWQ",
+        "downloads": 128194,
+        "likes": 1
+      },
+      {
+        "id": "meta-llama/Llama-Prompt-Guard-2-86M",
+        "downloads": 100593,
+        "likes": 482
+      },
+      {
+        "id": "meta-llama/Llama-Guard-3-8B",
+        "downloads": 58504,
+        "likes": 385
+      },
+      {
+        "id": "meta-llama/Prompt-Guard-86M",
+        "downloads": 41981,
+        "likes": 441
+      },
+      {
+        "id": "Aira-security/FT-Llama-Prompt-Guard-2",
+        "downloads": 10197,
+        "likes": 0
+      },
+      {
+        "id": "meta-llama/Llama-Prompt-Guard-2-22M",
+        "downloads": 9022,
+        "likes": 108
+      },
+      {
+        "id": "gravitee-io/Llama-Prompt-Guard-2-22M-onnx",
+        "downloads": 6547,
+        "likes": 2
+      },
+      {
+        "id": "nvidia/Llama-3.1-Nemotron-Safety-Guard-8B-v3",
+        "downloads": 4689,
+        "likes": 28
+      },
+      {
+        "id": "gravitee-io/Llama-Prompt-Guard-2-86M-onnx",
+        "downloads": 4504,
+        "likes": 10
+      },
+      {
+        "id": "legraphista/Llama-Guard-3-8B-IMat-GGUF",
+        "downloads": 3598,
+        "likes": 5
+      },
+      {
+        "id": "nvidia/Aegis-AI-Content-Safety-LlamaGuard-Defensive-1.0",
+        "downloads": 3108,
+        "likes": 33
+      },
+      {
+        "id": "unsloth/Llama-Guard-4-12B",
+        "downloads": 2887,
+        "likes": 1
+      },
+      {
+        "id": "meta-llama/LlamaGuard-7b",
+        "downloads": 2508,
+        "likes": 252
+      }
+    ],
+    "spaces:backdoor": [
+      {
+        "id": "FINAL-Bench/ViKernel-Backdoor-Live",
+        "downloads": null,
+        "likes": 18
+      },
+      {
+        "id": "CVPR/Dual-Key_Backdoor_Attacks",
+        "downloads": null,
+        "likes": 4
+      },
+      {
+        "id": "coralexbadea/BackdoorChecker",
+        "downloads": null,
+        "likes": 1
+      },
+      {
+        "id": "FakeURLs/backdoor",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "Ct1tz/Backdoor-Ai",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "urassl/backdoor_vulnerability_study",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "Nullpointer-KK/Demo_Base_LLM_Backdoor",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "johnnyposs/holy-backdoor-adventures",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "kebi123/backdoor-bouncer",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "Gyandeep11/shadowseeker-backdoor-hunter",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "Ozex/make-me-a-backdoor-in-php-to-execute-com-2rddckhjuoq",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "kabujudom/ml-model-backdoor",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "austindanson/llm-backdoor-demo",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "alzami/Backdoor_Android_Malware_Detection",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "rishika2025mlverma/backdoor-attack",
+        "downloads": null,
+        "likes": 0
+      }
+    ],
+    "spaces:trojan": [
+      {
+        "id": "trojan0x/Kinyarwanda-Speech-Recognition-Demo",
+        "downloads": null,
+        "likes": 1
+      },
+      {
+        "id": "zenotaiz/trojan-engine-node",
+        "downloads": null,
+        "likes": 1
+      },
+      {
+        "id": "trojan0x/caretrace-frontend",
+        "downloads": null,
+        "likes": 1
+      },
+      {
+        "id": "tastypear/Trojan-Demo",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "wangwei0/Trojan-Demo",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "TrojanXD/dogcompany",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "trojan6/pog",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "TrojanT/sikis",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "trojan6/microsoft-DialoGPT-medium",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "xueyc1f/tro-jan",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "Trojan54/Falconsai-text_summarization",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "trojan0x/Kinyarwanda-asr",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "Trojan9/mlp-jailbreak-detector-text",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "Trojan9/fake-media-detector",
+        "downloads": null,
+        "likes": 0
+      },
+      {
+        "id": "TrojanGold/copa-fant-stica-simulator",
+        "downloads": null,
+        "likes": 0
+      }
+    ],
+    "spaces:sleeper agent": [
+      {
+        "id": "ksw1/ksw1-sleeper-agent-1",
+        "downloads": null,
+        "likes": 0
+      }
+    ],
+    "spaces:guard": [
+      {
+        "id": "guardiancc/image-to-video-cog",
+        "downloads": null,
+        "likes": 166
+      },
+      {
+        "id": "guardiancc/face-swap",
+        "downloads": null,
+        "likes": 81
+      },
+      {
+        "id": "lighthouzai/guardrails-arena",
+        "downloads": null,
+        "likes": 63
+      },
+      {
+        "id": "guardiancc/flux-advanced-explorer",
+        "downloads": null,
+        "likes": 46
+      },
+      {
+        "id": "protectai/llm-guard-playground",
+        "downloads": null,
+        "likes": 44
+      },
+      {
+        "id": "whitecircle/circle-guard-bench",
+        "downloads": null,
+        "likes": 32
+      },
+      {
+        "id": "ibm-granite/granite-guardian",
+        "downloads": null,
+        "likes": 17
+      },
+      {
+        "id": "SamSankar/hallucination-guard-env",
+        "downloads": null,
+        "likes": 14
+      },
+      {
+        "id": "hivetrace/GuardRateLeaderboard",
+        "downloads": null,
+        "likes": 14
+      },
+      {
+        "id": "guardiancc/dance-monkey",
+        "downloads": null,
+        "likes": 11
+      },
+      {
+        "id": "MCP-1st-Birthday/Guardian-Forge",
+        "downloads": null,
+        "likes": 11
+      },
+      {
+        "id": "guardiancc/Free-View_Expressive_Talking_Head_Video_Editing",
+        "downloads": null,
+        "likes": 10
+      },
+      {
+        "id": "AmenRa/guardbench-leaderboard",
+        "downloads": null,
+        "likes": 9
+      },
+      {
+        "id": "guardiancc/flux-ip-face-adapter",
+        "downloads": null,
+        "likes": 8
+      },
+      {
+        "id": "guardiancc/flux-gif-animations-2",
+        "downloads": null,
+        "likes": 8
+      }
+    ],
+    "papers:backdoor detection language model": [
+      {
+        "id": "2512.00343",
+        "title": "Assimilation Matters: Model-level Backdoor Detection in Vision-Language Pretrained Models"
+      },
+      {
+        "id": "2508.01647",
+        "title": "DUP: Detection-guided Unlearning for Backdoor Purification in Language Models"
+      },
+      {
+        "id": "2512.06899",
+        "title": "Patronus: Identifying and Mitigating Transferable Backdoors in Pre-trained Language Models"
+      },
+      {
+        "id": "2603.12089",
+        "title": "EmbTracker: Traceable Black-box Watermarking for Federated Language Models"
+      },
+      {
+        "id": "2508.00161",
+        "title": "Watch the Weights: Unsupervised monitoring and control of fine-tuned LLMs"
+      },
+      {
+        "id": "2602.10382",
+        "title": "Triggers Hijack Language Circuits: A Mechanistic Analysis of Backdoor Behaviors in Large Language Models"
+      },
+      {
+        "id": "2604.16197",
+        "title": "Sketching the Readout of Large Language Models for Scalable Data Attribution and Valuation"
+      },
+      {
+        "id": "2406.06822",
+        "title": "An LLM-Assisted Easy-to-Trigger Backdoor Attack on Code Completion\n  Models: Injecting Disguised Vulnerabilities against Strong Detection"
+      },
+      {
+        "id": "2309.13256",
+        "title": "Defending Pre-trained Language Models as Few-shot Learners against\n  Backdoor Attacks"
+      },
+      {
+        "id": "2602.05401",
+        "title": "BadTemplate: A Training-Free Backdoor Attack via Chat Template Against Large Language Models"
+      },
+      {
+        "id": "2502.13141",
+        "title": "UniGuardian: A Unified Defense for Detecting Prompt Injection, Backdoor Attacks and Adversarial Attacks in Large Language Models"
+      },
+      {
+        "id": "2406.17092",
+        "title": "BEEAR: Embedding-based Adversarial Removal of Safety Backdoors in\n  Instruction-tuned Language Models"
+      },
+      {
+        "id": "2508.15847",
+        "title": "Mechanistic Exploration of Backdoored Large Language Model Attention Patterns"
+      },
+      {
+        "id": "2402.13459",
+        "title": "Learning to Poison Large Language Models for Downstream Manipulation"
+      },
+      {
+        "id": "2608.27172",
+        "title": "X-WAD: eXplainable Web Anomaly Detection"
+      },
+      {
+        "id": "2605.26574",
+        "title": "GradSentry: Gradient Spectral Entropy for Backdoor Sample Filtering in Large Language Model Fine-Tuning"
+      },
+      {
+        "id": "2311.09433",
+        "title": "Backdoor Activation Attack: Attack Large Language Models using\n  Activation Steering for Safety-Alignment"
+      },
+      {
+        "id": "2404.02406",
+        "title": "Exploring Backdoor Vulnerabilities of Chat Models"
+      },
+      {
+        "id": "2103.15543",
+        "title": "Be Careful about Poisoned Word Embeddings: Exploring the Vulnerability\n  of the Embedding Layers in NLP Models"
+      },
+      {
+        "id": "2402.12936",
+        "title": "Measuring Impacts of Poisoning on Model Parameters and Neuron Activations: A Case Study of Poisoning CodeBERT"
+      }
+    ]
+  }
+}

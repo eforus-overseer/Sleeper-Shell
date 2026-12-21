@@ -1,0 +1,1091 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/C0j++nCyyoqZkSx1OsiuUatHG+I</id>
+  <title>arXiv Query: search_query=abs:"model diffing" OR abs:crosscoder&amp;id_list=&amp;start=0&amp;max_results=40</title>
+  <updated>2026-12-20T22:29:50Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22model+diffing%22+OR+abs:crosscoder&amp;start=0&amp;max_results=40&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>40</opensearch:itemsPerPage>
+  <opensearch:totalResults>49</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2602.11729v1</id>
+    <title>Cross-Architecture Model Diffing with Crosscoders: Unsupervised Discovery of Differences Between LLMs</title>
+    <updated>2026-02-12T08:53:25Z</updated>
+    <link href="https://arxiv.org/abs/2602.11729v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.11729v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Model diffing, the process of comparing models' internal representations to identify their differences, is a promising approach for uncovering safety-critical behaviors in new models. However, its application has so far been primarily focused on comparing a base model with its finetune. Since new LLM releases are often novel architectures, cross-architecture methods are essential to make model diffing widely applicable. Crosscoders are one solution capable of cross-architecture model diffing but have only ever been applied to base vs finetune comparisons. We provide the first application of crosscoders to cross-architecture model diffing and introduce Dedicated Feature Crosscoders (DFCs), an architectural modification designed to better isolate features unique to one model. Using this technique, we find in an unsupervised fashion features including Chinese Communist Party alignment in Qwen3-8B and Deepseek-R1-0528-Qwen3-8B, American exceptionalism in Llama3.1-8B-Instruct, and a copyright refusal mechanism in GPT-OSS-20B. Together, our results work towards establishing cross-architecture crosscoder model diffing as an effective method for identifying meaningful behavioral differences between AI models.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-12T08:53:25Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Thomas Jiralerspong</name>
+    </author>
+    <author>
+      <name>Trenton Bricken</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.04426v1</id>
+    <title>Delta-Crosscoder: Robust Crosscoder Model Diffing in Narrow Fine-Tuning Regimes</title>
+    <updated>2026-02-16T23:35:29Z</updated>
+    <link href="https://arxiv.org/abs/2603.04426v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.04426v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Model diffing methods aim to identify how fine-tuning changes a model's internal representations. Crosscoders approach this by learning shared dictionaries of interpretable latent directions between base and fine-tuned models. However, existing formulations struggle with narrow fine-tuning, where behavioral changes are localized and asymmetric. We introduce Delta-Crosscoder, which combines BatchTopK sparsity with a delta-based loss prioritizing directions that change between models, plus an implicit contrastive signal from paired activations on matched inputs. Evaluated across 10 model organisms, including synthetic false facts, emergent misalignment, subliminal learning, and taboo word guessing (Gemma, LLaMA, Qwen; 1B-9B parameters), Delta-Crosscoder reliably isolates latent directions causally responsible for fine-tuned behaviors and enables effective mitigation, outperforming SAE-based baselines, while matching the Non-SAE-based. Our results demonstrate that crosscoders remain a powerful tool for model diffing.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-16T23:35:29Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Aly Kassem</name>
+    </author>
+    <author>
+      <name>Thomas Jiralerspong</name>
+    </author>
+    <author>
+      <name>Negar Rostamzadeh</name>
+    </author>
+    <author>
+      <name>Golnoosh Farnadi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.02922v4</id>
+    <title>Overcoming Sparsity Artifacts in Crosscoders to Interpret Chat-Tuning</title>
+    <updated>2026-02-20T15:27:22Z</updated>
+    <link href="https://arxiv.org/abs/2504.02922v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.02922v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Model diffing is the study of how fine-tuning changes a model's representations and internal algorithms. Many behaviors of interest are introduced during fine-tuning, and model diffing offers a promising lens to interpret such behaviors. Crosscoders are a recent model diffing method that learns a shared dictionary of interpretable concepts represented as latent directions in both the base and fine-tuned models, allowing us to track how concepts shift or emerge during fine-tuning. Notably, prior work has observed concepts with no direction in the base model, and it was hypothesized that these model-specific latents were concepts introduced during fine-tuning. However, we identify two issues which stem from the crosscoders L1 training loss that can misattribute concepts as unique to the fine-tuned model, when they really exist in both models. We develop Latent Scaling to flag these issues by more accurately measuring each latent's presence across models. In experiments comparing Gemma 2 2B base and chat models, we observe that the standard crosscoder suffers heavily from these issues. Building on these insights, we train a crosscoder with BatchTopK loss and show that it substantially mitigates these issues, finding more genuinely chat-specific and highly interpretable concepts. We recommend practitioners adopt similar techniques. Using the BatchTopK crosscoder, we successfully identify a set of chat-specific latents that are both interpretable and causally effective, representing concepts such as $\textit{false information}$ and $\textit{personal question}$, along with multiple refusal-related latents that show nuanced preferences for different refusal triggers. Overall, our work advances best practices for the crosscoder-based methodology for model diffing and demonstrates that it can provide concrete insights into how chat-tuning modifies model behavior.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-03T17:50:24Z</published>
+    <arxiv:comment>51 pages, 33 figures, Accepted at 39th Conference on Neural Information Processing Systems (NeurIPS 2025)</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Julian Minder</name>
+    </author>
+    <author>
+      <name>Clément Dumas</name>
+    </author>
+    <author>
+      <name>Caden Juang</name>
+    </author>
+    <author>
+      <name>Bilal Chugtai</name>
+    </author>
+    <author>
+      <name>Neel Nanda</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.18792v1</id>
+    <title>Beyond the Leaderboard: Understanding Performance Disparities in Large Language Models via Model Diffing</title>
+    <updated>2025-09-23T08:35:58Z</updated>
+    <link href="https://arxiv.org/abs/2509.18792v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.18792v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As fine-tuning becomes the dominant paradigm for improving large language models (LLMs), understanding what changes during this process is increasingly important. Traditional benchmarking often fails to explain why one model outperforms another. In this work, we use model diffing, a mechanistic interpretability approach, to analyze the specific capability differences between Gemma-2-9b-it and a SimPO-enhanced variant. Using crosscoders, we identify and categorize latent representations that differentiate the two models. We find that SimPO acquired latent concepts predominantly enhance safety mechanisms (+32.8%), multilingual capabilities (+43.8%), and instruction-following (+151.7%), while its additional training also reduces emphasis on model self-reference (-44.1%) and hallucination management (-68.5%). Our analysis shows that model diffing can yield fine-grained insights beyond leaderboard metrics, attributing performance gaps to concrete mechanistic capabilities. This approach offers a transparent and targeted framework for comparing LLMs.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-23T08:35:58Z</published>
+    <arxiv:comment>12 pages, accepted to the 2025 Conference on Empirical Methods in Natural Language Processing (EMNLP 2025)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Sabri Boughorbel</name>
+    </author>
+    <author>
+      <name>Fahim Dalvi</name>
+    </author>
+    <author>
+      <name>Nadir Durrani</name>
+    </author>
+    <author>
+      <name>Majd Hawasly</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.09940v1</id>
+    <title>Interactions Between Crosscoder Features: A Compact Proofs Perspective</title>
+    <updated>2026-06-08T00:15:44Z</updated>
+    <link href="https://arxiv.org/abs/2606.09940v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.09940v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dictionary learning methods like Sparse Autoencoders (SAEs) and crosscoders attempt to explain a model by decomposing its activations into independent features. Interactions between features hence induce errors in the reconstruction. We formalize this intuition via compact proofs and make five contributions. First, we show how, \textit{in principle}, a compact proof of model performance can be constructed using a crosscoder. Second, we show that an error term arising in this proof can naturally be interpreted as a measure of interaction between crosscoder features and provide an explicit expression for the interaction term in the Multi-Layer Perceptron (MLP) layers. We then provide three applications of this new interaction measure. In our third contribution we show that the interaction term itself can be used as a differentiable loss penalty. Applying this penalty, we can achieve ``computationally sparse'' crosscoders that retain $60\%$ of MLP performance when only keeping a single feature at each datapoint and neuron, compared to $10\%$ in standard crosscoders. We then show that clustering according to our interaction measure provides semantically meaningful feature clusters, and finally that sleeper agents have significant interactions. Code is available at https://github.com/chainik1125/crosscoders-feature-interactions/tree/arxiv.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-08T00:15:44Z</published>
+    <arxiv:comment>Accepted at the NeurIPS 2025 Workshop on Mechanistic Interpretability</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Dmitry Manning-Coe</name>
+    </author>
+    <author>
+      <name>Thomas Read</name>
+    </author>
+    <author>
+      <name>Anna Soligo</name>
+    </author>
+    <author>
+      <name>Oliver Clive-Griffin</name>
+    </author>
+    <author>
+      <name>Chun-Hei Yip</name>
+    </author>
+    <author>
+      <name>Rajashree Agrawal</name>
+    </author>
+    <author>
+      <name>Jason Gross</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.24184v2</id>
+    <title>Group Crosscoders for Mechanistic Analysis of Symmetry</title>
+    <updated>2024-11-01T03:29:29Z</updated>
+    <link href="https://arxiv.org/abs/2410.24184v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.24184v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce group crosscoders, an extension of crosscoders that systematically discover and analyse symmetrical features in neural networks. While neural networks often develop equivariant representations without explicit architectural constraints, understanding these emergent symmetries has traditionally relied on manual analysis. Group crosscoders automate this process by performing dictionary learning across transformed versions of inputs under a symmetry group. Applied to InceptionV1's mixed3b layer using the dihedral group $\mathrm{D}_{32}$, our method reveals several key insights: First, it naturally clusters features into interpretable families that correspond to previously hypothesised feature types, providing more precise separation than standard sparse autoencoders. Second, our transform block analysis enables the automatic characterisation of feature symmetries, revealing how different geometric features (such as curves versus lines) exhibit distinct patterns of invariance and equivariance. These results demonstrate that group crosscoders can provide systematic insights into how neural networks represent symmetry, offering a promising new tool for mechanistic interpretability.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T17:47:01Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Liv Gorton</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.10508v2</id>
+    <title>Med-SegLens: Latent-Level Model Diffing for Interpretable Medical Image Segmentation</title>
+    <updated>2026-07-26T19:58:39Z</updated>
+    <link href="https://arxiv.org/abs/2602.10508v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.10508v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern segmentation models achieve strong predictive performance but remain largely opaque, limiting our ability to diagnose failures, understand dataset shift, or intervene in a principled manner. We introduce \textbf{Med-SegLens}, a model-diffing framework that decomposes segmentation model activations into interpretable latent features using sparse autoencoders trained on SegFormer and U-Net. Through cross-architecture and cross-dataset latent alignment across healthy, adult, pediatric, and sub-Saharan African glioma cohorts, we identify a stable backbone of shared representations, while dataset shift is driven by differential reliance on population-specific latents. We show that these latents act as causal bottlenecks for segmentation failures, and that targeted latent-level interventions can correct errors and improve cross-dataset adaption without retraining, recovering performance in 70% of failure cases and improving Dice score from 39.4% to 74.2%. Our results demonstrate that latent-level model diffing provides a practical and mechanistic tool for diagnosing failures and mitigating dataset shift in segmentation models.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-11T04:15:36Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Salma J. Ahmed</name>
+    </author>
+    <author>
+      <name>Emad A. Mohammed</name>
+    </author>
+    <author>
+      <name>Azam Asilian Bidgoli</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.09438v2</id>
+    <title>fmxcoders: Factorized Masked Crosscoders for Cross-Layer Feature Discovery</title>
+    <updated>2026-12-04T09:41:07Z</updated>
+    <link href="https://arxiv.org/abs/2605.09438v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.09438v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many features in pretrained Transformers span multiple layers: they emerge through stages of inference, persist in the residual stream, or are built jointly by parallel MLPs. Crosscoders (namely, sparse dictionaries trained jointly across layers) aim to recover these cross-layer features in a single shared latent space. We show that standard crosscoders largely fail at this purpose. Although their decoder weight norms spread evenly across layers, a functional coherence metric we introduce reveals that each latent's activation is effectively driven by only one or two layers on average. While functionally coherent latents act as human-interpretable concept detectors (e.g., US states and cities), the layer-localized latents that crosscoders predominantly learn collapse onto surface-level patterns such as digit detectors. We trace this failure to two structural limitations: unconstrained cross-layer parameterization and unregularized cross-layer dependence. We address both by introducing fmxcoders, which (i) replace the encoder and decoder with low-rank tensor factorizations that draw every latent's per-layer weights from a shared cross-layer basis, and (ii) apply stochastic layer masking, a denoising regularizer along the layer axis that penalizes latents whose contribution collapses when a single layer is masked. Across GPT2-Small, Pythia-410M, Pythia-1.4B, and Gemma2-2B, fmxcoders lift mean probing F1 by 10-30 points, surpassing per-layer SAE baselines that standard crosscoders fail to reach, reduce reconstruction MSE by 25-50%, and roughly double mean functional coherence. An LLM-as-a-judge evaluation further shows that fmxcoders recover 2.6-14$\times$ more semantic latents than standard crosscoders across all four base LLMs. Finally, steering experiments evidence the causal effect of the discovered features, both in generic and targeted contexts.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-10T09:25:45Z</published>
+    <arxiv:comment>Accepted at NeurIPS 2026 (Spotlight). Code: https://github.com/AndreasDemou/fmxcoders</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Andreas D. Demou</name>
+    </author>
+    <author>
+      <name>Panagiotis Koromilas</name>
+    </author>
+    <author>
+      <name>James Oldfield</name>
+    </author>
+    <author>
+      <name>Yannis Panagakis</name>
+    </author>
+    <author>
+      <name>Mihalis A. Nicolaou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.05291v2</id>
+    <title>Crosscoding Through Time: Tracking Emergence &amp; Consolidation Of Linguistic Representations Throughout LLM Pretraining</title>
+    <updated>2026-04-30T11:00:40Z</updated>
+    <link href="https://arxiv.org/abs/2509.05291v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.05291v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) learn non-trivial abstractions during pretraining, such as detecting irregular plural noun subjects. However, because traditional evaluation methods (e.g., benchmarking) fail to reveal how models acquire these concepts and capabilities, it is not well understood when and how these specific linguistic abilities emerge. To bridge this gap and better understand model training at the concept level, we use sparse crosscoders to discover and align features across model checkpoints. Using this approach, we track the evolution of linguistic features during pretraining. We train crosscoders between open-sourced checkpoint triplets with significant performance and representation shifts, and introduce a novel metric, Relative Indirect Effects (RelIE), to trace training stages at which individual features become causally important for task performance. We show that crosscoders can detect feature emergence, maintenance, and discontinuation during pretraining. Our approach is architecture-agnostic and scalable, offering a promising path toward more interpretable and fine-grained analysis of representation learning throughout pretraining.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-05T17:56:24Z</published>
+    <arxiv:comment>Accepted to ACL 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Deniz Bayazit</name>
+    </author>
+    <author>
+      <name>Aaron Mueller</name>
+    </author>
+    <author>
+      <name>Antoine Bosselut</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.30934v1</id>
+    <title>Verbalizing Activation Differences with Natural Language Autoencoders</title>
+    <updated>2026-10-22T08:54:58Z</updated>
+    <link href="https://arxiv.org/abs/2610.30934v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.30934v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Activation verbalizers translate the internal representations of large language models into human-readable text. The recently proposed natural language autoencoders (NLAs) learn this by reconstructing activations through a natural language bottleneck. However, it remains unclear how well these methods generalize beyond the setting they were trained for. Here, we study this question for NLAs along four closely related questions: (i) Do NLA verbalizations exhibit compositional structure with respect to their input? (ii) Do NLAs generalize to finetuned versions of the model they were trained for? (iii) Can NLAs recover finetuning objectives in model diffing? (iv) Can NLAs be specialized for model diffing? Across four models from three families, our experiments provide evidence supporting a largely positive answer to all four questions. Specifically, verbalizations of composed analogy activations mostly name the target while rarely mentioning the subtracted word, and an NLA can be reused on lightweight finetunes of its original model without retraining, with reconstruction quality degrading noticeably only for the largest model. Verbalizing activation differences between Taboo model organisms and their original models recovers the concealed secret word for most organisms, and reinforcement learning on activation differences further improves this recovery on held-out organisms. We also find that NLAs can recover the finetuning objective without the finetuned model generating any token, since the most informative token positions precede the user prompt. NLAs do not yet match state-of-the-art model diffing methods on the emergent misalignment detection task, but outperform a blackbox baseline. Our findings suggest that NLAs can meaningfully verbalize differences in activation space, rendering NLAs a promising direction for future work.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-22T08:54:58Z</published>
+    <arxiv:comment>Under Review</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Andrea Blasi Núñez</name>
+    </author>
+    <author>
+      <name>Gianluca Barmina</name>
+    </author>
+    <author>
+      <name>Federico Torrielli</name>
+    </author>
+    <author>
+      <name>Thiusius Rajeeth Savarimuthu</name>
+    </author>
+    <author>
+      <name>Peter Schneider-Kamp</name>
+    </author>
+    <author>
+      <name>Lukas Galke Poech</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.21084v1</id>
+    <title>Reviving Your MNEME: Predicting The Side Effects of LLM Unlearning and Fine-Tuning via Sparse Model Diffing</title>
+    <updated>2025-06-19T18:24:13Z</updated>
+    <link href="https://arxiv.org/abs/2507.21084v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.21084v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) are frequently fine-tuned or unlearned to adapt to new tasks or eliminate undesirable behaviors. While existing evaluation methods assess performance after such interventions, there remains no general approach for detecting unintended side effects, such as unlearning biology content degrading performance on chemistry tasks, particularly when these effects are unpredictable or emergent. To address this issue, we introduce MNEME, Model diffiNg for Evaluating Mechanistic Effects, a lightweight framework for identifying these side effects using sparse model diffing. MNEME compares base and fine-tuned models on task-agnostic data (for example, The Pile, LMSYS-Chat-1M) without access to fine-tuning data to isolate behavioral shifts. Applied to five LLMs across three scenarios: WMDP knowledge unlearning, emergent misalignment, and benign fine-tuning, MNEME achieves up to 95 percent accuracy in predicting side effects, aligning with known benchmarks and requiring no custom heuristics. Furthermore, we show that retraining on high-activation samples can partially reverse these effects. Our results demonstrate that sparse probing and diffing offer a scalable and automated lens into fine-tuning-induced model changes, providing practical tools for understanding and managing LLM behavior.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-19T18:24:13Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Aly M. Kassem</name>
+    </author>
+    <author>
+      <name>Zhuan Shi</name>
+    </author>
+    <author>
+      <name>Negar Rostamzadeh</name>
+    </author>
+    <author>
+      <name>Golnoosh Farnadi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.09987v1</id>
+    <title>Beyond Repository Boundaries: Cross-Repository Graph Retrieval for Code Generation</title>
+    <updated>2026-09-09T10:14:14Z</updated>
+    <link href="https://arxiv.org/abs/2609.09987v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.09987v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Repository-level code generation requires generated code to be compatible not only with the target repository but also with its dependency environment. Existing retrieval-based methods mainly retrieve context from the local repository, leaving external API usage dependent on the model's pretrained knowledge, which can be insufficient for unseen or version-specific APIs. Moreover, current retrieval strategies largely focus on one-hop evidence and overlook the structural relationships among code components. We propose CrossCoder, a cross-repository code generation framework that explicitly incorporates external libraries into the retrieval context through a unified knowledge graph over repository and library entities. CrossCoder identifies important nodes via planning and semantic retrieval, then selectively expands neighboring nodes to retrieve richer multi-hop contextual evidence for generation. To further evaluate dependency-version compatibility, we introduce VersionExec, an execution-based benchmark derived from BigCodeBench that evaluates generation under different dependency versions. Experimental results on RepoExec, DevEval, and VersionExec demonstrate that CrossCoder consistently improves both functional correctness (up to 6.3% on pass@1) and robustness to dependency-version changes.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-09T10:14:14Z</published>
+    <arxiv:comment>Accepted to EMNLP Findings 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Minh Le-Anh</name>
+    </author>
+    <author>
+      <name>Nam Le Hai</name>
+    </author>
+    <author>
+      <name>Quyen Tran</name>
+    </author>
+    <author>
+      <name>Anh Nguyen Hoang</name>
+    </author>
+    <author>
+      <name>Linh Ngo Van</name>
+    </author>
+    <author>
+      <name>Bach Le</name>
+    </author>
+    <author>
+      <name>Nghi D. Q. Bui</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.07324v1</id>
+    <title>Activation Differences Reveal Backdoors: A Comparison of SAE Architectures</title>
+    <updated>2026-05-08T06:30:26Z</updated>
+    <link href="https://arxiv.org/abs/2605.07324v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.07324v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Backdoor attacks on language models pose a significant threat to AI safety, where models behave normally on most inputs but exhibit harmful behavior when triggered by specific patterns. Detecting such backdoors through mechanistic interpretability remains an open challenge. We investigate two sparse autoencoder architectures -- Crosscoders and Differential SAEs (Diff-SAE) -- for isolating backdoor-related features in fine-tuned models. Using a controlled SQL injection backdoor triggered by year-based context ("2024" triggers vulnerable code, "2023" triggers safe code), we evaluate both approaches across LoRA and full-rank fine-tuning regimes on SmolLM2-360M. We find that Diff-SAE consistently and substantially outperforms Crosscoders for backdoor isolation. Diff-SAE achieves a Backdoor Isolation Score (BIS) of 0.40 with perfect precision (1.0) and zero false positive rate across most experimental conditions, while Crosscoders fail almost entirely with BIS below 0.02 in most cases. This performance gap holds across multiple transformer layers (14, 18, 22, 26) and both fine-tuning regimes, with full-rank fine-tuning producing particularly clean backdoor signals. Our results suggest that backdoors manifest as directional activation shifts rather than sparse feature activations, making difference-based representations fundamentally more effective for detection. These findings have important implications for AI safety monitoring and the development of interpretability tools for detecting model manipulation.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-08T06:30:26Z</published>
+    <arxiv:comment>Accepted at IJCNN 2026 (IEEE WCCI). ©2026 IEEE</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Sachin Kumar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2304.03445v2</id>
+    <title>CrossCode: Multi-level Visualization of Program Execution</title>
+    <updated>2023-06-12T19:21:46Z</updated>
+    <link href="https://arxiv.org/abs/2304.03445v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2304.03445v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Program visualizations help to form useful mental models of how programs work, and to reason and debug code. But these visualizations exist at a fixed level of abstraction, e.g., line-by-line. In contrast, programmers switch between many levels of abstraction when inspecting program behavior. Based on results from a formative study of hand-designed program visualizations, we designed CrossCode, a web-based program visualization system for JavaScript that leverages structural cues in syntax, control flow, and data flow to aggregate and navigate program execution across multiple levels of abstraction. In an exploratory qualitative study with experts, we found that CrossCode enabled participants to maintain a strong sense of place in program execution, was conducive to explaining program behavior, and helped track changes and updates to the program state.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-04-07T02:36:38Z</published>
+    <arxiv:comment>13 pages, 6 figures Submitted to CHI 2023: Conference on Human Factors in Computing Systems</arxiv:comment>
+    <arxiv:primary_category term="cs.HC"/>
+    <author>
+      <name>Devamardeep Hayatpur</name>
+    </author>
+    <author>
+      <name>Haijun Xia</name>
+    </author>
+    <author>
+      <name>Daniel Wigdor</name>
+    </author>
+    <arxiv:doi>10.1145/3544548.3581390</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3544548.3581390" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.26474v1</id>
+    <title>Localizing RL-Induced Tool Use to a Single Crosscoder Feature</title>
+    <updated>2026-06-25T00:17:11Z</updated>
+    <link href="https://arxiv.org/abs/2606.26474v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.26474v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fine-tuning through RL reshapes the internal representations of language models to enable agentic behaviors such as tool use, yet the mechanistic basis of these changes remains poorly understood. While RL substantially improves structured tool-call generation, it is unclear which features emerge, which are preserved, and whether identified features can be leveraged for retraining-free behavioral control. In this work, we show that $\textit{Dedicated Feature Crosscoders (DFC)}$ isolate a compact set of RL-specific features that mediate tool-calling capability in $\texttt{Qwen2.5-3B}$. Across a $48$-crosscoder hyperparameter sweep, encode-decode reconstruction improves the RL model's tool correctness by $+31.1 \pm {9.7}$ pp and passively transfers tool-calling ability to the frozen base model by $+6.8 \pm 5.0$ pp which we call a $\textit{capability spillover}$. Our findings show that DFC partitioning concentrates RL-introduced capability into a minimal, steerable feature set that enables runtime behavioral control of agentic LLMs.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-25T00:17:11Z</published>
+    <arxiv:comment>Accepted as a spotlight at the ICML 2026 Mechanistic Interpretability Workshop</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Andrii Shportko</name>
+    </author>
+    <author>
+      <name>Shubham Bhokare</name>
+    </author>
+    <author>
+      <name>Ahmed Zeyad A Alzahrani</name>
+    </author>
+    <author>
+      <name>Bowen Cheng</name>
+    </author>
+    <author>
+      <name>Gustavo Mercier</name>
+    </author>
+    <author>
+      <name>Jessica Hullman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.08713v1</id>
+    <title>Towards Understanding Multimodal Fine-Tuning: Spatial Features</title>
+    <updated>2026-02-06T18:48:18Z</updated>
+    <link href="https://arxiv.org/abs/2602.08713v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.08713v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Contemporary Vision-Language Models (VLMs) achieve strong performance on a wide range of tasks by pairing a vision encoder with a pre-trained language model, fine-tuned for visual-text inputs. Yet despite these gains, it remains unclear how language backbone representations adapt during multimodal training and when vision-specific capabilities emerge. In this work, we present the first mechanistic analysis of VLM adaptation. Using stage-wise model diffing, a technique that isolates representational changes introduced during multimodal fine-tuning, we reveal how a language model learns to "see". We first identify vision-preferring features that emerge or reorient during fine-tuning. We then show that a selective subset of these features reliably encodes spatial relations, revealed through controlled shifts to spatial prompts. Finally, we trace the causal activation of these features to a small group of attention heads. Our findings show that stage-wise model diffing reveals when and where spatially grounded multimodal features arise. It also provides a clearer view of modality fusion by showing how visual grounding reshapes features that were previously text-only. This methodology enhances the interpretability of multimodal training and provides a foundation for understanding and refining how pretrained language models acquire vision-grounded capabilities.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-06T18:48:18Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Lachin Naghashyar</name>
+    </author>
+    <author>
+      <name>Hunar Batra</name>
+    </author>
+    <author>
+      <name>Ashkan Khakzar</name>
+    </author>
+    <author>
+      <name>Philip Torr</name>
+    </author>
+    <author>
+      <name>Ronald Clark</name>
+    </author>
+    <author>
+      <name>Christian Schroeder de Witt</name>
+    </author>
+    <author>
+      <name>Constantin Venhoff</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.35210v1</id>
+    <title>Understanding On-Policy Distillation: A Mechanistic Interpretability Perspective via Sparse Crosscoders</title>
+    <updated>2026-09-28T14:03:08Z</updated>
+    <link href="https://arxiv.org/abs/2609.35210v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.35210v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>On-policy distillation (OPD) is a widely adopted post-training technique for LLM reasoning. It is commonly believed to transfer knowledge from a stronger teacher, yet what OPD actually distills into the student's internal representations remains unclear. We study this question with sparse crosscoders, which learn one feature dictionary shared by the student before and after OPD and the teacher. Standard crosscoder analyses, however, identify model-specific features but cannot tell how a model's use of its features changes, since all models are encoded into one set of feature activations. We therefore propose the swap readout, which reads each student checkpoint's feature activations on its own, measuring how training changes the student's use of each feature, even for checkpoints unseen by the crosscoder. Across three OPD settings, we find that OPD neither creates features nor passes on the teacher's own, and leaves the firing rates of over 98% of the student's frequently used features within 20%. We further examine the SFT warm-up on the teacher's rollouts that commonly precedes OPD and makes it more effective. Rather than adding features, the warm-up reweights the shared ones in two ways. First, it already raises and lowers many of the features that OPD later raises and lowers, doing part of OPD's work in advance. Second, it changes features that OPD alone would not, notably those for conversation format, reasoning style, and mathematical notation, and these changes persist through OPD. Imposing this reweighting on a directly distilled student's features, without changing its weights, brings its accuracy close to that of the warmed-up student, whereas the same change on shuffled features does not. Together, these findings suggest that OPD reweights existing features rather than acquiring new ones: the student learns from the teacher how to use the features they already share.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-28T14:03:08Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zichao Yu</name>
+    </author>
+    <author>
+      <name>Qianshuo Ye</name>
+    </author>
+    <author>
+      <name>Xu Wang</name>
+    </author>
+    <author>
+      <name>Difan Zou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.03730v2</id>
+    <title>Towards Understanding Distilled Reasoning Models: A Representational Approach</title>
+    <updated>2025-03-25T00:07:50Z</updated>
+    <link href="https://arxiv.org/abs/2503.03730v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.03730v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we investigate how model distillation impacts the development of reasoning features in large language models (LLMs). To explore this, we train a crosscoder on Qwen-series models and their fine-tuned variants. Our results suggest that the crosscoder learns features corresponding to various types of reasoning, including self-reflection and computation verification. Moreover, we observe that distilled models contain unique reasoning feature directions, which could be used to steer the model into over-thinking or incisive-thinking mode. In particular, we perform analysis on four specific reasoning categories: (a) self-reflection, (b) deductive reasoning, (c) alternative reasoning, and (d) contrastive reasoning. Finally, we examine the changes in feature geometry resulting from the distillation process and find indications that larger distilled models may develop more structured representations, which correlate with enhanced distillation performance. By providing insights into how distillation modifies the model, our study contributes to enhancing the transparency and reliability of AI systems.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-05T18:40:19Z</published>
+    <arxiv:comment>13 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>ICLR 2025 Workshop on Building Trust in Language Models and Applications</arxiv:journal_ref>
+    <author>
+      <name>David D. Baek</name>
+    </author>
+    <author>
+      <name>Max Tegmark</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.05805v1</id>
+    <title>Sparse Crosscoders for diffing MoEs and Dense models</title>
+    <updated>2026-03-06T01:34:09Z</updated>
+    <link href="https://arxiv.org/abs/2603.05805v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.05805v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Mixture of Experts (MoE) achieve parameter-efficient scaling through sparse expert routing, yet their internal representations remain poorly understood compared to dense models. We present a systematic comparison of MoE and dense model internals using crosscoders, a variant of sparse autoencoders, that jointly models multiple activation spaces. We train 5-layer dense and MoEs (equal active parameters) on 1B tokens across code, scientific text, and english stories. Using BatchTopK crosscoders with explicitly designated shared features, we achieve $\sim 87\%$ fractional variance explained and uncover concrete differences in feature organization. The MoE learns significantly fewer unique features compared to the dense model. MoE-specific features also exhibit higher activation density than shared features, whereas dense-specific features show lower density. Our analysis reveals that MoEs develop more specialized, focused representations while dense models distribute information across broader, more general-purpose features.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-06T01:34:09Z</published>
+    <arxiv:comment>5 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Marmik Chaudhari</name>
+    </author>
+    <author>
+      <name>Nishkal Hundia</name>
+    </author>
+    <author>
+      <name>Idhant Gulati</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.06811v1</id>
+    <title>Cross-Model Circuit Discovery</title>
+    <updated>2026-12-04T03:48:30Z</updated>
+    <link href="https://arxiv.org/abs/2612.06811v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.06811v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Consider two large vision models. They process the same image and both correctly predict the class "rabbit." How much of the circuit computation along the way was shared? Model diffing offers a natural lens on this question. So far, however, it has largely operated on a single layer and at the level of representations rather than circuits. In this work, we introduce Universal Circuits (UCs), enabling model diffing at the circuit level. Specifically, we extend cross-layer transcoders (CLTs) across both layers and models, with losses that encourage sparsity for interpretability and output fidelity for faithfulness. We train UCs between pairs of large pretrained vision models. We find that a compact cross-model intersection of pruned class circuits, typically a few hundred universal (shared) features per class, recovers most of the full-circuit classification accuracy in most cases, while a complementary set of universal features (hundreds per class) is kept by only one model's circuit, reflecting how each model weights shared concepts differently in its own representations. To demonstrate a downstream use of UC, we transfer linear probes for held-out classes from one model to another through the shared concept space, with no gradient steps in the new model. More broadly, our work demonstrates that large vision models leverage shared multi-layer algorithms for downstream performance, and that these algorithms can be discovered, compared, and reused across models. Code: https://github.com/YorkUCVIL/UniversalCircuits</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-04T03:48:30Z</published>
+    <arxiv:comment>Accepted at NeurIPS 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Harrish Thasarathan</name>
+    </author>
+    <author>
+      <name>Matthew Kowal</name>
+    </author>
+    <author>
+      <name>Thomas Fel</name>
+    </author>
+    <author>
+      <name>Konstantinos G. Derpanis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.26462v1</id>
+    <title>Diff Mining: Logit Differences Reveal Finetuning Objectives</title>
+    <updated>2026-08-26T23:33:18Z</updated>
+    <link href="https://arxiv.org/abs/2608.26462v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.26462v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Finetuning has become the gold standard for refining existing behaviors and inducing new ones in language models, yet it often remains unclear exactly which behaviors emerge during this process. As models grow ever more capable, understanding finetuning better becomes increasingly important, particularly since unwanted behaviors may arise during finetuning. In this paper, we introduce Diff Mining, a simple yet effective framework for identifying what a finetuned model has learned by comparing its logits to those of its base model. Diff Mining effectively surfaces salient tokens that are amplified in the finetuned model, serving as a fingerprint of its training -- even on text unrelated to the finetuning domain. Unlike many existing model diffing methods which require model internals, Diff Mining only needs access to output logits and scales to large models. The framework consists of two modular stages: (i) extracting per-context logit differences between the finetuned and base models on a reference corpus, and (ii) aggregating the resulting signals to construct an interpretable token set representing the finetune. For aggregation, we explore both a simple Top-K frequency method and a Non-negative Matrix Factorization (NMF)-based approach for disentangling multiple finetuning objectives into distinct token clusters. Empirically, Diff Mining succeeds across diverse settings: on finetune domain detection, it significantly outperforms state-of-the-art model diffing methods both in identifying relevant tokens and in downstream performance when an interpretability agent is given access to the extracted token set; on models with injected biases, it identifies more than one third of the biases without targeted probing. Overall, our framework shows promise in developing auditing tools to detect finetuning objectives.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-26T23:33:18Z</published>
+    <arxiv:comment>37 pages, 7 figures. ICLR 2026 Workshop: Principled Design for Trustworthy AI. Code available at https://github.com/science-of-finetuning/diffing-toolkit</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Greg Kocher</name>
+    </author>
+    <author>
+      <name>Robert West</name>
+    </author>
+    <author>
+      <name>Clément Dumas</name>
+    </author>
+    <author>
+      <name>Julian Minder</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.04128v1</id>
+    <title>Internal states before wait modulate reasoning patterns</title>
+    <updated>2025-10-05T10:03:42Z</updated>
+    <link href="https://arxiv.org/abs/2510.04128v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.04128v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prior work has shown that a significant driver of performance in reasoning models is their ability to reason and self-correct. A distinctive marker in these reasoning traces is the token wait, which often signals reasoning behavior such as backtracking. Despite being such a complex behavior, little is understood of exactly why models do or do not decide to reason in this particular manner, which limits our understanding of what makes a reasoning model so effective. In this work, we address the question whether model's latents preceding wait tokens contain relevant information for modulating the subsequent reasoning process. We train crosscoders at multiple layers of DeepSeek-R1-Distill-Llama-8B and its base version, and introduce a latent attribution technique in the crosscoder setting. We locate a small set of features relevant for promoting/suppressing wait tokens' probabilities. Finally, through a targeted series of experiments analyzing max activating examples and causal interventions, we show that many of our identified features indeed are relevant for the reasoning process and give rise to different types of reasoning patterns such as restarting from the beginning, recalling prior knowledge, expressing uncertainty, and double-checking.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-05T10:03:42Z</published>
+    <arxiv:comment>Accepted to EMNLP Findings 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Dmitrii Troitskii</name>
+    </author>
+    <author>
+      <name>Koyena Pal</name>
+    </author>
+    <author>
+      <name>Chris Wendler</name>
+    </author>
+    <author>
+      <name>Callum Stuart McDougall</name>
+    </author>
+    <author>
+      <name>Neel Nanda</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.10371v1</id>
+    <title>Simple LLM Baselines are Competitive for Model Diffing</title>
+    <updated>2026-02-10T23:45:26Z</updated>
+    <link href="https://arxiv.org/abs/2602.10371v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.10371v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Standard LLM evaluations only test capabilities or dispositions that evaluators designed them for, missing unexpected differences such as behavioral shifts between model revisions or emergent misaligned tendencies. Model diffing addresses this limitation by automatically surfacing systematic behavioral differences. Recent approaches include LLM-based methods that generate natural language descriptions and sparse autoencoder (SAE)-based methods that identify interpretable features. However, no systematic comparison of these approaches exists nor are there established evaluation criteria. We address this gap by proposing evaluation metrics for key desiderata (generalization, interestingness, and abstraction level) and use these to compare existing methods. Our results show that an improved LLM-based baseline performs comparably to the SAE-based method while typically surfacing more abstract behavioral differences.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-10T23:45:26Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Elias Kempf</name>
+    </author>
+    <author>
+      <name>Simon Schrodi</name>
+    </author>
+    <author>
+      <name>Bartosz Cywiński</name>
+    </author>
+    <author>
+      <name>Thomas Brox</name>
+    </author>
+    <author>
+      <name>Neel Nanda</name>
+    </author>
+    <author>
+      <name>Arthur Conmy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.13900v3</id>
+    <title>Narrow Finetuning Leaves Clearly Readable Traces in Activation Differences</title>
+    <updated>2026-03-04T19:25:17Z</updated>
+    <link href="https://arxiv.org/abs/2510.13900v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.13900v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Finetuning on narrow domains has become an essential tool to adapt Large Language Models (LLMs) to specific tasks and to create models with known unusual properties that are useful for research. We show that narrow finetuning creates strong biases in LLM activations that can be interpreted to understand the finetuning domain. These biases can be discovered using simple tools from model diffing - the study of differences between models before and after finetuning. In particular, analyzing activation differences on the first few tokens of random text and steering by adding this difference to the model activations produces text similar to the format and general content of the finetuning data. We demonstrate that these analyses contain crucial information by creating an LLM-based interpretability agent to understand the finetuning domain. With access to the bias, the agent performs significantly better compared to baseline agents using simple prompting. Our analysis spans synthetic document finetuning for false facts, emergent misalignment, subliminal learning, and taboo word guessing game models across different architectures (Gemma, LLaMA, Qwen) and scales (1B to 32B parameters). We suspect these biases reflect overfitting and find that mixing pretraining data into the finetuning corpus largely removes them, though residual risks may remain. Our work (1) demonstrates that narrowly finetuned models have salient traces of their training objective in their activations and suggests ways to improve how they are trained, (2) warns AI safety and interpretability researchers that the common practice of using such models as a proxy for studying broader finetuning (e.g., chat-tuning) might not be realistic, and (3) highlights the need for deeper investigation into the effects of narrow finetuning and development of truly realistic case studies for model-diffing, safety and interpretability research.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-14T19:05:59Z</published>
+    <arxiv:comment>ICLR 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Julian Minder</name>
+    </author>
+    <author>
+      <name>Clément Dumas</name>
+    </author>
+    <author>
+      <name>Stewart Slocum</name>
+    </author>
+    <author>
+      <name>Helena Casademunt</name>
+    </author>
+    <author>
+      <name>Cameron Holmes</name>
+    </author>
+    <author>
+      <name>Robert West</name>
+    </author>
+    <author>
+      <name>Neel Nanda</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.27515v1</id>
+    <title>A Deeper Analysis of Block-Sparse Featurizers</title>
+    <updated>2026-08-27T09:50:20Z</updated>
+    <link href="https://arxiv.org/abs/2608.27515v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.27515v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The recently introduced block-sparse featurizer (BSF; Fel et al., 2026) is similar to a sparse autoencoder (SAE), but its atomic unit is a small subspace (a block of directions) rather than a single direction. It is designed for features that live on low-dimensional manifolds, which are especially frequent in vision. This work studies the BSF's strengths and weaknesses, finding how it still somewhat suffers from classic SAE failure modes, like feature splitting and composition. We propose several architectural changes to the BSF, including a Tournament Top-K selection rule that significantly reduces feature splitting, and we also extend the block paradigm to the crosscoder.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-27T09:50:20Z</published>
+    <arxiv:comment>9 pages, 12 figures, 2 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Alexandru-Iulius Jerpelea</name>
+    </author>
+    <author>
+      <name>Amith Ananthram</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.21025v2</id>
+    <title>Learning to Read Out: Unembedding Dynamics in Language Model Pretraining</title>
+    <updated>2026-11-13T14:15:42Z</updated>
+    <link href="https://arxiv.org/abs/2610.21025v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.21025v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>When does a language model acquire a capability? Developmental studies usually answer this by tracking when models start producing the correct token. But that prediction passes through the unembedding matrix, or readout, which is itself still being learned during pretraining. We show that a model's hidden states can encode task information before its own readout expresses it, so timelines read from outputs conflate what the model encodes with what its readout expresses. To track the readout directly, we introduce parameter-trajectory crosscoding, which fits one sparse dictionary to every token's readout row at every checkpoint. Unlike crosscoders on activations, it needs only checkpoint weights. We use it to locate a narrow early window, 0.4-1.1% of the way through Pythia's pretraining, in which the readout reorganizes and WordNet word categories become decodable from its rows. By then, linear probes on the hidden states already decode task information that the model's own outputs do not yet show. To test whether such gaps depend on how fast the readout learns, we pretrain small models from scratch that differ only in the readout's learning rate. We find that raising it makes the readout develop earlier and the gap close sooner, with little effect on final loss. Together, these results imply that early in training, where many developmental transitions are dated, a behavioral date can reflect when the readout learns to express task information and not when the model learns it.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-14T23:45:26Z</published>
+    <arxiv:comment>NeurIPS 2026. 10 pages main text, 51 pages total. Code: https://github.com/hematteo/learning-to-read-out</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Matteo He</name>
+    </author>
+    <author>
+      <name>William F. Shen</name>
+    </author>
+    <author>
+      <name>Alex Iacob</name>
+    </author>
+    <author>
+      <name>Andrej Jovanovic</name>
+    </author>
+    <author>
+      <name>Xinchi Qiu</name>
+    </author>
+    <author>
+      <name>Nicholas D. Lane</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1207.0855v1</id>
+    <title>An Exploratory Study of Forces and Frictions affecting Large-Scale Model-Driven Development</title>
+    <updated>2012-07-03T23:00:24Z</updated>
+    <link href="https://arxiv.org/abs/1207.0855v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1207.0855v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we investigate model-driven engineering, reporting on an exploratory case-study conducted at a large automotive company. The study consisted of interviews with 20 engineers and managers working in different roles. We found that, in the context of a large organization, contextual forces dominate the cognitive issues of using model-driven technology. The four forces we identified that are likely independent of the particular abstractions chosen as the basis of software development are the need for diffing in software product lines, the needs for problem-specific languages and types, the need for live modeling in exploratory activities, and the need for point-to-point traceability between artifacts. We also identified triggers of accidental complexity, which we refer to as points of friction introduced by languages and tools. Examples of the friction points identified are insufficient support for model diffing, point-to-point traceability, and model changes at runtime.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-07-03T23:00:24Z</published>
+    <arxiv:comment>To appear in proceedings of MODELS 2012, LNCS Springer</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Adrian Kuhn</name>
+    </author>
+    <author>
+      <name>Gail C. Murphy</name>
+    </author>
+    <author>
+      <name>C. Albert Thompson</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-642-33666-9_23</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-642-33666-9_23" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.18878v2</id>
+    <title>I Have Covered All the Bases Here: Interpreting Reasoning Features in Large Language Models via Sparse Autoencoders</title>
+    <updated>2025-08-05T20:14:47Z</updated>
+    <link href="https://arxiv.org/abs/2503.18878v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.18878v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent LLMs like DeepSeek-R1 have demonstrated state-of-the-art performance by integrating deep thinking and complex reasoning during generation. However, the internal mechanisms behind these reasoning processes remain unexplored. We observe reasoning LLMs consistently use vocabulary associated with human reasoning processes. We hypothesize these words correspond to specific reasoning moments within the models' internal mechanisms. To test this hypothesis, we employ Sparse Autoencoders (SAEs), a technique for sparse decomposition of neural network activations into human-interpretable features. We introduce ReasonScore, an automatic metric to identify active SAE features during these reasoning moments. We perform manual and automatic interpretation of the features detected by our metric, and find those with activation patterns matching uncertainty, exploratory thinking, and reflection. Through steering experiments, we demonstrate that amplifying these features increases performance on reasoning-intensive benchmarks (+2.2%) while producing longer reasoning traces (+20.5%). Using the model diffing technique, we provide evidence that these features are present only in models with reasoning capabilities. Our work provides the first step towards a mechanistic understanding of reasoning in LLMs. Code available at https://github.com/AIRI-Institute/SAE-Reasoning</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-24T16:54:26Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Andrey Galichin</name>
+    </author>
+    <author>
+      <name>Alexey Dontsov</name>
+    </author>
+    <author>
+      <name>Polina Druzhinina</name>
+    </author>
+    <author>
+      <name>Anton Razzhigaev</name>
+    </author>
+    <author>
+      <name>Oleg Y. Rogov</name>
+    </author>
+    <author>
+      <name>Elena Tutubalina</name>
+    </author>
+    <author>
+      <name>Ivan Oseledets</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.19823v2</id>
+    <title>Persona Features Control Emergent Misalignment</title>
+    <updated>2025-10-06T23:33:09Z</updated>
+    <link href="https://arxiv.org/abs/2506.19823v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.19823v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Understanding how language models generalize behaviors from their training to a broader deployment distribution is an important problem in AI safety. Betley et al. discovered that fine-tuning GPT-4o on intentionally insecure code causes "emergent misalignment," where models give stereotypically malicious responses to unrelated prompts. We extend this work, demonstrating emergent misalignment across diverse conditions, including reinforcement learning on reasoning models, fine-tuning on various synthetic datasets, and in models without safety training. To investigate the mechanisms behind this generalized misalignment, we apply a "model diffing" approach using sparse autoencoders to compare internal model representations before and after fine-tuning. This approach reveals several "misaligned persona" features in activation space, including a toxic persona feature which most strongly controls emergent misalignment and can be used to predict whether a model will exhibit such behavior. Additionally, we investigate mitigation strategies, discovering that fine-tuning an emergently misaligned model on just a few hundred benign samples efficiently restores alignment.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-24T17:38:21Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Miles Wang</name>
+    </author>
+    <author>
+      <name>Tom Dupré la Tour</name>
+    </author>
+    <author>
+      <name>Olivia Watkins</name>
+    </author>
+    <author>
+      <name>Alex Makelov</name>
+    </author>
+    <author>
+      <name>Ryan A. Chi</name>
+    </author>
+    <author>
+      <name>Samuel Miserendino</name>
+    </author>
+    <author>
+      <name>Jeffrey Wang</name>
+    </author>
+    <author>
+      <name>Achyuta Rajaram</name>
+    </author>
+    <author>
+      <name>Johannes Heidecke</name>
+    </author>
+    <author>
+      <name>Tejal Patwardhan</name>
+    </author>
+    <author>
+      <name>Dan Mossing</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.07364v4</id>
+    <title>Base Models Know How to Reason, Thinking Models Learn When</title>
+    <updated>2026-07-07T14:19:58Z</updated>
+    <link href="https://arxiv.org/abs/2510.07364v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.07364v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>What do thinking language models learn during training that their base models lack? We first present an unsupervised method that discovers a model's reasoning behaviors by training small Sparse Autoencoders on sentence-level activations of reasoning traces, yielding interpretable reasoning taxonomies. Building on this, we introduce constructive model diffing, which aims to reconstruct the base-to-fine-tuned difference from interpretable components: reasoning mechanisms (category vectors that can induce a reasoning behavior in the base model) and reasoning heuristics (a classifier determining when a mechanism should fire). Across nine base/thinking pairs (four RL-trained, four SFT-distilled, one mixed), two independent findings agree: category vectors in the base model converge to far lower loss for taxonomies derived from purely RL-trained models, and hybrid models recover roughly 76% of the RL base-to-thinking gap but only 11% of the SFT gap. This indicates RL primarily teaches heuristics for orchestrating pre-existing base mechanisms, whereas SFT-distillation installs new ones, offering a new lens on what training paradigms teach, with implications for efficient reasoning-model development.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-08T17:58:28Z</published>
+    <arxiv:comment>Accepted as a Spotlight at the International Conference on Machine Learning 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Constantin Venhoff</name>
+    </author>
+    <author>
+      <name>Iván Arcuschin</name>
+    </author>
+    <author>
+      <name>Philip Torr</name>
+    </author>
+    <author>
+      <name>Arthur Conmy</name>
+    </author>
+    <author>
+      <name>Neel Nanda</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.22012v3</id>
+    <title>Putting a Face to Forgetting: Continual Learning meets Mechanistic Interpretability</title>
+    <updated>2026-08-11T17:09:39Z</updated>
+    <link href="https://arxiv.org/abs/2601.22012v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.22012v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Catastrophic forgetting in continual learning is often measured at the performance or last-layer representation level, overlooking the underlying mechanisms. We introduce a mechanistic framework that offers a geometric interpretation of catastrophic forgetting as the result of transformations to the encoding of individual features. These transformations can lead to forgetting by reducing the allocated capacity of features or by disrupting their readout by downstream computations. Analysis of a tractable toy model formalizes this view, allowing us to identify best- and worst-case scenarios. Through experiments on this model, we empirically test our formal analysis and highlight the detrimental effect of depth. Finally, we demonstrate how our framework can be used in the analysis of practical models through the use of Crosscoders. We do so through a case study example of a Vision Transformer trained on sequential CIFAR-10. Our work provides a new, feature-centric vocabulary for continual learning.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-29T17:18:36Z</published>
+    <arxiv:comment>To appear in the Proceedings of the Fifth Conference on Lifelong Learning Agents (CoLLAs), 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Sergi Masip</name>
+    </author>
+    <author>
+      <name>Gido M. van de Ven</name>
+    </author>
+    <author>
+      <name>Javier Ferrando</name>
+    </author>
+    <author>
+      <name>Tinne Tuytelaars</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.07282v1</id>
+    <title>The Convergence Gap: Instruction-Tuned Language Models Stabilize Later in the Forward Pass</title>
+    <updated>2026-05-08T05:45:52Z</updated>
+    <link href="https://arxiv.org/abs/2605.07282v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.07282v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Final outputs hide when a checkpoint commits to its next-token prediction. We introduce the convergence gap, a model-diffing diagnostic that decodes each layer's next-token distribution and measures its distance to the model's own final distribution. Across six paired pretrained and instruction-tuned checkpoints in native prompting regimes, instruction-tuned checkpoints remain farther from their final predictions later into the stack. The effect persists under endpoint-matched raw and tuned readouts, endpoint-free same-history checks, and fixed-history template replay. Matched-prefix interventions identify late MLP windows as the largest tested leverage point: late IT grafts into PT hosts increase late KL by +0.34 nats, while PT-late swaps into IT hosts reduce it by -0.51 nats; matched random late perturbations give only +0.003 versus +0.327 for the true late graft. A preselected Gemma case study provides behavior-facing plausibility for the same late swap, without serving as a benchmark claim. These results identify a robust predictiondynamics signature of post-training: released instruction-following checkpoints tend to settle later, and late MLP computation is the strongest tested bidirectional handle on that delay under matched histories.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-08T05:45:52Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yifan Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.17196v2</id>
+    <title>Evolution of Concepts in Language Model Pre-Training</title>
+    <updated>2026-02-14T07:17:10Z</updated>
+    <link href="https://arxiv.org/abs/2509.17196v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.17196v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Language models obtain extensive capabilities through pre-training. However, the pre-training process remains a black box. In this work, we track linear interpretable feature evolution across pre-training snapshots using a sparse dictionary learning method called crosscoders. We find that most features begin to form around a specific point, while more complex patterns emerge in later training stages. Feature attribution analyses reveal causal connections between feature evolution and downstream performance. Our feature-level observations are highly consistent with previous findings on Transformer's two-stage learning process, which we term a statistical learning phase and a feature learning phase. Our work opens up the possibility to track fine-grained representation progress during language model learning dynamics.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-21T18:53:12Z</published>
+    <arxiv:comment>35 pages, 35 figures. Accepted to ICLR 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Xuyang Ge</name>
+    </author>
+    <author>
+      <name>Wentao Shu</name>
+    </author>
+    <author>
+      <name>Jiaxing Wu</name>
+    </author>
+    <author>
+      <name>Yunhua Zhou</name>
+    </author>
+    <author>
+      <name>Zhengfu He</name>
+    </author>
+    <author>
+      <name>Xipeng Qiu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.25035v1</id>
+    <title>Mechanistically Interpreting Compression in Vision-Language Models</title>
+    <updated>2026-03-26T05:10:32Z</updated>
+    <link href="https://arxiv.org/abs/2603.25035v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.25035v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Compressed vision-language models (VLMs) are widely used to reduce memory and compute costs, making them a suitable choice for real-world deployment. However, compressing these models raises concerns about whether internal computations and safety behaviors are preserved. In this work, we use causal circuit analysis and crosscoder-based feature comparisons to examine how pruning and quantization fundamentally change the internals across representative VLMs. We observe that pruning generally keeps circuit structure intact but rotates and attenuates internal features, while quantization modifies the circuits at a higher level yet leaves the surviving features better aligned. Leveraging this insight, we also introduce VLMSafe-420, a novel benchmark that pairs harmful inputs with matched benign counterfactuals across various safety categories. Our findings show that pruning causes a sharp drop in genuine refusal behavior, suggesting that the choice of compression has safety implications.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-26T05:10:32Z</published>
+    <arxiv:comment>15 pages, 7 figures, 12 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Veeraraju Elluru</name>
+    </author>
+    <author>
+      <name>Arth Singh</name>
+    </author>
+    <author>
+      <name>Roberto Aguero</name>
+    </author>
+    <author>
+      <name>Ajay Agarwal</name>
+    </author>
+    <author>
+      <name>Debojyoti Das</name>
+    </author>
+    <author>
+      <name>Hreetam Paul</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.19475v3</id>
+    <title>Prisma: An Open Source Toolkit for Mechanistic Interpretability in Vision and Video</title>
+    <updated>2025-06-03T06:43:53Z</updated>
+    <link href="https://arxiv.org/abs/2504.19475v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.19475v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Robust tooling and publicly available pre-trained models have helped drive recent advances in mechanistic interpretability for language models. However, similar progress in vision mechanistic interpretability has been hindered by the lack of accessible frameworks and pre-trained weights. We present Prisma (Access the codebase here: https://github.com/Prisma-Multimodal/ViT-Prisma), an open-source framework designed to accelerate vision mechanistic interpretability research, providing a unified toolkit for accessing 75+ vision and video transformers; support for sparse autoencoder (SAE), transcoder, and crosscoder training; a suite of 80+ pre-trained SAE weights; activation caching, circuit analysis tools, and visualization tools; and educational resources. Our analysis reveals surprising findings, including that effective vision SAEs can exhibit substantially lower sparsity patterns than language SAEs, and that in some instances, SAE reconstructions can decrease model loss. Prisma enables new research directions for understanding vision model internals while lowering barriers to entry in this emerging field.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-28T04:31:24Z</published>
+    <arxiv:comment>4 pages, 3 figures, 9 tables. Oral and Tutorial at the CVPR Mechanistic Interpretability for Vision (MIV) Workshop</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Sonia Joseph</name>
+    </author>
+    <author>
+      <name>Praneet Suresh</name>
+    </author>
+    <author>
+      <name>Lorenz Hufe</name>
+    </author>
+    <author>
+      <name>Edward Stevinson</name>
+    </author>
+    <author>
+      <name>Robert Graham</name>
+    </author>
+    <author>
+      <name>Yash Vadi</name>
+    </author>
+    <author>
+      <name>Danilo Bzdok</name>
+    </author>
+    <author>
+      <name>Sebastian Lapuschkin</name>
+    </author>
+    <author>
+      <name>Lee Sharkey</name>
+    </author>
+    <author>
+      <name>Blake Aaron Richards</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.06827v2</id>
+    <title>Who's the Evil Twin? Differential Auditing for Undesired Behavior</title>
+    <updated>2025-08-22T03:07:32Z</updated>
+    <link href="https://arxiv.org/abs/2508.06827v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.06827v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Detecting hidden behaviors in neural networks poses a significant challenge due to minimal prior knowledge and potential adversarial obfuscation. We explore this problem by framing detection as an adversarial game between two teams: the red team trains two similar models, one trained solely on benign data and the other trained on data containing hidden harmful behavior, with the performance of both being nearly indistinguishable on the benign dataset. The blue team, with limited to no information about the harmful behaviour, tries to identify the compromised model. We experiment using CNNs and try various blue team strategies, including Gaussian noise analysis, model diffing, integrated gradients, and adversarial attacks under different levels of hints provided by the red team. Results show high accuracy for adversarial-attack-based methods (100\% correct prediction, using hints), which is very promising, whilst the other techniques yield more varied performance. During our LLM-focused rounds, we find that there are not many parallel methods that we could apply from our study with CNNs. Instead, we find that effective LLM auditing methods require some hints about the undesired distribution, which can then used in standard black-box and open-weight methods to probe the models further and reveal their misalignment. We open-source our auditing games (with the model and data) and hope that our findings contribute to designing better audits.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-09T04:57:38Z</published>
+    <arxiv:comment>main section: 8 pages, 4 figures, 1 table total: 34 pages, 44 figures, 12 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ishwar Balappanawar</name>
+    </author>
+    <author>
+      <name>Venkata Hasith Vattikuti</name>
+    </author>
+    <author>
+      <name>Greta Kintzley</name>
+    </author>
+    <author>
+      <name>Ronan Azimi-Mancel</name>
+    </author>
+    <author>
+      <name>Satvik Golechha</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.34758v1</id>
+    <title>Reading Fine-Tuning Diffs Through Lenses: Model Diffing for Backdoor Detection</title>
+    <updated>2026-11-25T17:28:59Z</updated>
+    <link href="https://arxiv.org/abs/2611.34758v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.34758v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a common scoring system based on token readouts to evaluate weight, activation and output-based model diffing methods for backdoor detection in fine-tuning processes. We also improve existing weight and activation based methods by incorporating the $J$-lens and its refinement, the $J{+}{+}$-lens. We test our setup in experiments where we compare a backdoored model with the base model from which it was fine-tuned. Our results show that incorporating the $J{+}{+}$-lens improves the weight-based method in all our settings, while the $J$-lens improves its ranks within single layers. The strongest single method is $ΔW J{+}{+}$, the weight difference decoded through the $J{+}{+}$-lens of the base model, which ranks a token naming the backdoor among its first ten tokens in 11 of our 12 settings. Moreover, we show that output and activation based methods such as ADL and Diff Mining can easily break if the backdoored model is penalised during fine-tuning for giving the backdoor's words probability on clean inputs, whereas the weight-based methods are not affected. Conversely, permuting the hidden units or training only the layers that read the residual stream hides the backdoor from the weight-based methods but not from ADL and Diff Mining. No single method resists both attacks.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-25T17:28:59Z</published>
+    <arxiv:comment>31 pages, 16 figures, 14 tables. Code and data available at https://github.com/maxipetro/lens-diffing-backdoors</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Maximilian Petrowitsch</name>
+    </author>
+    <author>
+      <name>Ben Connors</name>
+    </author>
+    <author>
+      <name>Chris Kapulkin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.11025v2</id>
+    <title>Data Attribution of Emergent Misalignment with Persona Features</title>
+    <updated>2026-09-14T12:16:11Z</updated>
+    <link href="https://arxiv.org/abs/2608.11025v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.11025v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Emergent misalignment (EM) is the phenomenon where fine-tuning a language model on a narrow task leads to harmful behavior in unrelated domains. A leading mechanistic account attributes EM to persona features: latent directions acquired during pre-training that misaligned fine-tuning amplifies. We ask where these features come from: which pre-training documents activate them, and whether naturally occurring human-written text suffices to induce EM. Using Sparse Autoencoder (SAE) based model diffing across four open-weight models, we find that features related to jailbreak personas, sarcasm, deception, and manipulation are amplified by misalignment fine-tuning, while safety-relevant and assistant-identity features are suppressed. Steering individual features controls EM in both directions: it induces misalignment rates of up to 62% in aligned models -- exceeding the 35% reached by misalignment fine-tuning itself -- and re-aligns misaligned models to near-baseline misalignment rates. Attributing the causal features to a corpus of one million pre-training web documents retrieves semantically relevant narratives about villainous characters, domination, and harmful agency. However, fine-tuning on these human-written documents does not reliably induce EM, even after reformatting into assistant-style responses, whereas synthetic instruction-response pairs derived from the same content do -- and transfer across model families. Semantic relevance alone is therefore not sufficient: response structure or model-generated phrasing plays an important role in inducing EM.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-11T15:05:24Z</published>
+    <arxiv:comment>30 pages, 5 figures. Code: https://github.com/vetterc0/emergent_misalignment_SAE. Accepted at BlackboxNLP 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Clemens Vetter</name>
+    </author>
+    <author>
+      <name>David Kaczér</name>
+    </author>
+    <author>
+      <name>Lucie Flek</name>
+    </author>
+    <author>
+      <name>Florian Mai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.10840v3</id>
+    <title>Tracing Multilingual Representations in LLMs with Cross-Layer Transcoders</title>
+    <updated>2026-02-09T14:18:01Z</updated>
+    <link href="https://arxiv.org/abs/2511.10840v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.10840v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multilingual Large Language Models (LLMs) can process many languages, yet how they internally represent this diversity remains unclear. Do they form shared multilingual representations with language-specific decoding, and if so, why does performance favor the dominant training language? To address this, we train models on different multilingual mixtures and analyze their internal mechanisms using Cross-Layer Transcoders (CLTs) and Attribution Graphs. Our results reveal multilingual shared representations: the model employs highly similar features across languages, while language-specific decoding emerges in later layers.
+  Training models without English shows identical multilingual shared space structures. Decoding relies partly on a small set of high-frequency features in the final layers, which linearly encode language identity from early layers. Intervening on these features allows one language to be suppressed and another substituted. Finally, to explain non-English failures, we perform a Model-Diffing experiment: underperformance arises from dim late-layer features, weak middle-layer clusters, and tokenizer bias toward English that forces early layers to specialize in word reassembly. Finetuning strengthens these features and their links, improving token assembly and language-specific decoding, providing a mechanistic explanation for multilingual gaps. Our models and CLTs are available at https://huggingface.co/collections/CausalNLP/multilingual-clts and https://huggingface.co/collections/CausalNLP/multilingual-gpt2-models. Our code is available at: https://github.com/abirharrasse/MultilingualCLTs</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-13T22:51:06Z</published>
+    <arxiv:comment>42 pages, 43 figures, under review. Extensive supplementary materials. Code and models available at https://huggingface.co/collections/CausalNLP/multilingual-tinystories-6862b6562414eb84d183f82a and https://huggingface.co/collections/CausalNLP/multilingual-gpt2-models and https://huggingface.co/collections/CausalNLP/multilingual-clts and https://github.com/abirharrasse/MultilingualCLTs</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Abir Harrasse</name>
+    </author>
+    <author>
+      <name>Florent Draye</name>
+    </author>
+    <author>
+      <name>Punya Syon Pandey</name>
+    </author>
+    <author>
+      <name>Zhijing Jin</name>
+    </author>
+    <author>
+      <name>Bernhard Schölkopf</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.30329v2</id>
+    <title>Cohort-amortized personalization: navigating the privacy-utility frontier for virtual brain twins</title>
+    <updated>2026-07-03T11:05:28Z</updated>
+    <link href="https://arxiv.org/abs/2606.30329v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.30329v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Personalized generative brain models require individual neuroimaging data that privacy constraints and re-identification risk make difficult to share, while per-subject fitting procedures cost hours of compute -- limiting clinical translation and multi-site collaboration. We introduce cohort-amortized personalization (CAP), which replaces data sharing with model sharing: a neural density estimator is trained on simulations from a mechanistic whole-brain model under a low-rank cohort prior, and only the compact estimator is distributed, so new subjects are personalized in seconds on their own data alone. To make this prior both compact and atlas-independent, a cross-atlas autoencoder (CrossCoder) maps connectomes from 20 anatomical atlases into a shared latent space, enabling deployment across sites with heterogeneous atlases. We validate CAP on two cohorts: 21 patients with drug-resistant epilepsy (epileptogenic-zone localization F1=0.56) and 832 subjects from the 1000BRAINS aging cohort (predicted age r=0.44); in both, CAP matches or exceeds per-subject inference with hours-to-seconds speed-up. Because the shared artifact couples a cohort prior to a mechanistic simulator, it can serve as a mechanistic surrogate supporting in-silico experimentation and synthetic-cohort generation without raw-data access -- a governance-audited alternative we term synthetic access, allowing for wider adoption of personalized modeling in more diverse settings.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-29T14:10:07Z</published>
+    <arxiv:comment>29 pages, 7 figures, 2 tables</arxiv:comment>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <author>
+      <name>Amirhossein Esmaeili</name>
+    </author>
+    <author>
+      <name>Marmaduke Woodman</name>
+    </author>
+    <author>
+      <name>Nina Baldy</name>
+    </author>
+    <author>
+      <name>Abolfazl Ziaeemehr</name>
+    </author>
+    <author>
+      <name>Julia Makhalova</name>
+    </author>
+    <author>
+      <name>Huifang Wang</name>
+    </author>
+    <author>
+      <name>Daniele Marinazzo</name>
+    </author>
+    <author>
+      <name>Svenja Caspers</name>
+    </author>
+    <author>
+      <name>Fabrice Bartolomei</name>
+    </author>
+    <author>
+      <name>Meysam Hashemi</name>
+    </author>
+    <author>
+      <name>Viktor Jirsa</name>
+    </author>
+  </entry>
+</feed>

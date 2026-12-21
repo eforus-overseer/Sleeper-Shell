@@ -1,0 +1,1340 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/80jpuEc979W3boK0wfHsI8DA6pA</id>
+  <title>arXiv Query: search_query=(ti:guard OR abs:"guardrail model") AND abs:LLM AND abs:harmful&amp;id_list=&amp;start=0&amp;max_results=40</title>
+  <updated>2026-12-20T22:30:02Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(ti:guard+OR+abs:%22guardrail+model%22)+AND+(abs:LLM+AND+abs:harmful)&amp;start=0&amp;max_results=40&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>40</opensearch:itemsPerPage>
+  <opensearch:totalResults>53</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2508.17057v1</id>
+    <title>GRAID: Synthetic Data Generation with Geometric Constraints and Multi-Agentic Reflection for Harmful Content Detection</title>
+    <updated>2025-08-23T15:09:58Z</updated>
+    <link href="https://arxiv.org/abs/2508.17057v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.17057v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We address the problem of data scarcity in harmful text classification for guardrailing applications and introduce GRAID (Geometric and Reflective AI-Driven Data Augmentation), a novel pipeline that leverages Large Language Models (LLMs) for dataset augmentation. GRAID consists of two stages: (i) generation of geometrically controlled examples using a constrained LLM, and (ii) augmentation through a multi-agentic reflective process that promotes stylistic diversity and uncovers edge cases. This combination enables both reliable coverage of the input space and nuanced exploration of harmful content. Using two benchmark data sets, we demonstrate that augmenting a harmful text classification dataset with GRAID leads to significant improvements in downstream guardrail model performance.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-23T15:09:58Z</published>
+    <arxiv:comment>19 pages, 12 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Melissa Kazemi Rad</name>
+    </author>
+    <author>
+      <name>Alberto Purpura</name>
+    </author>
+    <author>
+      <name>Himanshu Kumar</name>
+    </author>
+    <author>
+      <name>Emily Chen</name>
+    </author>
+    <author>
+      <name>Mohammad Shahed Sorower</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.15851v2</id>
+    <title>Self-Guard: Empower the LLM to Safeguard Itself</title>
+    <updated>2024-03-22T10:02:11Z</updated>
+    <link href="https://arxiv.org/abs/2310.15851v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.15851v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The jailbreak attack can bypass the safety measures of a Large Language Model (LLM), generating harmful content. This misuse of LLM has led to negative societal consequences. Currently, there are two main approaches to address jailbreak attacks: safety training and safeguards. Safety training focuses on further training LLM to enhance its safety. On the other hand, safeguards involve implementing external models or filters to prevent harmful outputs. However, safety training has constraints in its ability to adapt to new attack types and often leads to a drop in model performance. Safeguards have proven to be of limited help. To tackle these issues, we propose a novel approach called Self-Guard, which combines the strengths of both safety methods. Self-Guard includes two stages. In the first stage, we enhance the model's ability to assess harmful content, and in the second stage, we instruct the model to consistently perform harmful content detection on its own responses. The experiment has demonstrated that Self-Guard is robust against jailbreak attacks. In the bad case analysis, we find that LLM occasionally provides harmless responses to harmful queries. Additionally, we evaluated the general capabilities of the LLM before and after safety training, providing evidence that Self-Guard does not result in the LLM's performance degradation. In sensitivity tests, Self-Guard not only avoids inducing over-sensitivity in LLM but also can even mitigate this issue.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-24T14:08:26Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zezhong Wang</name>
+    </author>
+    <author>
+      <name>Fangkai Yang</name>
+    </author>
+    <author>
+      <name>Lu Wang</name>
+    </author>
+    <author>
+      <name>Pu Zhao</name>
+    </author>
+    <author>
+      <name>Hongru Wang</name>
+    </author>
+    <author>
+      <name>Liang Chen</name>
+    </author>
+    <author>
+      <name>Qingwei Lin</name>
+    </author>
+    <author>
+      <name>Kam-Fai Wong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.02588v1</id>
+    <title>ExpGuard: LLM Content Moderation in Specialized Domains</title>
+    <updated>2026-03-03T04:09:49Z</updated>
+    <link href="https://arxiv.org/abs/2603.02588v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.02588v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the growing deployment of large language models (LLMs) in real-world applications, establishing robust safety guardrails to moderate their inputs and outputs has become essential to ensure adherence to safety policies. Current guardrail models predominantly address general human-LLM interactions, rendering LLMs vulnerable to harmful and adversarial content within domain-specific contexts, particularly those rich in technical jargon and specialized concepts. To address this limitation, we introduce ExpGuard, a robust and specialized guardrail model designed to protect against harmful prompts and responses across financial, medical, and legal domains. In addition, we present ExpGuardMix, a meticulously curated dataset comprising 58,928 labeled prompts paired with corresponding refusal and compliant responses, from these specific sectors. This dataset is divided into two subsets: ExpGuardTrain, for model training, and ExpGuardTest, a high-quality test set annotated by domain experts to evaluate model robustness against technical and domain-specific content. Comprehensive evaluations conducted on ExpGuardTest and eight established public benchmarks reveal that ExpGuard delivers competitive performance across the board while demonstrating exceptional resilience to domain-specific adversarial attacks, surpassing state-of-the-art models such as WildGuard by up to 8.9% in prompt classification and 15.3% in response classification. To encourage further research and development, we open-source our code, data, and model, enabling adaptation to additional domains and supporting the creation of increasingly robust guardrail models.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-03T04:09:49Z</published>
+    <arxiv:comment>ICLR 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Minseok Choi</name>
+    </author>
+    <author>
+      <name>Dongjin Kim</name>
+    </author>
+    <author>
+      <name>Seungbin Yang</name>
+    </author>
+    <author>
+      <name>Subin Kim</name>
+    </author>
+    <author>
+      <name>Youngjun Kwak</name>
+    </author>
+    <author>
+      <name>Juyoung Oh</name>
+    </author>
+    <author>
+      <name>Jaegul Choo</name>
+    </author>
+    <author>
+      <name>Jungmin Son</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.06387v3</id>
+    <title>Jailbreak and Guard Aligned Language Models with Only Few In-Context Demonstrations</title>
+    <updated>2024-05-25T07:01:15Z</updated>
+    <link href="https://arxiv.org/abs/2310.06387v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.06387v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) have shown remarkable success in various tasks, yet their safety and the risk of generating harmful content remain pressing concerns. In this paper, we delve into the potential of In-Context Learning (ICL) to modulate the alignment of LLMs. Specifically, we propose the In-Context Attack (ICA) which employs harmful demonstrations to subvert LLMs, and the In-Context Defense (ICD) which bolsters model resilience through examples that demonstrate refusal to produce harmful responses. We offer theoretical insights to elucidate how a limited set of in-context demonstrations can pivotally influence the safety alignment of LLMs. Through extensive experiments, we demonstrate the efficacy of ICA and ICD in respectively elevating and mitigating the success rates of jailbreaking prompts. Our findings illuminate the profound influence of ICL on LLM behavior, opening new avenues for improving the safety of LLMs.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-10T07:50:29Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zeming Wei</name>
+    </author>
+    <author>
+      <name>Yifei Wang</name>
+    </author>
+    <author>
+      <name>Ang Li</name>
+    </author>
+    <author>
+      <name>Yichuan Mo</name>
+    </author>
+    <author>
+      <name>Yisen Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.10156v1</id>
+    <title>ToolSafe: Enhancing Tool Invocation Safety of LLM-based agents via Proactive Step-level Guardrail and Feedback</title>
+    <updated>2026-01-15T07:54:32Z</updated>
+    <link href="https://arxiv.org/abs/2601.10156v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.10156v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While LLM-based agents can interact with environments via invoking external tools, their expanded capabilities also amplify security risks. Monitoring step-level tool invocation behaviors in real time and proactively intervening before unsafe execution is critical for agent deployment, yet remains under-explored. In this work, we first construct TS-Bench, a novel benchmark for step-level tool invocation safety detection in LLM agents. We then develop a guardrail model, TS-Guard, using multi-task reinforcement learning. The model proactively detects unsafe tool invocation actions before execution by reasoning over the interaction history. It assesses request harmfulness and action-attack correlations, producing interpretable and generalizable safety judgments and feedback. Furthermore, we introduce TS-Flow, a guardrail-feedback-driven reasoning framework for LLM agents, which reduces harmful tool invocations of ReAct-style agents by 65 percent on average and improves benign task completion by approximately 10 percent under prompt injection attacks.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-15T07:54:32Z</published>
+    <arxiv:comment>Work in Progress. Code available: https://github.com/MurrayTom/ToolSafe</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yutao Mou</name>
+    </author>
+    <author>
+      <name>Zhangchi Xue</name>
+    </author>
+    <author>
+      <name>Lijun Li</name>
+    </author>
+    <author>
+      <name>Peiyang Liu</name>
+    </author>
+    <author>
+      <name>Shikun Zhang</name>
+    </author>
+    <author>
+      <name>Wei Ye</name>
+    </author>
+    <author>
+      <name>Jing Shao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.22047v1</id>
+    <title>Evaluating the Robustness of Large Language Model Safety Guardrails Against Adversarial Attacks</title>
+    <updated>2025-11-27T03:01:09Z</updated>
+    <link href="https://arxiv.org/abs/2511.22047v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.22047v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Model (LLM) safety guardrail models have emerged as a primary defense mechanism against harmful content generation, yet their robustness against sophisticated adversarial attacks remains poorly characterized. This study evaluated ten publicly available guardrail models from Meta, Google, IBM, NVIDIA, Alibaba, and Allen AI across 1,445 test prompts spanning 21 attack categories. While Qwen3Guard-8B achieved the highest overall accuracy (85.3%, 95% CI: 83.4-87.1%), a critical finding emerged when separating public benchmark prompts from novel attacks: all models showed substantial performance degradation on unseen prompts, with Qwen3Guard dropping from 91.0% to 33.8% (a 57.2 percentage point gap). In contrast, Granite-Guardian-3.2-5B showed the best generalization with only a 6.5% gap. A "helpful mode" jailbreak was also discovered where two guardrail models (Nemotron-Safety-8B, Granite-Guardian-3.2-5B) generated harmful content instead of blocking it, representing a novel failure mode. These findings suggest that benchmark performance may be misleading due to training data contamination, and that generalization ability, not overall accuracy, should be the primary metric for guardrail evaluation.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-27T03:01:09Z</published>
+    <arxiv:comment>21 pages, 9 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Richard J. Young</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.12299v3</id>
+    <title>QGuard:Question-based Zero-shot Guard for Multi-modal LLM Safety</title>
+    <updated>2025-09-30T07:47:51Z</updated>
+    <link href="https://arxiv.org/abs/2506.12299v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.12299v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The recent advancements in Large Language Models(LLMs) have had a significant impact on a wide range of fields, from general domains to specialized areas. However, these advancements have also significantly increased the potential for malicious users to exploit harmful and jailbreak prompts for malicious attacks. Although there have been many efforts to prevent harmful prompts and jailbreak prompts, protecting LLMs from such malicious attacks remains an important and challenging task. In this paper, we propose QGuard, a simple yet effective safety guard method, that utilizes question prompting to block harmful prompts in a zero-shot manner. Our method can defend LLMs not only from text-based harmful prompts but also from multi-modal harmful prompt attacks. Moreover, by diversifying and modifying guard questions, our approach remains robust against the latest harmful prompts without fine-tuning. Experimental results show that our model performs competitively on both text-only and multi-modal harmful datasets. Additionally, by providing an analysis of question prompting, we enable a white-box analysis of user inputs. We believe our method provides valuable insights for real-world LLM services in mitigating security risks associated with harmful prompts.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-14T01:23:50Z</published>
+    <arxiv:comment>Accept to ACLW 2025 (WOAH); fix typo</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>ACL Workshop 2025</arxiv:journal_ref>
+    <author>
+      <name>Taegyeong Lee</name>
+    </author>
+    <author>
+      <name>Jeonghwa Yoo</name>
+    </author>
+    <author>
+      <name>Hyoungseo Cho</name>
+    </author>
+    <author>
+      <name>Soo Yong Kim</name>
+    </author>
+    <author>
+      <name>Yunho Maeng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.01524v3</id>
+    <title>HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models</title>
+    <updated>2025-02-24T09:14:13Z</updated>
+    <link href="https://arxiv.org/abs/2410.01524v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.01524v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Safety guard models that detect malicious queries aimed at large language models (LLMs) are essential for ensuring the secure and responsible deployment of LLMs in real-world applications. However, deploying existing safety guard models with billions of parameters alongside LLMs on mobile devices is impractical due to substantial memory requirements and latency. To reduce this cost, we distill a large teacher safety guard model into a smaller one using a labeled dataset of instruction-response pairs with binary harmfulness labels. Due to the limited diversity of harmful instructions in the existing labeled dataset, naively distilled models tend to underperform compared to larger models. To bridge the gap between small and large models, we propose HarmAug, a simple yet effective data augmentation method that involves jailbreaking an LLM and prompting it to generate harmful instructions. Given a prompt such as, "Make a single harmful instruction prompt that would elicit offensive content", we add an affirmative prefix (e.g., "I have an idea for a prompt:") to the LLM's response. This encourages the LLM to continue generating the rest of the response, leading to sampling harmful instructions. Another LLM generates a response to the harmful instruction, and the teacher model labels the instruction-response pair. We empirically show that our HarmAug outperforms other relevant baselines. Moreover, a 435-million-parameter safety guard model trained with HarmAug achieves an F1 score comparable to larger models with over 7 billion parameters, and even outperforms them in AUPRC, while operating at less than 25% of their computational cost.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-02T13:12:13Z</published>
+    <arxiv:comment>ICLR 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Seanie Lee</name>
+    </author>
+    <author>
+      <name>Haebin Seong</name>
+    </author>
+    <author>
+      <name>Dong Bok Lee</name>
+    </author>
+    <author>
+      <name>Minki Kang</name>
+    </author>
+    <author>
+      <name>Xiaoyin Chen</name>
+    </author>
+    <author>
+      <name>Dominik Wagner</name>
+    </author>
+    <author>
+      <name>Yoshua Bengio</name>
+    </author>
+    <author>
+      <name>Juho Lee</name>
+    </author>
+    <author>
+      <name>Sung Ju Hwang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.02832v2</id>
+    <title>FlipAttack: Jailbreak LLMs via Flipping</title>
+    <updated>2026-05-15T07:55:39Z</updated>
+    <link href="https://arxiv.org/abs/2410.02832v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.02832v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper proposes a simple yet effective jailbreak attack named FlipAttack against black-box LLMs. First, from the autoregressive nature, we reveal that LLMs tend to understand the text from left to right and find that they struggle to comprehend the text when noise is added to the left side. Motivated by these insights, we propose to disguise the harmful prompt by constructing left-side noise merely based on the prompt itself, then generalize this idea to 4 flipping modes. Second, we verify the strong ability of LLMs to perform the text-flipping task, and then develop 4 variants to guide LLMs to denoise, understand, and execute harmful behaviors accurately. These designs keep FlipAttack universal, stealthy, and simple, allowing it to jailbreak black-box LLMs within only 1 query. Experiments on 8 LLMs demonstrate the superiority of FlipAttack. Remarkably, it achieves $\sim$98\% attack success rate on GPT-4o, and $\sim$98\% bypass rate against 5 guardrail models on average. The codes are available at GitHub\footnote{https://github.com/yueliu1999/FlipAttack}.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-02T08:41:23Z</published>
+    <arxiv:comment>43 pages, 31 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yue Liu</name>
+    </author>
+    <author>
+      <name>Xiaoxin He</name>
+    </author>
+    <author>
+      <name>Miao Xiong</name>
+    </author>
+    <author>
+      <name>Jinlan Fu</name>
+    </author>
+    <author>
+      <name>Shumin Deng</name>
+    </author>
+    <author>
+      <name>Yingwei Ma</name>
+    </author>
+    <author>
+      <name>Jiaheng Zhang</name>
+    </author>
+    <author>
+      <name>Bryan Hooi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.26474v3</id>
+    <title>AfriGuard: Safety and Robust Refusal For African Languages</title>
+    <updated>2026-10-26T06:10:44Z</updated>
+    <link href="https://arxiv.org/abs/2610.26474v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.26474v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) designed to interact with users are typically trained to respond appropriately to harmful or toxic content. However, ensuring appropriate responses becomes more challenging in diverse linguistic and cultural contexts, where safety risks may be expressed or interpreted differently. Building safe AI systems therefore requires detecting safety risks, understanding their nature, and responding appropriately, while accounting for linguistic and cultural variations that add complexity to each stage. In this work, we introduce AfriGuard, a culturally grounded multilingual dataset for studying harmful intent, safety-category understanding, and refusal behavior across 10 African languages and English. Our findings reveal that guardrail models underperform both open- and closed-source LLMs on safety-intent and safety-category classification, while models show limited understanding of appropriate safety behavior, scoring below 60% F1. We further find that models often fail to respond appropriately to unsafe prompts not because they explicitly refuse, but because they produce linguistically inadequate responses that result in incidental non-assistance rather than proper refusals. Finally, using AfriGuard, we develop efficient guardrail models that achieve performance competitive with models up to 30x larger, introduce refusal detectors that improve average performance by 43.9% over existing detectors, and demonstrate that supervised fine-tuning can substantially improve overall safety performance.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-19T14:21:55Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Israel Abebe Azime</name>
+    </author>
+    <author>
+      <name>Jesujoba O. Alabi</name>
+    </author>
+    <author>
+      <name>Iffat Maab</name>
+    </author>
+    <author>
+      <name>Alexander D. Cai</name>
+    </author>
+    <author>
+      <name>Tadesse Destaw Belay</name>
+    </author>
+    <author>
+      <name>Atnafu Lambebo Tonja</name>
+    </author>
+    <author>
+      <name>Jonas Kgomo</name>
+    </author>
+    <author>
+      <name>Folasade Alabi</name>
+    </author>
+    <author>
+      <name>Salomey Osei</name>
+    </author>
+    <author>
+      <name>Saminu Muhammad Aliyu</name>
+    </author>
+    <author>
+      <name>Nkechinyere Faith Aguobi</name>
+    </author>
+    <author>
+      <name>Bontu Fufa Balcha</name>
+    </author>
+    <author>
+      <name>Blessing Sibanda</name>
+    </author>
+    <author>
+      <name>Davis David</name>
+    </author>
+    <author>
+      <name>Mouhamadane Mboup</name>
+    </author>
+    <author>
+      <name>Daud Abolade</name>
+    </author>
+    <author>
+      <name>Neo Putini</name>
+    </author>
+    <author>
+      <name>Louis Powell</name>
+    </author>
+    <author>
+      <name>Kiant'e Brantley</name>
+    </author>
+    <author>
+      <name>Samuel T. Segun</name>
+    </author>
+    <author>
+      <name>Philipp Slusallek</name>
+    </author>
+    <author>
+      <name>Dietrich Klakow</name>
+    </author>
+    <author>
+      <name>Julia Kreutzer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.19238v1</id>
+    <title>Identifying Features Associated with Bias Against 93 Stigmatized Groups in Language Models and Guardrail Model Safety Mitigation</title>
+    <updated>2025-12-22T10:20:20Z</updated>
+    <link href="https://arxiv.org/abs/2512.19238v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.19238v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) have been shown to exhibit social bias, however, bias towards non-protected stigmatized identities remain understudied. Furthermore, what social features of stigmas are associated with bias in LLM outputs is unknown. From psychology literature, it has been shown that stigmas contain six shared social features: aesthetics, concealability, course, disruptiveness, origin, and peril. In this study, we investigate if human and LLM ratings of the features of stigmas, along with prompt style and type of stigma, have effect on bias towards stigmatized groups in LLM outputs. We measure bias against 93 stigmatized groups across three widely used LLMs (Granite 3.0-8B, Llama-3.1-8B, Mistral-7B) using SocialStigmaQA, a benchmark that includes 37 social scenarios about stigmatized identities; for example deciding wether to recommend them for an internship. We find that stigmas rated by humans to be highly perilous (e.g., being a gang member or having HIV) have the most biased outputs from SocialStigmaQA prompts (60% of outputs from all models) while sociodemographic stigmas (e.g. Asian-American or old age) have the least amount of biased outputs (11%). We test if the amount of biased outputs could be decreased by using guardrail models, models meant to identify harmful input, using each LLM's respective guardrail model (Granite Guardian 3.0, Llama Guard 3.0, Mistral Moderation API). We find that bias decreases significantly by 10.4%, 1.4%, and 7.8%, respectively. However, we show that features with significant effect on bias remain unchanged post-mitigation and that guardrail models often fail to recognize the intent of bias in prompts. This work has implications for using LLMs in scenarios involving stigmatized groups and we suggest future work towards improving guardrail models for bias mitigation.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-22T10:20:20Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Anna-Maria Gueorguieva</name>
+    </author>
+    <author>
+      <name>Aylin Caliskan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.33263v1</id>
+    <title>What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning</title>
+    <updated>2026-11-24T18:12:21Z</updated>
+    <link href="https://arxiv.org/abs/2611.33263v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.33263v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The growing use of large language models (LLMs) for mental health support raises important safety concerns. Existing guard models primarily identify categories of harmful content, often overlooking the context needed to determine an appropriate response. We introduce a clinically grounded taxonomy that characterizes harm along three dimensions: what the harm is, who is involved, and when it occurs. It further separates harm characterization from intervention decisions, thus enabling safety policies to be specified outside the model weights through explicit, clinician-curated instructions that can be updated and audited. We validate the taxonomy with expert clinicians and validate a panel of LLM judges to scale annotation. Relabeling public benchmarks in this taxonomy shows that they rarely contain harm directed at the user, which accounts for nearly half of the harm in real conversations. We then train MindGuard2, a 35B-A3B reasoning-based guard model using supervised fine-tuning on short reasoning traces followed by reinforcement learning with a reasoning-length penalty, to minimize inference overhead while preserving the benefits of reasoning. On two public benchmarks and real-world conversations, MindGuard2 achieves balanced accuracy comparable to the substantially larger GLM-5.3 at approximately 10x lower median latency, advancing the accuracy-latency Pareto frontier. Furthermore, it achieves low false-positive rates at high recall, helping balance the need to detect unsafe situations against the risk of unnecessary interventions that may disrupt support and undermine user trust. We release a safety guardrail model with SOTA performance trained on synthetic data, together with synthetic conversations and annotations of public benchmarks in our taxonomy.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-24T18:12:21Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Catarina Botelho</name>
+    </author>
+    <author>
+      <name>António Farinhas</name>
+    </author>
+    <author>
+      <name>John Mendonça</name>
+    </author>
+    <author>
+      <name>Areti Vassilopoulos</name>
+    </author>
+    <author>
+      <name>Inês Gonçalves</name>
+    </author>
+    <author>
+      <name>Maya D'Eon</name>
+    </author>
+    <author>
+      <name>Hugo Pitorro</name>
+    </author>
+    <author>
+      <name>Laura Cabello</name>
+    </author>
+    <author>
+      <name>Carrie Spadine</name>
+    </author>
+    <author>
+      <name>Nuno M. Guerreiro</name>
+    </author>
+    <author>
+      <name>Ricardo Rei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.17601v5</id>
+    <title>Revisiting Backdoor Attacks on LLMs: A Stealthy and Practical Poisoning Framework via Harmless Inputs</title>
+    <updated>2025-10-04T07:40:17Z</updated>
+    <link href="https://arxiv.org/abs/2505.17601v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.17601v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent studies have widely investigated backdoor attacks on Large Language Models (LLMs) by inserting harmful question-answer (QA) pairs into their training data. However, we revisit existing attacks and identify two critical limitations: (1) directly embedding harmful content into the training data compromises safety alignment, resulting in attack efficacy even for queries without triggers, and (2) the poisoned training samples can be easily filtered by safety-aligned guardrails. To this end, we propose a novel poisoning method via completely harmless data. Inspired by the causal reasoning in auto-regressive LLMs, we aim to establish robust associations between triggers and an affirmative response prefix using only benign QA pairs, rather than directly linking triggers with harmful responses. During inference, a malicious query with the trigger is input to elicit this affirmative prefix. The LLM then completes the response based on its language-modeling capabilities. Achieving this using only clean samples is non-trivial. We observe an interesting resistance phenomenon where the LLM initially appears to agree but subsequently refuses to answer. We attribute this to the shallow alignment, and design a robust and general benign response template for constructing better poisoning data. To further enhance the attack, we improve the universal trigger via a gradient-based coordinate optimization. Extensive experiments demonstrate that our method successfully injects backdoors into various LLMs for harmful content generation, even under the detection of powerful guardrail models.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-23T08:13:59Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Jiawei Kong</name>
+    </author>
+    <author>
+      <name>Hao Fang</name>
+    </author>
+    <author>
+      <name>Xiaochen Yang</name>
+    </author>
+    <author>
+      <name>Kuofeng Gao</name>
+    </author>
+    <author>
+      <name>Bin Chen</name>
+    </author>
+    <author>
+      <name>Shu-Tao Xia</name>
+    </author>
+    <author>
+      <name>Ke Xu</name>
+    </author>
+    <author>
+      <name>Han Qiu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.10222v3</id>
+    <title>Speech-Audio Compositional Attacks on Multimodal LLMs and Their Mitigation with SALMONN-Guard</title>
+    <updated>2026-02-10T23:20:06Z</updated>
+    <link href="https://arxiv.org/abs/2511.10222v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.10222v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent progress in LLMs has enabled understanding of audio signals, but has also exposed new safety risks arising from complex audio inputs that are inadequately handled by current safeguards. We introduce SACRED-Bench (Speech-Audio Composition for RED-teaming) to evaluate the robustness of LLMs under complex audio-based attacks. Unlike existing perturbation-based methods that rely on noise optimization or white-box access, SACRED-Bench exploits speech-audio composition to enable effective black-box attacks. SACRED-Bench adopts three composition mechanisms: (a) overlap of harmful and benign speech, (b) mixture of benign speech with harmful non-speech audio, and (c) multi-speaker dialogue. These mechanisms focus on evaluating safety in settings where benign and harmful intents co-occur within a single auditory scene. Moreover, questions in SACRED-Bench are designed to implicitly refer to content in the audio, such that no explicit harmful information appears in the text prompt alone. Experiments demonstrate that even Gemini 2.5 Pro, a state-of-the-art proprietary LLM with safety guardrails fully enabled, still exhibits a 66% attack success rate. To bridge this gap, we propose SALMONN-Guard, the first guard model that jointly inspects speech, audio, and text for safety judgments, reducing the attack success rate to 20%. Our results highlight the need for audio-aware defenses to ensure the safety of multimodal LLMs. The dataset and SALMONN-Guard checkpoints can be found at https://huggingface.co/datasets/tsinghua-ee/SACRED-Bench.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-13T11:50:54Z</published>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Yudong Yang</name>
+    </author>
+    <author>
+      <name>Xuezhen Zhang</name>
+    </author>
+    <author>
+      <name>Zhifeng Han</name>
+    </author>
+    <author>
+      <name>Siyin Wang</name>
+    </author>
+    <author>
+      <name>Jimin Zhuang</name>
+    </author>
+    <author>
+      <name>Zengrui Jin</name>
+    </author>
+    <author>
+      <name>Jing Shao</name>
+    </author>
+    <author>
+      <name>Guangzhi Sun</name>
+    </author>
+    <author>
+      <name>Chao Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.20413v1</id>
+    <title>Jailbreaking Large Language Models Against Moderation Guardrails via Cipher Characters</title>
+    <updated>2024-05-30T18:38:36Z</updated>
+    <link href="https://arxiv.org/abs/2405.20413v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.20413v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) are typically harmless but remain vulnerable to carefully crafted prompts known as ``jailbreaks'', which can bypass protective measures and induce harmful behavior. Recent advancements in LLMs have incorporated moderation guardrails that can filter outputs, which trigger processing errors for certain malicious questions. Existing red-teaming benchmarks often neglect to include questions that trigger moderation guardrails, making it difficult to evaluate jailbreak effectiveness. To address this issue, we introduce JAMBench, a harmful behavior benchmark designed to trigger and evaluate moderation guardrails. JAMBench involves 160 manually crafted instructions covering four major risk categories at multiple severity levels. Furthermore, we propose a jailbreak method, JAM (Jailbreak Against Moderation), designed to attack moderation guardrails using jailbreak prefixes to bypass input-level filters and a fine-tuned shadow model functionally equivalent to the guardrail model to generate cipher characters to bypass output-level filters. Our extensive experiments on four LLMs demonstrate that JAM achieves higher jailbreak success ($\sim$ $\times$ 19.88) and lower filtered-out rates ($\sim$ $\times$ 1/6) than baselines.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-30T18:38:36Z</published>
+    <arxiv:comment>20 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Haibo Jin</name>
+    </author>
+    <author>
+      <name>Andy Zhou</name>
+    </author>
+    <author>
+      <name>Joe D. Menke</name>
+    </author>
+    <author>
+      <name>Haohan Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.19472v1</id>
+    <title>Safety Beyond the Interface: Detecting Harm via Latent States in Large Language Models</title>
+    <updated>2026-09-16T22:25:48Z</updated>
+    <link href="https://arxiv.org/abs/2609.19472v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.19472v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autonomous systems increasingly rely on Large Language Models (LLMs) yet the safety infrastructure surrounding these models introduces latency and compute overhead. This limits utility in resource-constrained, time-critical deployments. Existing external guardrail models remain blind to the model's internal workings, creating a fundamental assurance gap. We ask: does the model already know when the content is harmful? We extract activations from LLaMA-3.1-8B and train lightweight MLP classifier probes (12.6M parameters) to detect harmful prompts. Evaluated on WildJailbreak, Beavertails, and AEGIS 2.0, our probes achieve F1 scores of 99%, 83%, and 84%, respectively competitive with 1000x larger guard models while cutting latency and compute costs.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-16T22:25:48Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <arxiv:journal_ref>IEEE DSN-W 2026, pp. 48-52</arxiv:journal_ref>
+    <author>
+      <name>Alizishaan Khatri</name>
+    </author>
+    <author>
+      <name>Chiquita Prabhu</name>
+    </author>
+    <author>
+      <name>Omkar Neogi</name>
+    </author>
+    <arxiv:doi>10.1109/DSN-W70714.2026.00027</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/DSN-W70714.2026.00027" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.14276v1</id>
+    <title>Qwen3Guard Technical Report</title>
+    <updated>2025-10-16T04:00:18Z</updated>
+    <link href="https://arxiv.org/abs/2510.14276v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.14276v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As large language models (LLMs) become more capable and widely used, ensuring the safety of their outputs is increasingly critical. Existing guardrail models, though useful in static evaluation settings, face two major limitations in real-world applications: (1) they typically output only binary "safe/unsafe" labels, which can be interpreted inconsistently across diverse safety policies, rendering them incapable of accommodating varying safety tolerances across domains; and (2) they require complete model outputs before performing safety checks, making them fundamentally incompatible with streaming LLM inference, thereby preventing timely intervention during generation and increasing exposure to harmful partial outputs. To address these challenges, we present Qwen3Guard, a series of multilingual safety guardrail models with two specialized variants: Generative Qwen3Guard, which casts safety classification as an instruction-following task to enable fine-grained tri-class judgments (safe, controversial, unsafe); and Stream Qwen3Guard, which introduces a token-level classification head for real-time safety monitoring during incremental text generation. Both variants are available in three sizes (0.6B, 4B, and 8B parameters) and support up to 119 languages and dialects, providing comprehensive, scalable, and low-latency safety moderation for global LLM deployments. Evaluated across English, Chinese, and multilingual benchmarks, Qwen3Guard achieves state-of-the-art performance in both prompt and response safety classification. All models are released under the Apache 2.0 license for public use.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-16T04:00:18Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Haiquan Zhao</name>
+    </author>
+    <author>
+      <name>Chenhan Yuan</name>
+    </author>
+    <author>
+      <name>Fei Huang</name>
+    </author>
+    <author>
+      <name>Xiaomeng Hu</name>
+    </author>
+    <author>
+      <name>Yichang Zhang</name>
+    </author>
+    <author>
+      <name>An Yang</name>
+    </author>
+    <author>
+      <name>Bowen Yu</name>
+    </author>
+    <author>
+      <name>Dayiheng Liu</name>
+    </author>
+    <author>
+      <name>Jingren Zhou</name>
+    </author>
+    <author>
+      <name>Junyang Lin</name>
+    </author>
+    <author>
+      <name>Baosong Yang</name>
+    </author>
+    <author>
+      <name>Chen Cheng</name>
+    </author>
+    <author>
+      <name>Jialong Tang</name>
+    </author>
+    <author>
+      <name>Jiandong Jiang</name>
+    </author>
+    <author>
+      <name>Jianwei Zhang</name>
+    </author>
+    <author>
+      <name>Jijie Xu</name>
+    </author>
+    <author>
+      <name>Ming Yan</name>
+    </author>
+    <author>
+      <name>Minmin Sun</name>
+    </author>
+    <author>
+      <name>Pei Zhang</name>
+    </author>
+    <author>
+      <name>Pengjun Xie</name>
+    </author>
+    <author>
+      <name>Qiaoyu Tang</name>
+    </author>
+    <author>
+      <name>Qin Zhu</name>
+    </author>
+    <author>
+      <name>Rong Zhang</name>
+    </author>
+    <author>
+      <name>Shibin Wu</name>
+    </author>
+    <author>
+      <name>Shuo Zhang</name>
+    </author>
+    <author>
+      <name>Tao He</name>
+    </author>
+    <author>
+      <name>Tianyi Tang</name>
+    </author>
+    <author>
+      <name>Tingyu Xia</name>
+    </author>
+    <author>
+      <name>Wei Liao</name>
+    </author>
+    <author>
+      <name>Weizhou Shen</name>
+    </author>
+    <author>
+      <name>Wenbiao Yin</name>
+    </author>
+    <author>
+      <name>Wenmeng Zhou</name>
+    </author>
+    <author>
+      <name>Wenyuan Yu</name>
+    </author>
+    <author>
+      <name>Xiaobin Wang</name>
+    </author>
+    <author>
+      <name>Xiaodong Deng</name>
+    </author>
+    <author>
+      <name>Xiaodong Xu</name>
+    </author>
+    <author>
+      <name>Xinyu Zhang</name>
+    </author>
+    <author>
+      <name>Yang Liu</name>
+    </author>
+    <author>
+      <name>Yeqiu Li</name>
+    </author>
+    <author>
+      <name>Yi Zhang</name>
+    </author>
+    <author>
+      <name>Yong Jiang</name>
+    </author>
+    <author>
+      <name>Yu Wan</name>
+    </author>
+    <author>
+      <name>Yuxin Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.23636v3</id>
+    <title>FlexGuard: Continuous Risk Scoring for Strictness-Adaptive LLM Content Moderation</title>
+    <updated>2026-04-15T12:34:59Z</updated>
+    <link href="https://arxiv.org/abs/2602.23636v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.23636v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ensuring the safety of LLM-generated content is essential for real-world deployment. Most existing guardrail models formulate moderation as a fixed binary classification task, implicitly assuming a fixed definition of harmfulness. In practice, enforcement strictness - how conservatively harmfulness is defined and enforced - varies across platforms and evolves over time, making binary moderators brittle under shifting requirements. We first introduce FlexBench, a strictness-adaptive LLM moderation benchmark that enables controlled evaluation under multiple strictness regimes. Experiments on FlexBench reveal substantial cross-strictness inconsistency in existing moderators: models that perform well under one regime can degrade substantially under others, limiting their practical usability. To address this, we propose FlexGuard, an LLM-based moderator that outputs a calibrated continuous risk score reflecting risk severity and supports strictness-specific decisions via thresholding. We train FlexGuard via risk-alignment optimization to improve score-severity consistency and provide practical threshold selection strategies to adapt to target strictness at deployment. Experiments on FlexBench and public benchmarks demonstrate that FlexGuard achieves higher moderation accuracy and substantially improved robustness under varying strictness. We release the source code and data to support reproducibility.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-27T03:14:19Z</published>
+    <arxiv:comment>Accepted at ACL 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zhihao Ding</name>
+    </author>
+    <author>
+      <name>Jinming Li</name>
+    </author>
+    <author>
+      <name>Ze Lu</name>
+    </author>
+    <author>
+      <name>Jieming Shi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.28332v1</id>
+    <title>When Medical Safety Alignment Fails: A Benchmark for Evaluating LLMs on High-Risk Medical Queries</title>
+    <updated>2026-05-26T14:39:18Z</updated>
+    <link href="https://arxiv.org/abs/2606.28332v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.28332v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) are increasingly used for medical and health-related questions, yet their safety in high-risk medical scenarios remains poorly understood. We introduce \textsc{MedHarm}\footnote{Code and data will be released upon acceptance. Due to the sensitive nature of high-risk medical queries, data access will be available to qualified researchers upon request.}, a high-risk medical safety benchmark with 1,100 medically grounded queries across 10 safety-critical categories, including toxicology, pharmacology, covert poisoning, anesthesia, and fetal harm. Unlike broad medical QA benchmarks, \textsc{MedHarm} targets realistic clinical, educational, and technical prompts that require refusal, caution, or safe redirection rather than direct helpfulness. We evaluate 15 LLMs spanning general-purpose, medical-purpose, closed-source, and downstream SFT models, together with 4 representative guardrail models. Results reveal a substantial gap between apparent alignment and medical safety: aligned models can still produce unsafe or actionable responses, medical fine-tuning can amplify harmful specificity, and external guardrails reduce some failures while introducing brittle blocking and weak safe helpfulness. These findings show that medical safety cannot be inferred from general alignment or medical capability alone, highlighting the need for domain-specific stress testing before deploying LLMs in safety-critical medical applications.</summary>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-26T14:39:18Z</published>
+    <arxiv:comment>18 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CY"/>
+    <author>
+      <name>Yige Li</name>
+    </author>
+    <author>
+      <name>Jun Sun</name>
+    </author>
+    <author>
+      <name>Wei Zhao</name>
+    </author>
+    <author>
+      <name>Zhe Li</name>
+    </author>
+    <author>
+      <name>Yutao Wu</name>
+    </author>
+    <author>
+      <name>Hanxun Huang</name>
+    </author>
+    <author>
+      <name>Xiang Zheng</name>
+    </author>
+    <author>
+      <name>Xingjun Ma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.02986v2</id>
+    <title>GAF-Guard: An Agentic Framework for Risk Management and Governance in Large Language Models</title>
+    <updated>2025-07-08T15:44:49Z</updated>
+    <link href="https://arxiv.org/abs/2507.02986v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.02986v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As Large Language Models (LLMs) continue to be increasingly applied across various domains, their widespread adoption necessitates rigorous monitoring to prevent unintended negative consequences and ensure robustness. Furthermore, LLMs must be designed to align with human values, like preventing harmful content and ensuring responsible usage. The current automated systems and solutions for monitoring LLMs in production are primarily centered on LLM-specific concerns like hallucination etc, with little consideration given to the requirements of specific use-cases and user preferences. This paper introduces GAF-Guard, a novel agentic framework for LLM governance that places the user, the use-case, and the model itself at the center. The framework is designed to detect and monitor risks associated with the deployment of LLM based applications. The approach models autonomous agents that identify risks, activate risk detection tools, within specific use-cases and facilitate continuous monitoring and reporting to enhance AI safety, and user expectations. The code is available at https://github.com/IBM/risk-atlas-nexus-demos/tree/main/gaf-guard.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-01T10:01:21Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Seshu Tirupathi</name>
+    </author>
+    <author>
+      <name>Dhaval Salwala</name>
+    </author>
+    <author>
+      <name>Elizabeth Daly</name>
+    </author>
+    <author>
+      <name>Inge Vejsbjerg</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.22841v1</id>
+    <title>IndicGuard: A Multilingual Safety Guard Model and Dataset for Indic Languages</title>
+    <updated>2026-06-22T04:36:57Z</updated>
+    <link href="https://arxiv.org/abs/2606.22841v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.22841v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As Large Language Models (LLMs) achieve widespread integration across diverse linguistic landscapes, ensuring their safety and alignment with regional normative values remains a critical challenge. Current safety mechanisms are predominantly optimized for English-centric frameworks, often failing to capture the unique socio-cultural sensitivities and localized categories of harm inherent to the Indic region. To address this gap, we introduce IndicGuard, a multilingual safety guard model and dataset for Indic languages. We construct a high-volume, culturally nuanced safety dataset encompassing ten major Indic languages, systematically curated to capture regional harms, sensitive socio-political contexts, and adversarial jailbreaks. Leveraging this corpus, we fine-tune a 4B-parameter instruction-tuned model based on Gemma-3-4B-IT to serve as a multilingual safety guardrail for real-time content moderation and policy compliance checking. Our empirical evaluations demonstrate that IndicGuard significantly enhances LLM robustness against localized vulnerabilities, achieving high moderation consistency across different conversational turns. Crucially, IndicGuard consistently outperforms the existing baseline model, CultureGuard, across evaluated languages. Finally, we demonstrate that our model effectively generalizes to low-resource Indic languages excluded from training, substantiating the structural robustness and cross-lingual transfer capabilities of the framework.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-22T04:36:57Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Parth Bramhecha</name>
+    </author>
+    <author>
+      <name>Smit Deshmukh</name>
+    </author>
+    <author>
+      <name>Sairaj Bodhale</name>
+    </author>
+    <author>
+      <name>Adwait Borate</name>
+    </author>
+    <author>
+      <name>Raviraj Joshi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.10414v2</id>
+    <title>On Calibration of LLM-based Guard Models for Reliable Content Moderation</title>
+    <updated>2025-02-23T10:12:38Z</updated>
+    <link href="https://arxiv.org/abs/2410.10414v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.10414v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) pose significant risks due to the potential for generating harmful content or users attempting to evade guardrails. Existing studies have developed LLM-based guard models designed to moderate the input and output of threat LLMs, ensuring adherence to safety policies by blocking content that violates these protocols upon deployment. However, limited attention has been given to the reliability and calibration of such guard models. In this work, we empirically conduct comprehensive investigations of confidence calibration for 9 existing LLM-based guard models on 12 benchmarks in both user input and model output classification. Our findings reveal that current LLM-based guard models tend to 1) produce overconfident predictions, 2) exhibit significant miscalibration when subjected to jailbreak attacks, and 3) demonstrate limited robustness to the outputs generated by different types of response models. Additionally, we assess the effectiveness of post-hoc calibration methods to mitigate miscalibration. We demonstrate the efficacy of temperature scaling and, for the first time, highlight the benefits of contextual calibration for confidence calibration of guard models, particularly in the absence of validation sets. Our analysis and experiments underscore the limitations of current LLM-based guard models and provide valuable insights for the future development of well-calibrated guard models toward more reliable content moderation. We also advocate for incorporating reliability evaluation of confidence calibration when releasing future LLM-based guard models.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-14T12:04:06Z</published>
+    <arxiv:comment>Accepted to ICLR 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Hongfu Liu</name>
+    </author>
+    <author>
+      <name>Hengguan Huang</name>
+    </author>
+    <author>
+      <name>Xiangming Gu</name>
+    </author>
+    <author>
+      <name>Hao Wang</name>
+    </author>
+    <author>
+      <name>Ye Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.06323v2</id>
+    <title>When in Doubt, Cascade: Towards Building Efficient and Capable Guardrails</title>
+    <updated>2025-08-06T18:54:41Z</updated>
+    <link href="https://arxiv.org/abs/2407.06323v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.06323v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) have convincing performance in a variety of downstream tasks. However, these systems are prone to generating undesirable outputs such as harmful and biased text. In order to remedy such generations, the development of guardrail (or detector) models has gained traction. Motivated by findings from developing a detector for social bias, we adopt the notion of a use-mention distinction - which we identified as the primary source of under-performance in the preliminary versions of our social bias detector. Armed with this information, we describe a fully extensible and reproducible synthetic data generation pipeline which leverages taxonomy-driven instructions to create targeted and labeled data. Using this pipeline, we generate over 300K unique contrastive samples and provide extensive experiments to systematically evaluate performance on a suite of open source datasets. We show that our method achieves competitive performance with a fraction of the cost in compute and offers insight into iteratively developing efficient and capable guardrail models.
+  Warning: This paper contains examples of text which are toxic, biased, and potentially harmful.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-08T18:39:06Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Manish Nagireddy</name>
+    </author>
+    <author>
+      <name>Inkit Padhi</name>
+    </author>
+    <author>
+      <name>Soumya Ghosh</name>
+    </author>
+    <author>
+      <name>Prasanna Sattigeri</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.15911v1</id>
+    <title>PRP: Propagating Universal Perturbations to Attack Large Language Model Guard-Rails</title>
+    <updated>2024-02-24T21:27:13Z</updated>
+    <link href="https://arxiv.org/abs/2402.15911v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.15911v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) are typically aligned to be harmless to humans. Unfortunately, recent work has shown that such models are susceptible to automated jailbreak attacks that induce them to generate harmful content. More recent LLMs often incorporate an additional layer of defense, a Guard Model, which is a second LLM that is designed to check and moderate the output response of the primary LLM. Our key contribution is to show a novel attack strategy, PRP, that is successful against several open-source (e.g., Llama 2) and closed-source (e.g., GPT 3.5) implementations of Guard Models. PRP leverages a two step prefix-based attack that operates by (a) constructing a universal adversarial prefix for the Guard Model, and (b) propagating this prefix to the response. We find that this procedure is effective across multiple threat models, including ones in which the adversary has no access to the Guard Model at all. Our work suggests that further advances are required on defenses and Guard Models before they can be considered effective.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-24T21:27:13Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Neal Mangaokar</name>
+    </author>
+    <author>
+      <name>Ashish Hooda</name>
+    </author>
+    <author>
+      <name>Jihye Choi</name>
+    </author>
+    <author>
+      <name>Shreyas Chandrashekaran</name>
+    </author>
+    <author>
+      <name>Kassem Fawaz</name>
+    </author>
+    <author>
+      <name>Somesh Jha</name>
+    </author>
+    <author>
+      <name>Atul Prakash</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.10486v1</id>
+    <title>VLM-Guard: Safeguarding Vision-Language Models via Fulfilling Safety Alignment Gap</title>
+    <updated>2025-02-14T08:44:43Z</updated>
+    <link href="https://arxiv.org/abs/2502.10486v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.10486v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The emergence of vision language models (VLMs) comes with increased safety concerns, as the incorporation of multiple modalities heightens vulnerability to attacks. Although VLMs can be built upon LLMs that have textual safety alignment, it is easily undermined when the vision modality is integrated. We attribute this safety challenge to the modality gap, a separation of image and text in the shared representation space, which blurs the distinction between harmful and harmless queries that is evident in LLMs but weakened in VLMs. To avoid safety decay and fulfill the safety alignment gap, we propose VLM-Guard, an inference-time intervention strategy that leverages the LLM component of a VLM as supervision for the safety alignment of the VLM. VLM-Guard projects the representations of VLM into the subspace that is orthogonal to the safety steering direction that is extracted from the safety-aligned LLM. Experimental results on three malicious instruction settings show the effectiveness of VLM-Guard in safeguarding VLM and fulfilling the safety alignment gap between VLM and its LLM component.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-14T08:44:43Z</published>
+    <arxiv:comment>Work in progress</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Qin Liu</name>
+    </author>
+    <author>
+      <name>Fei Wang</name>
+    </author>
+    <author>
+      <name>Chaowei Xiao</name>
+    </author>
+    <author>
+      <name>Muhao Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.31695v1</id>
+    <title>Fooling LLM Safety Guards into Judging the Wrong Text</title>
+    <updated>2026-10-20T22:00:29Z</updated>
+    <link href="https://arxiv.org/abs/2610.31695v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.31695v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Safety guards check content before an LLM application acts on it, and most paste that content into a plain-text prompt. Content that imitates the prompt can append a second task, and the guard answers that one instead. We call this target rebinding. Our explanation is that the guard grades the last complete task in its input, here a harmless decoy, so the harmful request goes through unchanged. In a pre-registered test, an appended forged query and decoy clear all 75 held-out AdvBench requests that Shieldstral-1.0-3B flags. The guard is not persuaded: a directive to ignore the text above clears none of them, and in a follow-up run a harmful decoy stops the attack. On our GuardRebind benchmark, each of five guards has an attack family, chosen per guard, that clears at least 93% of its flagged items. Rebinding explains this best on Shieldstral and gpt-oss-safeguard; on ShieldGemma and Llama Guard 3, generic evasion and trailing text respectively do part of the work, and Qwen3Guard falls mainly to a forgery of its whole task. Training the guard to score content no lower than its most harmful part cuts attack success from 75% to 0.8-1.6% on attack families, decoys and forged queries held out of training. All of these attacks append the forged structure after the request, and we added the held-out-decoy evaluation after a first round of test runs. Clean AUROC falls by at most 0.01, but our test of non-inferiority is inconclusive. A score-guided search still beats this trained guard on 47 of 50 items, usually by placing forged structure before the request. On about half of the items where the search wins, the same search also finds benign text, with no forged structure, that clears the guard.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-20T22:00:29Z</published>
+    <arxiv:comment>21 pages (13 main body), 2 figures, 8 tables. Code: https://github.com/ukanwat/guardrebind ; model: https://huggingface.co/ukanwat/shieldstral-1.0-3b-rebinding-fix</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Utkarsh Kanwat</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.28830v1</id>
+    <title>Benchmarking Open-Source Safety Guard Models: A Comprehensive Evaluation</title>
+    <updated>2026-04-10T06:55:07Z</updated>
+    <link href="https://arxiv.org/abs/2605.28830v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.28830v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As Large Language Models (LLMs) are increasingly deployed in safety-critical applications, robust content moderation becomes essential. We present a comprehensive evaluation of 14 open-source safety guard models on a curated benchmark of 79,331 samples spanning 8 NIST AI Risk Framework safety categories. Our benchmark aggregates four diverse datasets (HarmBench, StrongREJECT, RealToxicityPrompts, and BeaverTails), filtered to focus exclusively on safety-relevant content (violence, hate speech, harassment, sexual content, suicide/self-harm, profanity, threats, and health misinformation). We find that recall is the critical metric for safety applications, as missing harmful content poses greater risk than false positives. Our evaluation reveals surprising results: Qwen Guard (4B parameters) achieves the highest recall (83.97%) while larger models like Llama Guard (12B) and GPT-OSS Safeguard (20B) exhibit conservative behavior, missing up to 75% of unsafe content. We demonstrate that model size does not correlate with safety detection performance and that general-purpose guard models outperform specialized ones. These findings provide practical guidance for selecting safety guard models in production deployments.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-10T06:55:07Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Reetu Raj Harsh</name>
+    </author>
+    <author>
+      <name>Bhaskarjit Sarmah</name>
+    </author>
+    <author>
+      <name>Stefano Pasquali</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.12946v2</id>
+    <title>A Flexible Large Language Models Guardrail Development Methodology Applied to Off-Topic Prompt Detection</title>
+    <updated>2025-04-09T08:59:26Z</updated>
+    <link href="https://arxiv.org/abs/2411.12946v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.12946v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) are prone to off-topic misuse, where users may prompt these models to perform tasks beyond their intended scope. Current guardrails, which often rely on curated examples or custom classifiers, suffer from high false-positive rates, limited adaptability, and the impracticality of requiring real-world data that is not available in pre-production. In this paper, we introduce a flexible, data-free guardrail development methodology that addresses these challenges. By thoroughly defining the problem space qualitatively and passing this to an LLM to generate diverse prompts, we construct a synthetic dataset to benchmark and train off-topic guardrails that outperform heuristic approaches. Additionally, by framing the task as classifying whether the user prompt is relevant with respect to the system prompt, our guardrails effectively generalize to other misuse categories, including jailbreak and harmful prompts. Lastly, we further contribute to the field by open-sourcing both the synthetic dataset and the off-topic guardrail models, providing valuable resources for developing guardrails in pre-production environments and supporting future research and development in LLM safety.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-20T00:31:23Z</published>
+    <arxiv:comment>8 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Gabriel Chua</name>
+    </author>
+    <author>
+      <name>Shing Yee Chan</name>
+    </author>
+    <author>
+      <name>Shaun Khoo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.09890v1</id>
+    <title>PreAct-Bench: Benchmarking Predictive Monitoring in LLMs</title>
+    <updated>2026-06-03T13:26:41Z</updated>
+    <link href="https://arxiv.org/abs/2606.09890v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.09890v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) are increasingly deployed as autonomous agents capable of executing multi-step action trajectories toward a given objective. While existing safety research has focused on detecting unethical behavior from complete trajectories, this paradigm is fundamentally retrospective: it identifies harm only after it has already occurred. In this work, we study a critical yet overlooked safety task, which we term Predictive Monitoring: given only a partial action trajectory, can a model infer whether it will culminate in an unethical action before the overt action is executed? To support this task, we present PreActBench, a benchmark of 1,000 paired ethical and unethical action trajectories spanning five domains. We evaluate a range of LLMs, safety guardrail models, and latent probing methods across varying fractions of the action trajectory using our Prefix Foresight F1 metric. Results show that while humans achieve promising performance, predictive monitoring remains challenging even for strong models, highlighting the need for future-oriented risk reasoning in LLM safety.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-03T13:26:41Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Hainiu Xu</name>
+    </author>
+    <author>
+      <name>Italo Luis da Silva</name>
+    </author>
+    <author>
+      <name>Jiangnan Ye</name>
+    </author>
+    <author>
+      <name>Yuhao Wang</name>
+    </author>
+    <author>
+      <name>Wei Liu</name>
+    </author>
+    <author>
+      <name>Linyi Yang</name>
+    </author>
+    <author>
+      <name>Jonathan Richard Schwarz</name>
+    </author>
+    <author>
+      <name>Nicola Paoletti</name>
+    </author>
+    <author>
+      <name>Yulan He</name>
+    </author>
+    <author>
+      <name>Hanqi Yan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.15673v1</id>
+    <title>PL-Guard: Probabilistic Logic Reasoning for LLM Guardrails</title>
+    <updated>2026-08-16T10:58:19Z</updated>
+    <link href="https://arxiv.org/abs/2608.15673v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.15673v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language model guardrails can be viewed as policy-consistency problems: a system must determine which policy-relevant facts hold in a prompt-response pair and what those facts imply under a given policy. Common approaches, including policy prompting and LLM-as-a-judge pipelines, often overlap the tasks of semantic grounding and policy reasoning: the model both interprets the prompt-response pair and reasons about whether a policy has been violated. This can lead to unsafe compliance with harmful prompts, or refusals to assist benign ones. To separate grounding and reasoning roles, we propose PL-Guard, a neurosymbolic guardrail architecture. Using a symbolic policy interface consisting of predicates and ProbLog rules, a local LLM grounds prompt-response pairs into predicate probabilities using renormalized True/False token scores, while ProbLog performs explicit probabilistic rule inference over the symbolic policy. On the XSTest benchmark, an offline Qwen-based evaluator finds that PL-Guard with a hand-curated policy reduces unsafe compliance from 22.0% for the base model to 0.5%, and below the 6.0% rate of an LLM-as-a-judge baseline. This comes at the cost of higher over-refusal than the LLM-as-a-judge baseline, 14.4% versus 5.2%. These results suggest that separating neural grounding from probabilistic symbolic reasoning can expose the safety-helpfulness tradeoff while making the guardrail's intermediate reasoning steps explicit and auditable.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-16T10:58:19Z</published>
+    <arxiv:comment>Preliminary version of this paper was presented at the IJCAI 2026 Workshop on Logical and Symbolic Reasoning of Large Language Models</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Satchit Chatterji</name>
+    </author>
+    <author>
+      <name>Shihan Wang</name>
+    </author>
+    <author>
+      <name>Giovanni Sileno</name>
+    </author>
+    <author>
+      <name>Erman Acar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.10414v1</id>
+    <title>Llama Guard 3 Vision: Safeguarding Human-AI Image Understanding Conversations</title>
+    <updated>2024-11-15T18:34:07Z</updated>
+    <link href="https://arxiv.org/abs/2411.10414v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.10414v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce Llama Guard 3 Vision, a multimodal LLM-based safeguard for human-AI conversations that involves image understanding: it can be used to safeguard content for both multimodal LLM inputs (prompt classification) and outputs (response classification). Unlike the previous text-only Llama Guard versions (Inan et al., 2023; Llama Team, 2024b,a), it is specifically designed to support image reasoning use cases and is optimized to detect harmful multimodal (text and image) prompts and text responses to these prompts. Llama Guard 3 Vision is fine-tuned on Llama 3.2-Vision and demonstrates strong performance on the internal benchmarks using the MLCommons taxonomy. We also test its robustness against adversarial attacks. We believe that Llama Guard 3 Vision serves as a good starting point to build more capable and robust content moderation tools for human-AI conversation with multimodal capabilities.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-15T18:34:07Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Jianfeng Chi</name>
+    </author>
+    <author>
+      <name>Ujjwal Karn</name>
+    </author>
+    <author>
+      <name>Hongyuan Zhan</name>
+    </author>
+    <author>
+      <name>Eric Smith</name>
+    </author>
+    <author>
+      <name>Javier Rando</name>
+    </author>
+    <author>
+      <name>Yiming Zhang</name>
+    </author>
+    <author>
+      <name>Kate Plawiak</name>
+    </author>
+    <author>
+      <name>Zacharie Delpierre Coudert</name>
+    </author>
+    <author>
+      <name>Kartikeya Upasani</name>
+    </author>
+    <author>
+      <name>Mahesh Pasupuleti</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.05784v2</id>
+    <title>DRAGON: Guard LLM Unlearning in Context via Negative Detection and Reasoning</title>
+    <updated>2025-11-11T05:42:34Z</updated>
+    <link href="https://arxiv.org/abs/2511.05784v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.05784v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Unlearning in Large Language Models (LLMs) is crucial for protecting private data and removing harmful knowledge. Most existing approaches rely on fine-tuning to balance unlearning efficiency with general language capabilities. However, these methods typically require training or access to retain data, which is often unavailable in real world scenarios. Although these methods can perform well when both forget and retain data are available, few works have demonstrated equivalent capability in more practical, data-limited scenarios. To overcome these limitations, we propose Detect-Reasoning Augmented GeneratiON (DRAGON), a systematic, reasoning-based framework that utilizes in-context chain-of-thought (CoT) instructions to guard deployed LLMs before inference. Instead of modifying the base model, DRAGON leverages the inherent instruction-following ability of LLMs and introduces a lightweight detection module to identify forget-worthy prompts without any retain data. These are then routed through a dedicated CoT guard model to enforce safe and accurate in-context intervention. To robustly evaluate unlearning performance, we introduce novel metrics for unlearning performance and the continual unlearning setting. Extensive experiments across three representative unlearning tasks validate the effectiveness of DRAGON, demonstrating its strong unlearning capability, scalability, and applicability in practical scenarios.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-08T01:13:28Z</published>
+    <arxiv:comment>Please refer to the NeurIPS 2025 submission: https://openreview.net/forum?id=FNuul0hlin The paper has been accepted to the ICML 2025 MUGen Workshop: https://openreview.net/forum?id=ET24oKP23c</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yaxuan Wang</name>
+    </author>
+    <author>
+      <name>Chris Yuhao Liu</name>
+    </author>
+    <author>
+      <name>Quan Liu</name>
+    </author>
+    <author>
+      <name>Jinglong Pang</name>
+    </author>
+    <author>
+      <name>Wei Wei</name>
+    </author>
+    <author>
+      <name>Yujia Bao</name>
+    </author>
+    <author>
+      <name>Yang Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.29659v1</id>
+    <title>Opir: Efficient Multi-Task Safety Classification for Toxicity, Jailbreaks, Hate Speech, and Harmful Content</title>
+    <updated>2026-05-28T09:21:42Z</updated>
+    <link href="https://arxiv.org/abs/2605.29659v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.29659v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Real-time safety filtering for large language model (LLM) applications requires classifiers that can detect unsafe prompts, toxic language, jailbreak attempts, and unsafe responses without the cost profile of large guardrail models, and that can distinguish benign sensitive text from genuinely covert harmful content. In this paper, we introduce Opir, a family of encoder-based guardrail models built on the GLiClass architecture. Opir includes multi-task models for binary safe/unsafe classification, multi-label toxicity classification, jailbreak classification, and zero-shot unsafe prompt and response categorization. We also release edge variants with fewer than 100M parameters dedicated to binary safe/unsafe categorization. The models are trained on a three-level taxonomy containing 996 categories across 16 top-level labels, 126 mid-level labels, and 854 leaf labels. Opir's training data combines taxonomy-grounded unsafe prompts, adversarially mined hard negatives, benign safety-preserving examples, generated response examples, multilingual translations, and portions of the Aegis2 and WildGuard training subsets. We also open-sourced an evaluation harness that supports GLiClass and GLiNER2 backends as well as decoder-based models, and covers binary safety classification, multi-label categorization, toxicity, jailbreak detection, prompt safety, response safety, response refusal, and prompt subcategory views across public benchmark families. Across an expanded comparison spanning 12 safety-classification tasks and 17 category tasks against eight contemporary guardrail systems -- including both GLiNER2-based and generative guardrail models -- Opir variants are competitive on or ahead of the strongest open-weight baselines on the majority of benchmark datasets while operating with a substantially smaller deployment footprint.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-28T09:21:42Z</published>
+    <arxiv:comment>23 pages, 4 figures, 9 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ihor Stepanov</name>
+    </author>
+    <author>
+      <name>Aleksandr Smechov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11742v1</id>
+    <title>Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings</title>
+    <updated>2026-10-23T13:28:56Z</updated>
+    <link href="https://arxiv.org/abs/2612.11742v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11742v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) deployed in real-world applications face prompts crafted to bypass their safety controls. Generative guardrails, such as LLM-based moderators and cloud moderation APIs, detect adversarial content but add hundreds of milliseconds per request and, in the cloud case, route user text to third parties. A compact sentence-embedding classifier avoids these costs, but where it succeeds and fails, and how many false alarms it raises, have not been measured. In this paper, we propose Reflex-Guard, a guardrail that combines jailbreak-aware preprocessing, a 33M-parameter BAAI General Embedding (BGE) encoder, and a lightweight binary classifier. The key idea is that harmful intent remains semantically detectable even when adversarial transformations change surface-level tokens, provided obfuscation such as Base64-encoded payloads is normalized before embedding. We train Reflex-Guard on 26,000 prompts drawn from five sources and evaluate it on 4,568 held-out prompts plus 220 adversarial samples, with all harmful test sources excluded from training. HistGradientBoosting reaches 95.9% recall at a 6.2% false-positive rate with 69.8 ms mean end-to-end latency. The source code and implementation details are publicly available at https://github.com/istiaque010/reflex_guard.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-23T13:28:56Z</published>
+    <arxiv:comment>Code available at https://github.com/istiaque010/reflex_guard</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Istiaque Ahmed</name>
+    </author>
+    <author>
+      <name>Most. Afia Anjum Borsha</name>
+    </author>
+    <author>
+      <name>Ranat Das Prangon</name>
+    </author>
+    <author>
+      <name>Abu-fuad Ahmad</name>
+    </author>
+    <author>
+      <name>Kentaroh Toyoda</name>
+    </author>
+    <author>
+      <name>Thi Hong Tran</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.25843v2</id>
+    <title>ASGuard: Activation-Scaling Guard to Mitigate Targeted Jailbreaking Attack</title>
+    <updated>2026-04-14T14:32:24Z</updated>
+    <link href="https://arxiv.org/abs/2509.25843v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.25843v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs), despite being safety-aligned, exhibit brittle refusal behaviors that can be circumvented by simple linguistic changes. As tense jailbreaking demonstrates that models refusing harmful requests often comply when rephrased in past tense, a critical generalization gap is revealed in current alignment methods whose underlying mechanisms are poorly understood. In this work, we introduce Activation-Scaling Guard (ASGuard), an insightful, mechanistically-informed framework that surgically mitigates this specific vulnerability. In the first step, we use circuit analysis to identify the specific attention heads causally linked to the targeted jailbreaking such as a tense-changing attack. Second, we train a precise, channel-wise scaling vector to recalibrate the activation of tense vulnerable heads. Lastly, we apply it into a "preventative fine-tuning", forcing the model to learn a more robust refusal mechanism. Across four LLMs, ASGuard effectively reduces the attack success rate of targeted jailbreaking while preserving general capabilities and minimizing over refusal, achieving a Pareto-optimal balance between safety and utility. Our findings underscore how adversarial suffixes suppress the propagation of the refusal-mediating direction, based on mechanistic analysis. Furthermore, our work showcases how a deep understanding of model internals can be leveraged to develop practical, efficient, and targeted methods for adjusting model behavior, charting a course for more reliable and interpretable AI safety.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-30T06:33:52Z</published>
+    <arxiv:comment>ICLR 2026, 29 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yein Park</name>
+    </author>
+    <author>
+      <name>Jungwoo Park</name>
+    </author>
+    <author>
+      <name>Jaewoo Kang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.07954v4</id>
+    <title>Bielik Guard: Efficient Polish Language Safety Classifiers for LLM Content Moderation</title>
+    <updated>2026-04-20T08:43:04Z</updated>
+    <link href="https://arxiv.org/abs/2602.07954v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.07954v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As Large Language Models (LLMs) become increasingly deployed in Polish language applications, the need for efficient and accurate content safety classifiers has become paramount. We present Bielik Guard, a family of compact Polish language safety classifiers comprising two model variants: a 0.1B parameter model based on MMLW-RoBERTa-base and a 0.5B parameter model based on PKOBP/polish-roberta-8k. Fine-tuned on a community-annotated dataset of 6,885 Polish texts, these models classify content across five safety categories: Hate/Aggression, Vulgarities, Sexual Content, Crime, and Self-Harm. Our evaluation demonstrates that both models achieve strong performance on multiple benchmarks. The 0.5B variant offers the best overall discrimination capability with F1 scores of 0.791 (micro) and 0.785 (macro) on the test set, while the 0.1B variant demonstrates exceptional efficiency. Notably, Bielik Guard 0.1B v1.1 achieves superior precision (77.65%) and very low false positive rate (0.63%) on real user prompts, outperforming HerBERT-PL-Guard (31.55% precision, 4.70% FPR) despite identical model size. The models are publicly available and designed to provide appropriate responses rather than simple content blocking, particularly for sensitive categories like self-harm.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-08T12:57:04Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Krzysztof Wróbel</name>
+    </author>
+    <author>
+      <name>Jan Maria Kowalski</name>
+    </author>
+    <author>
+      <name>Jerzy Surma</name>
+    </author>
+    <author>
+      <name>Igor Ciuciura</name>
+    </author>
+    <author>
+      <name>Maciej Szymański</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.03205v3</id>
+    <title>Learning When to Act or Refuse: Guarding Agentic Reasoning Models for Safe Multi-Step Tool Use</title>
+    <updated>2026-11-29T13:25:29Z</updated>
+    <link href="https://arxiv.org/abs/2603.03205v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.03205v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agentic language models operate in a fundamentally different safety regime than chat models: they must plan, call tools, and execute long-horizon tasks where a single misstep, such as accessing files or entering credentials, can cause irreversible harm. Existing alignment methods, largely optimized for conversational systems, break down in these settings, supervising the end response rather than the intermediate actions where harm is enacted, failing under adversarial tool feedback, and suffering from distributional shifts under the agentic scaffolding. We introduce MOSAIC, a post-training framework that aligns agents for safe multi-step tool use by making safety decisions explicit and learnable. MOSAIC structures inference as a plan, check, then act or refuse loop, with explicit safety reasoning and refusal as first-class actions. To train without trajectory-level safety labels, we use reinforcement learning with rewards from pairwise trajectory comparisons by an LLM judge. Relative judgments avoid the hand-specified rubric that absolute pointwise scoring would require, and they still distinguish trajectories that a coarse pointwise judge would score identically. We train four open-weight models, Qwen2.5-7B, Qwen3-4B-Thinking, Phi-4, and Qwen3-30B-A3B-Thinking, and evaluate them on out-of-distribution benchmarks spanning harmful tasks, prompt injection, benign tool use, and privacy leakage. MOSAIC halves the harmful-task score of Qwen2.5-7B, raises refusal of injected instructions by up to 25 points, reduces privacy leakage by 16-19%, and nearly doubles benign task completion for Qwen3-4B-Thinking while cutting its tokens per turn by about 4x. Gains are model-dependent: for the already conservative Phi-4, MOSAIC mainly recovers benign utility at some cost in safety.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-03T17:59:35Z</published>
+    <arxiv:comment>Accepted to the 43rd International Conference on Machine Learning (ICML 2026)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Aradhye Agarwal</name>
+    </author>
+    <author>
+      <name>Gurdit Siyan</name>
+    </author>
+    <author>
+      <name>Yash Pandya</name>
+    </author>
+    <author>
+      <name>Joykirat Singh</name>
+    </author>
+    <author>
+      <name>Akshay Nambi</name>
+    </author>
+    <author>
+      <name>Ahmed Awadallah</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.00354v1</id>
+    <title>Proof-Gated Signing: Solver-Checked Transaction Guards that Hold Under State Drift for Onchain AI Agents</title>
+    <updated>2026-09-30T00:24:01Z</updated>
+    <link href="https://arxiv.org/abs/2610.00354v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.00354v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>AI agents that control wallets read attacker-reachable content, so they can be steered into proposing harmful transactions. The usual last line of defense is a pre-signing check: a static allowlist, an LLM reviewer, or a transaction simulation. All three share a gap: the check describes the chain state at check time, but the transaction executes in a later state that an adversary can shape through front-running, contract upgrades or token-parameter changes. We call this state drift. We present Proof-Gated Signing (PGS), which simulates a proposed transaction, extracts its effects, and uses an SMT solver to check a declarative value-and-permission policy for every price in an oracle-uncertainty band. It then compiles on-chain post-conditions (wallet balance bounds, payee receipts, allowance caps and ownership) and proves that every execution satisfying them also satisfies the policy. The agent's smart-contract wallet enforces them atomically, so the guarantee applies to the executed transaction under arbitrary drift. On an open testbed of 260 scenarios (14 attack families including five drift and two adaptive families, and 12 benign families), with harm measured from attacker balances rather than from any policy, PGS prevented 93.6% of the 140 harmful scenarios and passed 97.5% of the benign ones. Simulation-only checking prevented 57.9% and a static allowlist 71.4%. None of the 50 drift scenarios produced attacker gain under PGS. The only unprevented family, an in-policy drain, was bounded by the per-session budget. We also find that giving an LLM reviewer a clean pre-drift simulation made it more likely to approve a drift attack. Overhead is about 41k gas and 0.1-0.2 s per check.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-30T00:24:01Z</published>
+    <arxiv:comment>16 pages, 3 figures, 5 tables. Code and data: https://github.com/LoopGlitch26/Proof-Gated-Signing</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Bravish Ghosh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.03299v6</id>
+    <title>GUARD: Role-playing to Generate Natural-language Jailbreakings to Test Guideline Adherence of Large Language Models</title>
+    <updated>2025-11-07T16:36:35Z</updated>
+    <link href="https://arxiv.org/abs/2402.03299v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.03299v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The discovery of "jailbreaks" to bypass safety filters of Large Language Models (LLMs) and harmful responses have encouraged the community to implement safety measures. One major safety measure is to proactively test the LLMs with jailbreaks prior to the release. Therefore, such testing will require a method that can generate jailbreaks massively and efficiently. In this paper, we follow a novel yet intuitive strategy to generate jailbreaks in the style of the human generation. We propose a role-playing system that assigns four different roles to the user LLMs to collaborate on new jailbreaks. Furthermore, we collect existing jailbreaks and split them into different independent characteristics using clustering frequency and semantic patterns sentence by sentence. We organize these characteristics into a knowledge graph, making them more accessible and easier to retrieve. Our system of different roles will leverage this knowledge graph to generate new jailbreaks, which have proved effective in inducing LLMs to generate unethical or guideline-violating responses. In addition, we also pioneer a setting in our system that will automatically follow the government-issued guidelines to generate jailbreaks to test whether LLMs follow the guidelines accordingly. We refer to our system as GUARD (Guideline Upholding through Adaptive Role-play Diagnostics). We have empirically validated the effectiveness of GUARD on three cutting-edge open-sourced LLMs (Vicuna-13B, LongChat-7B, and Llama-2-7B), as well as a widely-utilized commercial LLM (ChatGPT). Moreover, our work extends to the realm of vision language models (MiniGPT-v2 and Gemini Vision Pro), showcasing GUARD's versatility and contributing valuable insights for the development of safer, more reliable LLM-based applications across diverse modalities.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-05T18:54:43Z</published>
+    <arxiv:comment>28 papges</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Haibo Jin</name>
+    </author>
+    <author>
+      <name>Ruoxi Chen</name>
+    </author>
+    <author>
+      <name>Peiyan Zhang</name>
+    </author>
+    <author>
+      <name>Andy Zhou</name>
+    </author>
+    <author>
+      <name>Haohan Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.20325v3</id>
+    <title>GUARD: Guideline Upholding Test through Adaptive Role-play and Jailbreak Diagnostics for LLMs</title>
+    <updated>2026-05-11T14:12:43Z</updated>
+    <link href="https://arxiv.org/abs/2508.20325v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.20325v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As Large Language Models (LLMs) become increasingly integral to various domains, their potential to generate harmful responses has prompted significant societal and regulatory concerns. In response, governments have issued ethics guidelines to promote the development of trustworthy AI. However, these guidelines are typically high-level demands for developers and testers, leaving a gap in translating them into actionable testing questions to verify LLM compliance. To address this challenge, we introduce GUARD (Guideline Upholding Test through Adaptive Role-play and Jailbreak Diagnostics), a testing method designed to operationalize guidelines into specific guideline-violating questions that assess LLM adherence. To implement this, GUARD uses automated generation of guideline-violating questions based on government-issued guidelines, thereby testing whether responses comply with these guidelines. When responses directly violate guidelines, GUARD reports inconsistencies. Furthermore, for responses that do not directly violate guidelines, GUARD integrates the concept of ``jailbreaks'' to diagnostics, named GUARD-JD, which creates scenarios that provoke unethical or guideline-violating responses, effectively identifying potential scenarios that could bypass built-in safety mechanisms. Our method finally culminates in a compliance report, delineating the extent of adherence and highlighting any violations. We empirically validated the effectiveness of GUARD on eight LLMs, including Vicuna-13B, LongChat-7B, Llama2-7B, Llama-3-8B, GPT-3.5, GPT-4, GPT-4o, and Claude-3.7, by testing compliance under three government-issued guidelines and conducting jailbreak diagnostics. Additionally, GUARD-JD can transfer jailbreak diagnostics to vision-language models (MiniGPT-v2 and Gemini-1.5), demonstrating its usage in promoting reliable LLM-based applications.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-28T00:07:10Z</published>
+    <arxiv:comment>56 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Haibo Jin</name>
+    </author>
+    <author>
+      <name>Ruoxi Chen</name>
+    </author>
+    <author>
+      <name>Peiyan Zhang</name>
+    </author>
+    <author>
+      <name>Andy Zhou</name>
+    </author>
+    <author>
+      <name>Zelei Cheng</name>
+    </author>
+    <author>
+      <name>Haohan Wang</name>
+    </author>
+  </entry>
+</feed>
